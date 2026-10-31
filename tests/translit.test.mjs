@@ -28,3 +28,17 @@ test("isKirill", () => {
   assert.equal(isKirill("Бүгин"), true);
   assert.equal(isKirill("Búgin"), false);
 });
+test("úlken Í (ı-nıń bas háribi) eki jaqqa da durıs", () => {
+  assert.equal(toLatin("Ыдыс"), "Ídıs");
+  assert.equal(toLatin("ҚАЛЫҢ"), "QALÍŃ");
+  assert.equal(toKirill("Ídıs"), "Ыдыс");
+  assert.equal(toKirill("QALÍŃ"), "ҚАЛЫҢ");
+  assert.equal(toKirill("İsh"), "Иш");
+  const s = "Ídıs QALÍŃ Íshkir";
+  assert.equal(toLatin(toKirill(s)), s);
+});
+test("digraf hám bas háripler", () => {
+  assert.equal(toKirill("SHAHAR"), "ШАҲАР");
+  assert.equal(toLatin("ШАҲАР"), "SHAHAR");
+  assert.equal(toLatin("ЯЗ"), "YAZ");
+});

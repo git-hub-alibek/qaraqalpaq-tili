@@ -18,9 +18,12 @@ const VOWEL_K = /[аәеёиоөуүыэюяіұ]/;
 
 export const isKirill = (t) => KIR.test(t);
 
+// Kishi ı -> úlken Í (2016 álipbe); JS ı.toUpperCase() ASCII I beredi.
+const up = (s) => s.replace(/ı/g, "Í").toUpperCase();
+
 function caseLike(src, out) {
-  if (src.length > 1 && src === src.toUpperCase() && src !== src.toLowerCase()) return out.toUpperCase();
-  if (src[0] !== src[0].toLowerCase()) return out.charAt(0).toUpperCase() + out.slice(1);
+  if (src.length > 1 && src === src.toUpperCase() && src !== src.toLowerCase()) return up(out);
+  if (src[0] !== src[0].toLowerCase()) return up(out.charAt(0)) + out.slice(1);
   return out;
 }
 
@@ -39,8 +42,8 @@ export function toLatin(text) {
 }
 
 export function toKirill(text) {
-  return text.replace(/[A-Za-zÁáǴǵÍıŃńÓóÚúİ]+/g, (word) => {
-    const w = word.toLowerCase();
+  return text.replace(/[A-Za-zÁáǴǵÍíıŃńÓóÚúİ]+/g, (word) => {
+    const w = word.replace(/İ/g, "I").toLowerCase().replace(/í/g, "ı");
     let out = "";
     for (let i = 0; i < w.length; i++) {
       const two = w.slice(i, i + 2);
