@@ -15,3 +15,7 @@ test("joq sóz unknown dizimine túsedi", () => {
 test("suggest jaqın bas sózdi beredi", () => {
   assert.ok(suggest("abadanlıq").includes("abadanlıq") || suggest("abadanlıq").length > 0);
 });
+test("unknown: jeke tırnaq belgileri sózdiń shetinde qalmaydı", () => {
+  assert.deepEqual(unknown("‘awıl’ hám ‘biz’"), []);
+  assert.deepEqual(unknown("“awıl”"), []);
+});

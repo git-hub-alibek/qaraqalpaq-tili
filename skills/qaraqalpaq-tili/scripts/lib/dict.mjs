@@ -42,7 +42,7 @@ export function unknown(text) {
   const out = new Set();
   for (const [raw] of text.matchAll(WORD_RE)) {
     if (raw.length < 4 || /[A-Z].*[A-Z]/.test(raw.slice(1))) continue;
-    const w = raw.toLowerCase().replace(/[’']/g, "");
+    const w = raw.toLowerCase().replace(/[’'‘ʻ]/g, "");
     if (/[ýşçğäöüň]/.test(w) || !known(w)) out.add(w);
   }
   return [...out];
