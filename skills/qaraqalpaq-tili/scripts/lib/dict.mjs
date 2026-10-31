@@ -14,8 +14,8 @@ function load() {
   if (dict) return dict;
   const words = new Set();
   const heads = new Set();
-  for (const line of fs.readFileSync(path.join(DATA, "words.txt"), "utf8").split("\n")) if (line) words.add(line.split("\t")[0]);
-  for (const line of fs.readFileSync(path.join(DATA, "heads.txt"), "utf8").split("\n")) {
+  for (const line of fs.readFileSync(path.join(DATA, "words.txt"), "utf8").split(/\r?\n/)) if (line) words.add(line.split("\t")[0]);
+  for (const line of fs.readFileSync(path.join(DATA, "heads.txt"), "utf8").split(/\r?\n/)) {
     const h = line.trim();
     if (!h) continue;
     heads.add(h);
@@ -78,11 +78,11 @@ export function suggest(w) {
 /** Sózdiń maqalası: lexicon.txt qısqa túsindirmesi + tomlardaǵı tolıq maqala (bas sóz úlken háripler menen baslanadı). */
 export function article(word) {
   const w = word.toLowerCase();
-  const short = fs.readFileSync(path.join(DATA, "lexicon.txt"), "utf8").split("\n").filter((l) => l.split("\t")[0] === w);
+  const short = fs.readFileSync(path.join(DATA, "lexicon.txt"), "utf8").split(/\r?\n/).filter((l) => l.split("\t")[0] === w);
   const up = w.toUpperCase();
   const full = [];
   for (const f of fs.existsSync(TOMLAR) ? fs.readdirSync(TOMLAR).sort() : []) {
-    const lines = fs.readFileSync(path.join(TOMLAR, f), "utf8").split("\n");
+    const lines = fs.readFileSync(path.join(TOMLAR, f), "utf8").split(/\r?\n/);
     let page = "";
     for (let i = 0; i < lines.length; i++) {
       if (lines[i].startsWith("=== ")) page = lines[i].replace(/=/g, "").trim();
