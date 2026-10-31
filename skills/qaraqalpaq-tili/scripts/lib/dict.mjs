@@ -6,7 +6,7 @@ const SKILL = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", ".."
 const DATA = path.join(SKILL, "data");
 // Tomlardıń tolıq teksti repoda joq; bar bolsa (jergilikli) article() onı da paydalanadı.
 const TOMLAR = process.env.KK_TOMLAR || path.join(SKILL, "..", "..", ".data", "karakalpak-imla", "data", "tomlar");
-export const WORD_RE = /[A-Za-zÁáǴǵÍıŃńÓóÚúÝýŞşÇçĞğÄäÖöÜüŇň'’-]+/g;
+export const WORD_RE = /[A-Za-zÁáǴǵÍıŃńÓóÚúÝýŞşÇçĞğÄäÖöÜüŇňŊŋİ'’‘ʻ-]+/g;
 
 /* ---------------------------------------------------- sózlik */
 let dict;

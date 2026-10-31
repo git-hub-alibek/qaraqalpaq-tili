@@ -23,3 +23,21 @@ test("fix: basqa álipbe háripleri", () => {
 test("fix: túbir qatarı avtomat almastırılmaydı", () => {
   assert.equal(fix("raqobatshılar"), "raqobatshılar");
 });
+
+test("typografiyalıq apostrof: o‘ g‘ oʻ gʻ o’ g’ tabıladı", () => {
+  for (const w of ["bo‘ladi", "oʻzbek", "go’zal", "o'zbek"]) {
+    const h = detect(w);
+    assert.equal(h.length, 1, w);
+    assert.equal(h[0].lang, "?", w);
+  }
+});
+test("fix: túbir qatarındaǵı sóz tolıq tiymey qaladı", () => {
+  assert.equal(fix("teşekkürler"), "teşekkürler");
+  assert.equal(detect(fix("teşekkürler")).length, 1);
+  assert.equal(fix("qoýma şeker"), "qoyma sheker");
+});
+test("túrk nuqtalı İ", () => {
+  assert.equal(fix("Şimdi"), "Házir");
+  assert.equal(fix("ŞİMDİ"), "HÁZIR");
+  assert.equal(detect("ŞİMDİ")[0].lang, "tur");
+});
