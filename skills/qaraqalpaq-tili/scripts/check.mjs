@@ -17,17 +17,27 @@ import { unknown, suggest, article } from "./lib/dict.mjs";
 const LANG = { kaz: "qazaqsha", kir: "qırǵızsha", uzb: "ózbekshe", tur: "túrkshe", "?": "basqa álipbe" };
 const stripApos = (w) => w.toLowerCase().replace(/[’'‘ʻ]/g, "");
 
+const LATIN_TOKEN = /[A-Za-zÀ-ɏʻ][A-Za-zÀ-ɏ0-9’'‘ʻ]*/g;
+const PH = "\u0001";
+const PH_RE = new RegExp(PH + "([0-9]+)" + PH, "g");
+
 export function checkText(text) {
   const kir = isKirill(text);
-  const latin = kir ? toLatin(text) : text;
-  const hits = detect(latin);
+  let latin = text;
+  const saved = [];
+  if (kir) {
+    // Kirill tekstte latın sózler (brendler) tiyilmeydi: orın tutqıshpen qorǵaladı
+    latin = toLatin(text.replace(LATIN_TOKEN, (t) => PH + (saved.push(t) - 1) + PH));
+  }
+  const hits = kir ? [...detect(latin), ...detect(saved.join(" ")).map((h) => Object.defineProperty(h, "keepLatin", { value: true }))] : detect(latin);
   const fixedLatin = fix(latin);
   // unknown() apostrofsız, detect() apostroflı — salıstırıw aldınan apostrofsız etiledi
   const hitWords = new Set(hits.map((h) => stripApos(h.word)));
-  const unk = unknown(fixedLatin)
+  const unk = unknown(fixedLatin.replace(PH_RE, " "))
     .filter((w) => !hitWords.has(stripApos(w)))
     .map((w) => ({ word: w, suggest: suggest(w) }));
-  return { script: kir ? "kirill" : "latin", fixed: kir ? toKirill(fixedLatin) : fixedLatin, hits, unknown: unk };
+  const fixed = kir ? toKirill(fixedLatin).replace(PH_RE, (_, i) => saved[+i]) : fixedLatin;
+  return { script: kir ? "kirill" : "latin", fixed, hits, unknown: unk };
 }
 
 function report(r, original) {
@@ -36,7 +46,7 @@ function report(r, original) {
   lines.push(r.fixed !== original ? "=== Dúzetilgen tekst ===\n" + r.fixed + "\n" : "=== Avtomat dúzetiw kerek bolmadı ===\n");
   if (r.hits.length) {
     lines.push(`=== Basqa tilden kelgen sózler: ${r.hits.length} ===`);
-    for (const h of r.hits) lines.push(`- ${out(h.word)} (${LANG[h.lang] ?? h.lang}) → ${out(h.right) || "?"}${h.action === "warn" ? " [tekseriń]" : ""}${h.note ? " — " + h.note : ""}`);
+    for (const h of r.hits) lines.push(`- ${h.keepLatin ? h.word : out(h.word)} (${LANG[h.lang] ?? h.lang}) → ${(h.keepLatin ? h.right : out(h.right)) || "?"}${h.action === "warn" ? " [tekseriń]" : ""}${h.note ? " — " + h.note : ""}`);
   }
   if (r.unknown.length) {
     lines.push(`=== Sózlikte joq (gúmanlı) sózler: ${r.unknown.length} ===`);
@@ -47,17 +57,44 @@ function report(r, original) {
   return lines.join("\n");
 }
 
+const USAGE = `Qollanıw:
+  check.mjs "tekst"            — tekseriw (latın yamasa kirill)
+  check.mjs -f fayl.txt        — fayldı tekseriw
+  check.mjs --json "tekst"     — nátiyje JSON
+  check.mjs --soz <sóz>        — sózlik maqalası
+  check.mjs --to-kirill "tekst" | --to-latin "текст"
+  (tekst stdin arqalı da beriledi)`;
+
+function readStdin() {
+  if (process.stdin.isTTY) {
+    console.log(USAGE);
+    process.exit(0);
+  }
+  return fs.readFileSync(0, "utf8");
+}
+
+function readFile(p) {
+  try {
+    return fs.readFileSync(p, "utf8");
+  } catch {
+    console.error(`Fayl tabılmadı: ${p}`);
+    process.exit(1);
+  }
+}
+
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (isMain) {
   const args = process.argv.slice(2);
-  const rest = (i) => args.slice(i).join(" ") || fs.readFileSync(0, "utf8");
-  if (args[0] === "--soz") console.log(article(toLatin(args[1] ?? "")));
-  else if (args[0] === "--to-kirill") console.log(toKirill(rest(1)));
+  const rest = (i) => args.slice(i).join(" ") || readStdin();
+  if (args[0] === "--soz") {
+    if (!args[1] || !args[1].trim()) console.log(USAGE);
+    else console.log(article(toLatin(args[1])));
+  } else if (args[0] === "--to-kirill") console.log(toKirill(rest(1)));
   else if (args[0] === "--to-latin" || args[0] === "--kirill") console.log(toLatin(rest(1)));
   else {
     const json = args[0] === "--json";
     const a = json ? args.slice(1) : args;
-    const text = a[0] === "-f" ? fs.readFileSync(a[1], "utf8") : a.length ? a.join(" ") : fs.readFileSync(0, "utf8");
+    const text = a[0] === "-f" ? readFile(a[1]) : a.length ? a.join(" ") : readStdin();
     const r = checkText(text);
     console.log(json ? JSON.stringify(r, null, 2) : report(r, text));
   }

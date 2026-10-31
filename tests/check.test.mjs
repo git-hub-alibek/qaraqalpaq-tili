@@ -25,3 +25,24 @@ test("hit sóz unknown dizimine qaytadan túspeydi (apostrof)", () => {
   assert.ok(r.hits.some((h) => h.word === "o‘zbek"));
   assert.ok(!r.unknown.some((u) => u.word === "ozbek"));
 });
+test("aralas álipbe: latın brend kirill tekstte tiyilmeydi", () => {
+  const r = checkText("Бул Telegram ботқа");
+  assert.equal(r.script, "kirill");
+  assert.equal(r.fixed, "Бул Telegram ботқа");
+  assert.ok(!r.unknown.some((u) => u.word.toLowerCase() === "telegram"));
+  assert.equal(checkText("Instagram арқалы үшин").fixed, "Instagram арқалы ушын");
+});
+test("kirill tekstte latın 'köp' hits-te, fixed-te ózgermeydi", () => {
+  const r = checkText("Бул köp китап");
+  assert.ok(r.hits.some((h) => h.word.toLowerCase() === "köp"));
+  assert.ok(r.fixed.includes("köp"));
+});
+test("CLI: joq fayl -> exit 1, stderr 'tabılmadı'", () => {
+  assert.throws(
+    () => execFileSync("node", [CLI, "-f", "nofile.txt"], { encoding: "utf8", stdio: "pipe" }),
+    (e) => e.status === 1 && e.stderr.includes("tabılmadı"),
+  );
+});
+test("CLI: --soz bos -> qollanıw", () => {
+  assert.match(execFileSync("node", [CLI, "--soz"], { encoding: "utf8" }), /Qollanıw/);
+});
