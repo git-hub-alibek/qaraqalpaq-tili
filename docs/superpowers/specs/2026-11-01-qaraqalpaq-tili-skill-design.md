@@ -34,7 +34,7 @@ Kóp adamlar kirill jazıwında isleydi. Skill eki jazıwda da isleydi:
 - **check.mjs:** kirill tekstti de qabıl etedi (ózi latınǵa ótkerip tekseredi, nátiyjeni kirillde
   qaytaradı). Jańa komandalar: `--to-kirill "tekst"`, `--to-latin "текст"`.
 - **Ótkeriw qaǵıydaları** `reference/07-kirill.md` faylında: hárip kestesi (á↔ә, ǵ↔ғ, q↔қ,
-  ń↔ң, ó↔ө, ú↔ү, ı↔ы, h↔ҳ, x↔х, sh↔ш, ch↔ч, ya↔я, yu↔ю …) hám qıyın jaǵdaylar: w (ў yamasa у),
+  ń↔ң, ó↔ө, ú↔ү, ı↔ы, h↔ҳ, x↔х, sh↔ш, ch↔ч, ya↔я, yu↔ю …) hám qıyın jaǵdaylar: w hámme jerde «ў» («аўыл», «жуўап»; iyesi tastıyıqladı, eski «у» jazıwı oqıwda qabıl etiledi),
   sóz basındaǵı e/э, orıs sózleri (ь, ъ, ц, щ), bas hárip.
 - **Kirill README:** `README.kirill.md`. Ornatıw hám paydalanıw kirillde, ápiwayı tilde jazıladı.
 - Testler: hár test jupınıń kirill nusqası da tekseriledi (latın → kirill → latın ózgerissiz
@@ -119,9 +119,6 @@ Hár qaǵıydanıń ID'i bar, test jupları usı ID'ge silteme beredi.
 MCP server, veb sayt, morfologiyalıq analizator (sóz túbirin qosımtalardan ajıratıw) — keyin.
 
 ## Ashıq sorawlar
-
-- Kirillde «w» qalay jazıladı: hámme jerde «ў» be («аўыл»), yamasa dawıslıdan keyin «у»
-  («ауыл»)? 7 tomnıń skanınan tekseriledi hám iyesi tastıyıqlaydı.
 
 - Antigravity skills ushın papka atı (`.agent/skills/` yamasa basqa) — iske asırǵanda házirgi
   hújjetten tekseriledi; birinshi versiyada `AGENTS.md` jetkilikli.
