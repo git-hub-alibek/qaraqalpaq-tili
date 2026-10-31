@@ -10,7 +10,8 @@ for (const c of cases) {
     const input = script === "kirill" ? toKirill(c.qate) : c.qate;
     const want = script === "kirill" ? toKirill(c["durıs"]) : c["durıs"];
     const r = checkText(input);
-    const ok = c.tek_tabıw ? r.hits.length > 0 : r.fixed === want;
+    // «taza» — durıs tekst: hesh nárse ózgermewi hám belgilenbewi kerek
+    const ok = c.tek_tabıw ? r.hits.length > 0 : c.til === "taza" ? r.fixed === want && r.hits.length === 0 : r.fixed === want;
     const k = `${c.til}/${script}`;
     stat[k] ??= { ok: 0, all: 0 };
     stat[k].all++;
