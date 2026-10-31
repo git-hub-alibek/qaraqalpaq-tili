@@ -6,17 +6,17 @@ Format: `Qaǵıyda`, `Durıs` / `Qáte`, `Derek`. Qaǵıydalar kitaplardan óz s
 ## Dawıslı sesler
 
 ### Q-02-001 · Juwan hám jińishke dawıslılar
-<!-- core -->
 Qaǵıyda: 9 dawıslı bar: juwan a, o, ı, u hám jińishke á, ó, i, ú, e. Jubayları: a–á, o–ó, u–ú, ı–i; e-niń juwan jubayı joq. Juwan hám jińishke dawıslı sózdiń mánisin ózgertedi.
 Durıs: san – sán, ot – ót, tor – tór, ush – úsh, nar – nár
-<!-- /core -->
 Derek: Ana tili 5-klass, 1-bólim (2024), 78, 80-bet
 
 ### Q-02-002 · Erinlik dawıslılar tek birinshi buwında
 <!-- core -->
-Qaǵıyda: Erinlik o, ó, u, ú kóbinese tek sózdiń birinshi buwınında jazıladı; keyingi buwınlarda ı, i, a, e keledi. Qospa sózlerde ekinshi sıńardıń birinshi buwınında da jazıladı. Qırǵızshadaǵıday erinlik úylesim (búgún, úchún) qaraqalpaq tilinde joq.
-Durıs: qolı, orın, ómir, túrli, kúnde, búgin, ushın, kúlki, júrek · Aytmurat, Jumagúl, búlbúl · Qáte: orun, búgún, úchún, kúlkú, júrók, bólók
+Qaǵıyda: o, ó, u, ú tiykarınan tek birinshi buwında jazıladı; qırǵızshadaǵıday erinlik úylesim joq.
+Durıs: orın, búgin, ushın, júrek · Qáte: orun, búgún, úchún, júrók
 <!-- /core -->
+Qaǵıyda (tolıq): Keyingi buwınlarda ı, i, a, e keledi. Qospa sózlerde ekinshi sıńardıń birinshi buwınında da erinlik jazıladı.
+Durıs: qolı, ómir, túrli, kúnde, kúlki · Aytmurat, Jumagúl, búlbúl · Qáte: kúlkú, bólók
 Derek: Ana tili 5-klass, 1-bólim (2024), 83-bet; Ana tili 5-klass, 2-bólim (2024), 114–115-bet
 
 ### Q-02-003 · Ashıq hám qısıq dawıslılar
@@ -28,9 +28,11 @@ Derek: Ana tili 5-klass, 1-bólim (2024), 83-bet
 
 ### Q-02-004 · Qosımta túbirdiń sońǵı buwınına úylesedi
 <!-- core -->
-Qaǵıyda: Túbirdiń sońǵı buwını juwan bolsa, qosımtanıń juwan túri (a, ı), jińishke bolsa, jińishke túri (e, i) jalǵanadı. Bul kóplik, seplik, tartım hám sóz jasawshı qosımtalarǵa da tiyisli.
-Durıs: awılımızdıń, aynadan, shıqtı, kitaplar, ópepekti, únin, etikler, gúller · Qáte: awılımızdiń, aynaden, kitapler, gúllar
+Qaǵıyda: Túbirdiń sońǵı buwını juwan bolsa — qosımtanıń juwan túri (a, ı), jińishke bolsa — jińishke túri (e, i).
+Durıs: kitaplar, aynadan, gúller, etikler · Qáte: kitapler, aynaden, gúllar
 <!-- /core -->
+Qaǵıyda (tolıq): Bul kóplik, seplik, tartım hám sóz jasawshı qosımtalarǵa da tiyisli.
+Durıs: awılımızdıń, shıqtı, ópepekti, únin · Qáte: awılımızdiń
 Derek: Ana tili 5-klass, 2-bólim (2024), 15, 26, 36-bet; Ana tili 5-klass, 1-bólim (2024), 65-bet; Ana tili 6-klass (2022), 129-bet
 
 ### Q-02-005 · Ózgermeytuǵın qosımtalar
@@ -56,9 +58,11 @@ Derek: Ana tili 5-klass, 2-bólim (2024), 16, 34-bet; Ana tili 6-klass (2022), 9
 
 ### Q-02-009 · p, q, k → b, ǵ, g (dawıslıdan baslanǵan qosımta aldında)
 <!-- core -->
-Qaǵıyda: p, q, k-ǵa pitken sózge dawıslıdan baslanǵan qosımta (tartım, sóz jasawshı) jalǵansa, p → b, q → ǵ, k → g bolıp, solay jazıladı. Ayırım sózlerde almasıw bolmaydı.
-Durıs: mektep – mektebi, qosıq – qosıǵı, balıq – balıǵı, etik – etigi, terek – teregi, kók – kóger, aq – aǵar, kóp – kóbey · gápi, shaqı, huqıqı · Qáte: mektepi, qosıqı, etiki
+Qaǵıyda: p, q, k-ǵa pitken sózge dawıslıdan baslanǵan qosımta jalǵansa, p → b, q → ǵ, k → g.
+Durıs: mektebi, qosıǵı, etigi · Qáte: mektepi, qosıqı, etiki
 <!-- /core -->
+Qaǵıyda (tolıq): Tartım hám sóz jasawshı qosımtalarda solay jazıladı. Ayırım sózlerde almasıw bolmaydı.
+Durıs: balıq – balıǵı, terek – teregi, kók – kóger, aq – aǵar, kóp – kóbey · gápi, shaqı, huqıqı
 Derek: Ana tili 5-klass, 2-bólim (2024), 28-bet; Ana tili 6-klass (2022), 129, 158-bet
 
 ### Q-02-010 · p + -ıp/-ip → w
@@ -74,17 +78,16 @@ Derek: Ana tili 6-klass (2022), 94, 158-bet
 ## Seslerdiń túsiwi hám qosılıwı
 
 ### Q-02-012 · Túbirdegi qısıq dawıslınıń túsiwi
-<!-- core -->
 Qaǵıyda: Ayırım eki buwınlı sózlerge dawıslıdan baslanǵan qosımta jalǵansa, ekinshi buwındaǵı ı/i túsip qaladı hám jazılmaydı. Kópshilik sózlerde bunday túsiw joq.
 Durıs: xalıq – xalqı, awız – awzı, murın – murnı, orın – ornı, erin – erni, bórik – bórki, oyın – oyna, qıyın – qıyna · qulını, kelini, bilimi · Qáte: xalıqı, awızı, murını
-<!-- /core -->
 Derek: Ana tili 7-klass (2022), 19-bet; Ana tili 6-klass (2022), 129, 158-bet
 
 ### Q-02-013 · Sóylew tilindegi qısqarıwlar jazılmaydı
 <!-- core -->
-Qaǵıyda: Awızeki sóylewde túsip qalatuǵın sesler jazıwda tolıq jazıladı.
-Durıs: balalar, qarıydar, alǵan, alıptı, qalıptı · Qáte: ballar, qardar, aǵan, aptı, qaptı
+Qaǵıyda: Sóylewde túsip qalatuǵın sesler jazıwda tolıq jazıladı.
+Durıs: balalar, alǵan, alıptı · Qáte: ballar, aǵan, aptı
 <!-- /core -->
+Durıs: qarıydar, qalıptı · Qáte: qardar, qaptı
 Derek: Ana tili 7-klass (2022), 19-bet; Ana tili 10-klass (2022), 73-bet
 
 ### Q-02-014 · Qosılıp aytılatuǵın sesler jazılmaydı

@@ -8,9 +8,10 @@ benen alınǵan; mısallar qısqa.
 
 ### Q-01-001 · Tek qaraqalpaq álipbesiniń háripleri
 <!-- core -->
-Qaǵıyda: Álipbede 34 hárip bar: a á b d e f g ǵ h x ı i j k q l m n ń o ó p r s t u ú v w y z sh c ch. Basqa túrkiy álipbelerdiń háripleri (ş ç ğ ä ö ü ý ň ŋ) jazılmaydı: ş → sh, ğ → ǵ, ä → á, ö → ó, ü → ú, ý → y, ň/ŋ → ń.
-Durıs: Shımbay, ǵarrı, áke, sóz, úy, qanday · Qáte: Şımbay, ğarrı, äke, söz, üy, qandaý
+Qaǵıyda: 34 hárip: a á b d e f g ǵ h x ı i j k q l m n ń o ó p r s t u ú v w y z sh c ch. ş ç ğ ä ö ü ý ň ŋ joq: ş → sh, ğ → ǵ, ä → á, ö → ó, ü → ú, ý → y, ň/ŋ → ń.
+Durıs: qanday, úy · Qáte: qandaý, üy
 <!-- /core -->
+Durıs: Shımbay, ǵarrı, áke, sóz · Qáte: Şımbay, ğarrı, äke, söz
 Derek: Ana tili 5-klass, 1-bólim (2024), 52–53-bet; Iyesiniń dúzetiwi, 2026 («qandaý» → «qanday»)
 
 ### Q-01-002 · Álipbe tártibi
@@ -25,23 +26,26 @@ Derek: Ana tili 5-klass, 1-bólim (2024), 52-bet
 
 ### Q-01-004 · ı hám i, úlken Í
 <!-- core -->
-Qaǵıyda: ı hám i — eki bólek hárip. ı juwan sózlerde (ushın, bılay, tırnaq), i jińishke sózlerde (biz, bir, isle). Úlken ı — Í, úlken i — I. Túrk İ jazılmaydı.
-Durıs: ushın, Íqlas, Ídıs, Ilim · Qáte: úshin, ushin, Iqlas, İlim
+Qaǵıyda: ı hám i — bólek háripler: ı juwan sózde, i jińishke sózde. Úlken ı — Í, úlken i — I (İ joq).
+Durıs: ushın, bılay, biz, Íqlas · Qáte: úshin, ushin, Iqlas
 <!-- /core -->
+Durıs: tırnaq, bir, isle, Ídıs, Ilim · Qáte: İlim
 Derek: Ana tili 5-klass, 1-bólim (2024), 52–53, 80-bet; Iyesiniń dúzetiwi, 2026 («úshin», «ushin» → «ushın»)
 
 ### Q-01-005 · á, ó, ú, ǵ, ń belgileri túsip qalmaydı
 <!-- core -->
-Qaǵıyda: Belgili hárip penen belgisiz hárip — basqa-basqa ses; belgisi túsip qalsa, sóz qáte yamasa basqa sózge aylanadı (sóz – soz, ót – ot, sán – san).
-Durıs: qáte, kóp, sóz, ǵarrı, ań · Qáte: qate, kop, kób, soz
+Qaǵıyda: á, ó, ú, ǵ, ń belgisi túsip qalsa, sóz qáte yamasa basqa sóz boladı.
+Durıs: qáte, kóp, sóz · Qáte: qate, kop, kób
 <!-- /core -->
+Durıs: sóz – soz, ót – ot, sán – san (hár jubı — bólek sóz), ǵarrı, ań
 Derek: Ana tili 5-klass, 1-bólim (2024), 51, 80-bet; Iyesiniń dúzetiwi, 2026 («qate» → «qáte», «kób», «kop» → «kóp»)
 
 ### Q-01-006 · w háribi
 <!-- core -->
-Qaǵıyda: Esitilgen jerde w jazıladı, ásirese dawıslıdan keyin: awıl, sawda, dawıs, juwap. Esitilmegen jerge w qosılmaydı.
-Durıs: Watan, áwlad, barıw, wáde, awıl, juwap, ushın · Qáte: auıl, juap, uwshın
+Qaǵıyda: Esitilgen jerde, ásirese dawıslıdan keyin, w jazıladı; esitilmegen jerge qosılmaydı.
+Durıs: awıl, juwap, barıw, ushın · Qáte: auıl, juap, uwshın
 <!-- /core -->
+Durıs: Watan, áwlad, wáde, sawda, dawıs
 Derek: Ana tili 5-klass, 2-bólim (2024), 7-bet; Iyesiniń dúzetiwi, 2026
 
 ### Q-01-007 · y háribi hám sóz basındaǵı j
@@ -68,9 +72,11 @@ Derek: Ana tili 5-klass, 1-bólim (2024), 53-bet; Iyesiniń dúzetiwi, 2026 («q
 
 ### Q-01-011 · Aytılıwı boyınsha emes, imla boyınsha jaz
 <!-- core -->
-Qaǵıyda: Orfoepiya (durıs aytıw) hám orfografiya (durıs jazıw) — bólek. Awızeki sóylewde sesler ózgerse de, jazıwda sózdiń túbiri hám qosımtası ózgermey jazıladı.
-Durıs: basshı, bólek, kúlki, orın, qudıq, huqıq, jazsın, Sársenbay · Qáte: bashshı, bólók, kúlkú, orun, quduq, huquq, jassın, Sársembay
+Qaǵıyda: Aytılıwı boyınsha emes, imla boyınsha jaz: túbir hám qosımta ózgermeydi.
+Durıs: basshı, bólek, orın, qara at · Qáte: bashshı, bólók, orun, qarat
 <!-- /core -->
+Qaǵıyda (tolıq): Orfoepiya (durıs aytıw) hám orfografiya (durıs jazıw) — bólek. Awızeki sóylewde sesler ózgerse de, jazıwda sózdiń túbiri hám qosımtası ózgermey jazıladı.
+Durıs: kúlki, qudıq, huqıq, jazsın, Sársenbay · Qáte: kúlkú, quduq, huquq, jassın, Sársembay
 Derek: Ana tili 5-klass, 2-bólim (2024), 114–115-bet
 
 ### Q-01-012 · Únli hám únsiz jubaylar: túbir saqlanadı
@@ -96,10 +102,8 @@ Derek: Ana tili 5-klass, 2-bólim (2024), 10-bet; Ana tili 6-klass (2022), 5, 15
 ## Bas hárip
 
 ### Q-01-016 · Bas hárip
-<!-- core -->
 Qaǵıyda: Gáptiń bası hám menshikli atlar (adam, jer, suw atları) bas hárip penen jazıladı. Kitap, gazeta, shıǵarma atları tırnaqshaǵa alınıp, bas hárip penen baslanadı. Ǵalabalıq atlıqlar kishi hárip penen jazıladı.
 Durıs: Nókis, Ámiwdárya, Allayar, «Jetkinshek» gazetası · Qáte: nókis, «jetkinshek» gazetası
-<!-- /core -->
 Derek: Ana tili 6-klass (2022), 28-bet; Ana tili 5-klass, 1-bólim (2024), 108-bet
 
 ### Q-01-017 · Qospa jer atları
@@ -110,10 +114,8 @@ Derek: Ana tili 6-klass (2022), 28-bet
 ## Qospa sózler
 
 ### Q-01-018 · Birge, bólek, defis
-<!-- core -->
 Qaǵıyda: Birikken qospa sózler birge jazıladı (bir túsinik bolıp ketken). Dizbekli qospa sózler bólek jazıladı (hár sóz óz mánisin saqlaydı). Jup hám tákirar sózler defis penen jazıladı.
 Durıs: kózáynek, ómirbayan, baspaxana, densawlıq · temir jol, Aral teńizi, ayaq kiyim · ata-ana, kiyim-kenshek, nan-pan, qap-qap · Qáte: kóz áynek, baspa xana, den sawlıq, temirjol, ata ana
-<!-- /core -->
 Derek: Ana tili 6-klass (2022), 79–81-bet; Ana tili 5-klass, 2-bólim (2024), 114–115-bet
 
 ### Q-01-019 · Birge jazılatuǵın qospa atlıqlar
