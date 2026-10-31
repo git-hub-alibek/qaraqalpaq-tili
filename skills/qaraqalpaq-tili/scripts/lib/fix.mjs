@@ -2,7 +2,7 @@ import { WORD_RE } from "./dict.mjs";
 import { match } from "./interference.mjs";
 
 const LETTERS = [
-  [/ý/g, "y"], [/Ý/g, "Y"], [/ş/g, "sh"], [/Ş/g, "Sh"], [/ç/g, "ch"], [/Ç/g, "Ch"], [/ğ/g, "ǵ"], [/Ğ/g, "Ǵ"],
+  [/ý/g, "y"], [/Ý/g, "Y"], [/ş/g, "sh"], [/Ş/g, "Sh"], [/ğ/g, "ǵ"], [/Ğ/g, "Ǵ"],
   [/İ/g, "I"], [/ä/g, "á"], [/Ä/g, "Á"], [/ö/g, "ó"], [/Ö/g, "Ó"], [/ü/g, "ú"], [/Ü/g, "Ú"], [/[ňŋ]/g, "ń"], [/Ň/g, "Ń"],
 ];
 const keepCase = (src, to) =>

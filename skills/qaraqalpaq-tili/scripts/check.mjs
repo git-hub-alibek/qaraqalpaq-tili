@@ -17,6 +17,7 @@ import { unknown, suggest, article } from "./lib/dict.mjs";
 const LANG = { kaz: "qazaqsha", kir: "qırǵızsha", uzb: "ózbekshe", tur: "túrkshe", "?": "basqa álipbe" };
 const stripApos = (w) => w.toLowerCase().replace(/[’'‘ʻ]/g, "");
 
+const KAZ_WORD = /[А-ЯЁӘҒҚҢӨҮЎҲҺІҰа-яёәғқңөүўҳһіұ]*[ІіҰұҺһ][А-ЯЁӘҒҚҢӨҮЎҲҺІҰа-яёәғқңөүўҳһіұ]*/g;
 const LATIN_TOKEN = /[A-Za-zÀ-ɏʻ][A-Za-zÀ-ɏ0-9’'‘ʻ]*/g;
 const PH = "\u0001";
 const PH_RE = new RegExp(PH + "([0-9]+)" + PH, "g");
@@ -30,6 +31,8 @@ export function checkText(text) {
     latin = toLatin(text.replace(LATIN_TOKEN, (t) => PH + (saved.push(t) - 1) + PH));
   }
   const hits = kir ? [...detect(latin), ...detect(saved.join(" ")).map((h) => Object.defineProperty(h, "keepLatin", { value: true }))] : detect(latin);
+  // Qazaq kirill háripleri і, ұ, һ: translit olardı ótkeredi, biraq eskertiw kerek
+  if (kir) for (const [w] of text.matchAll(KAZ_WORD)) hits.push({ word: w, lang: "kaz", right: toLatin(w), action: "warn", note: "qazaq hárpi: і/ұ/һ" });
   const fixedLatin = fix(latin);
   // unknown() apostrofsız, detect() apostroflı — salıstırıw aldınan apostrofsız etiledi
   const hitWords = new Set(hits.map((h) => stripApos(h.word)));

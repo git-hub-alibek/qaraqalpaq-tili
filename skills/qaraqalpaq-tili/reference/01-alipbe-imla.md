@@ -54,9 +54,9 @@ Durıs: toǵay, iynelik, jerde · Qáte: yerde
 Derek: Ana tili 5-klass, 2-bólim (2024), 7-bet; Iyesiniń dúzetiwi, 2026 («yerde» → «jerde»)
 
 ### Q-01-008 · q/k hám ǵ/g
-Qaǵıyda: Juwan sózlerde q hám ǵ, jińishke sózlerde k hám g jazıladı.
+Qaǵıyda: Óz sózlerde juwan sózde q hám ǵ, jińishke sózde k hám g jazıladı. Kirme sózler buǵan baǵınbaydı (gazeta, kino, gramm).
 Durıs: qarız, saǵat, kóp, keńes
-Derek: Ana tili 5-klass, 2-bólim (2024), 7-bet; Iyesiniń dúzetiwi, 2026
+Derek: Iyesiniń dúzetiwi, 2026 (agents/KARAKALPAK.md, «q / k, ǵ / g» qatarı)
 
 ### Q-01-009 · f, v, c, ch, x háripleri
 Qaǵıyda: Qaraqalpaq tiliniń óz sózlerinde f hám v ushıraspaydı, olar kirme sózlerde jazıladı. c hám ch tek orıs tilinen hám orıs tili arqalı kirgen sózlerde jazıladı; óz sózlerde ch emes, sh. x óz sózlerde de, kirme sózlerde de esitilgen jerinde jazıladı.
@@ -66,16 +66,16 @@ Derek: Ana tili 5-klass, 2-bólim (2024), 7–8-bet
 ### Q-01-010 · h hám x — bólek háripler
 Qaǵıyda: h hám x — eki bólek ses hám hárip; birin ekinshisi menen almastırıwǵa bolmaydı, olardı q menen de almastırmaw kerek.
 Durıs: házir, hákke, xızmet, xabar · Qáte: qazir, qızmet
-Derek: Ana tili 5-klass, 1-bólim (2024), 53-bet; Iyesiniń dúzetiwi, 2026 («qazir», «qızmet»)
+Derek: Ana tili 5-klass, 1-bólim (2024), 53-bet; Iyesiniń dúzetiwi, 2026 (texnopos-team/src/lib/kk.ts: «qazir» → «házir», «qızmet» → «xızmet»)
 
 ## Aytılıw hám jazılıw
 
 ### Q-01-011 · Aytılıwı boyınsha emes, imla boyınsha jaz
 <!-- core -->
-Qaǵıyda: Aytılıwı boyınsha emes, imla boyınsha jaz: túbir hám qosımta ózgermeydi.
+Qaǵıyda: Tek sóylewde ózgeretuǵın sesler jazılmaydı: sóz imla boyınsha jazıladı. Jazıwda da ózgeretuǵın sesler: Q-02-009, Q-02-010, Q-02-012.
 Durıs: basshı, bólek, orın, qara at · Qáte: bashshı, bólók, orun, qarat
 <!-- /core -->
-Qaǵıyda (tolıq): Orfoepiya (durıs aytıw) hám orfografiya (durıs jazıw) — bólek. Awızeki sóylewde sesler ózgerse de, jazıwda sózdiń túbiri hám qosımtası ózgermey jazıladı.
+Qaǵıyda (tolıq): Orfoepiya (durıs aytıw) hám orfografiya (durıs jazıw) — bólek. Kóbinese aytılıw menen jazılıw sáykes keledi. Sáykes kelmegende, tek sóylewde ózgeretuǵın ses jazılmaydı. Al imla qaǵıydası boyınsha jazıwda da ózgeretuǵın sesler bar: p, q, k → b, ǵ, g (Q-02-009), p → w (Q-02-010), ı/i túsiwi (Q-02-012), qos dawıssızdıń birewiniń túsiwi (Q-01-015).
 Durıs: kúlki, qudıq, huqıq, jazsın, Sársenbay · Qáte: kúlkú, quduq, huquq, jassın, Sársembay
 Derek: Ana tili 5-klass, 2-bólim (2024), 114–115-bet
 

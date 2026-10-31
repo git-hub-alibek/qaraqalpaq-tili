@@ -10,8 +10,10 @@ for (const c of cases) {
     const input = script === "kirill" ? toKirill(c.qate) : c.qate;
     const want = script === "kirill" ? toKirill(c["durıs"]) : c["durıs"];
     const r = checkText(input);
-    // «taza» — durıs tekst: hesh nárse ózgermewi hám belgilenbewi kerek
-    const ok = c.tek_tabıw ? r.hits.length > 0 : c.til === "taza" ? r.fixed === want && r.hits.length === 0 : r.fixed === want;
+    // «taza» — durıs tekst: hesh nárse ózgermewi kerek; tek interference.tsv-tegi «warn» qatarlarınıń
+    // belgisi ruxsat (sabaqlıqta bar sózler). Basqa álipbe hárpi hám qazaq kirill hárpi «taza» emes.
+    const tazaHit = (h) => h.action === "warn" && h.lang !== "?" && !h.note.startsWith("qazaq hárpi");
+    const ok = c.tek_tabıw ? r.hits.length > 0 : c.til === "taza" ? r.fixed === want && r.hits.every(tazaHit) : r.fixed === want;
     const k = `${c.til}/${script}`;
     stat[k] ??= { ok: 0, all: 0 };
     stat[k].all++;

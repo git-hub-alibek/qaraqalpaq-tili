@@ -13,7 +13,7 @@ Durıs: Qaraqalpaqstan – Қарақалпақстан, shańaraq hám ǵárezs
 Derek: translit.mjs (iyesi tastıyıqlaǵan); Ana tili 5-klass, 1-bólim (2024), 53-bet (latın álipbesi); Iyesiniń dúzetiwi, 2026
 
 ### Q-07-002 · Kirill → latın: qosımsha háripler
-Qaǵıyda: Kirill tekstte ushırasatuǵın basqa háripler: ё → yo, ю → yu, я → ya, щ → sh, э → e, һ → h; qazaqsha і → i, ұ → u. ъ hám ь túsirip taslanadı. і, ұ, һ qaraqalpaq kirillinde joq; modul olardı eskertiwsiz ótkeredi.
+Qaǵıyda: Kirill tekstte ushırasatuǵın basqa háripler: ё → yo, ю → yu, я → ya, щ → sh, э → e, һ → h; qazaqsha і → i, ұ → u. ъ hám ь túsirip taslanadı. і, ұ, һ qaraqalpaq kirillinde joq: translit olardı ótkeredi, al check.mjs olardı qazaq háribi dep eskertedi.
 Durıs: ёлка – yolka, щётка – shyotka, объект – obekt, ұшын – ushın
 Derek: translit.mjs (iyesi tastıyıqlaǵan)
 
@@ -45,7 +45,7 @@ Durıs: Íqlas – Ықлас, İsh – Иш
 Derek: translit.mjs (iyesi tastıyıqlaǵan); Ana tili 5-klass, 1-bólim (2024), 52–53-bet (Íqlas, Íı)
 
 ### Q-07-007 · Sóz basındaǵı e: е yamasa э
-Qaǵıyda: Sóz basındaǵı e ádette е bolıp jazıladı. Tek kirme sózlerdiń dizimindegi túbirler э menen jazıladı: ekonom-, energ-, ekran, element, elektr, effekt, eksport, ekspert, etap, ekolog-, emociya, era, etika, evolyuc-, ekskursiya, ekzamen, efir.
+Qaǵıyda: Sóz basındaǵı e ádette е bolıp jazıladı. Tek kirme sózlerdiń dizimindegi túbirler э menen jazıladı: ekonom-, energ-, ekran, element, elektr, effekt, eksport, ekspert, etap, ekolog-, emocia, emociya, era, etika, evolyuc-, ekskursiya, ekzamen, efir.
 Durıs: eki – еки, erte – ерте, etik – етик, ekonomika – экономика, energiya – энергия, era – эра
 Derek: translit.mjs (iyesi tastıyıqlaǵan, E_ROOTS dizimi)
 
@@ -65,7 +65,7 @@ Durıs: Аўыл TexnoPOS ушын, Telegram, Instagram · Qáte: Технопо
 Derek: translit.mjs hám check.mjs (iyesi tastıyıqlaǵan); Iyesiniń dúzetiwi, 2026 (brend atları ózgermeydi)
 
 ### Q-07-011 · Ótkeriwdiń kemshilikleri
-Qaǵıyda: Kirill → latın → kirill tolıq qaytpaydı: ъ, ь joǵaladı; щ → ш; і → и; ұ → у; һ → ҳ; dizimde joq sózdiń basındaǵı э → е. Latın → kirill → latın tekstte w bolmasa, dawıslıdan keyingi yamasa sóz basındaǵı u (audio, uya) w bolıp qaytadı.
+Qaǵıyda: Kirill → latın → kirill tolıq qaytpaydı: ъ, ь joǵaladı; щ → ш; і → и; ұ → у; һ → ҳ; dizimde joq sózdiń basındaǵı э → е. Latın → kirill → latın tekstte w bolmasa, dawıslıdan keyingi u yamasa sóz basında dawıslı aldındaǵı u (audio, uya) w bolıp qaytadı.
 Durıs: объект → obekt → обект, щётка → shyotka → шётка, Uyaǵa → Уяға → Wyaǵa (qáte)
 Derek: translit.mjs (iyesi tastıyıqlaǵan)
 
@@ -73,4 +73,5 @@ Derek: translit.mjs (iyesi tastıyıqlaǵan)
 <!-- core -->
 Qaǵıyda: Kirillde jazıw: aldın latında jaz, check.mjs penen tekser, --to-kirill menen ótker; brend atların latınsha qaldır (TexnoPOS, Telegram).
 <!-- /core -->
+Durıs: check.mjs "Awıl ushın" → durıs; check.mjs --to-kirill "Awıl ushın" → Аўыл ушын
 Derek: translit.mjs hám check.mjs (iyesi tastıyıqlaǵan)

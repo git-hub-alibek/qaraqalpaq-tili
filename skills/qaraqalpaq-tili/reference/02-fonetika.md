@@ -49,6 +49,7 @@ Derek: Ana tili 6-klass (2022), 158-bet
 
 ### Q-02-007 · Únli hám únsiz dawıssızlar
 Qaǵıyda: Únli dawıssızlar: b, d, z, j, g, ǵ, v, w, y, l, m, n, ń, r. Únsiz dawıssızlar: p, t, s, sh, k, q, f, h, x, c, ch. Jubayları: b–p, v–f, g–k, ǵ–q, d–t, j–sh, z–s; l, m, n, ń, r, w, y-tiń únsiz jubayı joq, x, h, c, ch-tıń únli jubayı joq.
+Durıs: bala – pal, jaz – jas, zaman – salı, ǵarǵa – qala
 Derek: Ana tili 5-klass, 1-bólim (2024), 102-bet
 
 ### Q-02-008 · Qosımtanıń birinshi dawıssızı túbirge úylesedi
@@ -104,4 +105,5 @@ Derek: Ana tili 5-klass, 2-bólim (2024), 34-bet; Ana tili 6-klass (2022), 5-bet
 
 ### Q-02-016 · Buwın túrleri
 Qaǵıyda: Sózde qansha dawıslı bolsa, sonsha buwın boladı; dawıssız ózi buwın jasamaydı. Buwın úsh túrli: ashıq (dawıslıǵa pitedi: a-na), tuyıq (dawıslıdan baslanıp dawıssızǵa pitedi: at, ay, as-pan), qamaw (dawıssızdan baslanıp dawıssızǵa pitedi: jay, qant, tan-dır).
+Durıs: a-na, as-pan, ár-man, sek-se-wil
 Derek: Ana tili 5-klass, 1-bólim (2024), 78-bet; Ana tili 5-klass, 2-bólim (2024), 59, 61, 64-bet

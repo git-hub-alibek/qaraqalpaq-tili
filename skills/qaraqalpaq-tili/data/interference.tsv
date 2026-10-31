@@ -1,4 +1,4 @@
-# qate	til	durıs	action	izoh
+# qate	til	durıs	action	eskertiw
 úshin	kaz	ushın	fix
 nemese	kaz	yamasa	fix
 qazir	kaz	házir	fix
@@ -6,9 +6,9 @@ qate	kaz	qáte	fix
 kób	kaz	kóp	fix
 dúken	kaz	dúkan	fix
 qızmet	kaz	xızmet	fix
-tegin	kaz	biypul	fix
+tegin	kaz	biypul	warn	sabaqlıqta bar; iyesi tekseredi
 surap	kaz	sorap	fix
-taratıw	kaz	tarqatıw	fix
+taratıw	kaz	tarqatıw	warn	sabaqlıqta bar; iyesi tekseredi
 kezdesiw	kaz	ushırasıw	fix
 jaylı	kaz	haqqında	fix
 osı	kaz	usı	fix
@@ -18,7 +18,7 @@ sársenbi	kaz	sárshembi	fix
 beysenbi	kaz	piyshembi	fix
 jeksenbi	kaz	ekshembi	fix
 senbi	kaz	shembi	fix
-russha	kaz	orısha	fix
+russha	kaz	orısha	warn	sabaqlıqta bar; iyesi tekseredi
 lekin	kaz	biraq	warn	sózlikte bar, biraq iyesi «biraq» dı qáleydi
 ertalab	uzb	azanda	fix
 ertalap	uzb	azanda	fix

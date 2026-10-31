@@ -19,3 +19,10 @@ test("unknown: jeke tırnaq belgileri sózdiń shetinde qalmaydı", () => {
   assert.deepEqual(unknown("‘awıl’ hám ‘biz’"), []);
   assert.deepEqual(unknown("“awıl”"), []);
 });
+
+test("úlken Í sózlikte tabıladı (í → ı)", async () => {
+  const { unknown, known } = await import("../skills/qaraqalpaq-tili/scripts/lib/dict.mjs");
+  assert.deepEqual(unknown("Ídıs"), []);
+  assert.deepEqual(unknown("Íqlas Ídıs"), []);
+  assert.equal(known("ídıs"), true);
+});

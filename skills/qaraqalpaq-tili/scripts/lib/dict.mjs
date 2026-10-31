@@ -28,6 +28,7 @@ function load() {
 const ALLOW = ["direct", "komment", "instagram", "telegram", "reel", "video", "sklad", "tovar", "kassa", "nasiya", "perevod", "programma", "qáte", "biznes", "onlayn", "demo"];
 
 export function known(w) {
+  w = w.replace(/í/g, "ı"); // JS: "Í".toLowerCase() → "í", qaraqalpaqsha ı kerek
   if (ALLOW.some((a) => w.startsWith(a))) return true;
   const d = load();
   // Sózlikte «хәм» → «xám» sıyaqlı: h/x ekewin de tekseremiz.
@@ -42,7 +43,7 @@ export function unknown(text) {
   const out = new Set();
   for (const [raw] of text.matchAll(WORD_RE)) {
     if (raw.length < 4 || /[A-Z].*[A-Z]/.test(raw.slice(1))) continue;
-    const w = raw.toLowerCase().replace(/[’'‘ʻ]/g, "");
+    const w = raw.toLowerCase().replace(/í/g, "ı").replace(/[’'‘ʻ]/g, "");
     if (/[ýşçğäöüň]/.test(w) || !known(w)) out.add(w);
   }
   return [...out];

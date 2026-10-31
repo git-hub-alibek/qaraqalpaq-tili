@@ -46,3 +46,8 @@ test("CLI: joq fayl -> exit 1, stderr 'tabılmadı'", () => {
 test("CLI: --soz bos -> qollanıw", () => {
   assert.match(execFileSync("node", [CLI, "--soz"], { encoding: "utf8" }), /Qollanıw/);
 });
+test("qazaq kirill háripleri і, ұ, һ eskertiledi", () => {
+  const r = checkText("Біз келдік");
+  assert.ok(r.hits.some((h) => h.lang === "kaz" && h.action === "warn" && h.word === "Біз"));
+  assert.equal(checkText("Бул ушын керек").hits.length, 0);
+});

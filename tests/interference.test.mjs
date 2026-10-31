@@ -41,3 +41,11 @@ test("túrk nuqtalı İ", () => {
   assert.equal(fix("ŞİMDİ"), "HÁZIR");
   assert.equal(detect("ŞİMDİ")[0].lang, "tur");
 });
+test("ç avtomat ch-ǵa almastırılmaydı (çay → shay, chay emes), tek eskertiledi", () => {
+  assert.equal(fix("çay"), "çay");
+  assert.equal(detect("çay")[0].action, "warn");
+});
+test("Í: detect lower() í emes ı beredi", () => {
+  assert.equal(detect("ÚSHIN")[0].lang, "kaz");
+  assert.equal(detect("QÍZMET")[0].right, "xızmet");
+});
