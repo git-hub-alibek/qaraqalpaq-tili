@@ -9,6 +9,37 @@ Qálegen AI (Claude, Codex, Antigravity, GitHub Copilot) usı repo qosılǵanda 
 grammatika qaǵıydaların saqlaw. Nátiyje test toplamında sanda ólshenedi («hesh qáteliksiz» —
 maqset, kepillik emes).
 
+## Eń tiykarǵı talap: basqa túrkiy tillerdi aralastırmaw
+
+AI qazaq, qırǵız, ózbek, túrk (hám túrkmen, tatar) tilleriniń sózlerin, qosımtaların hám
+háriplerin qaraqalpaq tekstine qospawı kerek. Bul skilldiń birinshi wazıypası.
+
+- `reference/05-leksika.md` hár til ushın bólek keste beredi: «qazaqsha → qaraqalpaqsha»,
+  «qırǵızsha → …», «ózbekshe → …», «túrkshe → …». Hár qatarda mısal gáp boladı.
+- Qosımtalardıń aralasıwı bólek kórsetiledi: qazaqsha -ǵan/-etin, -dıǵın («isleydiǵin»),
+  ózbekshe -yapti/-moqda, túrkshe -iyor/-mak hám t.b. Qaraqalpaqsha durısı qasında jazıladı.
+- Háripler: qaraqalpaq álipbesinde joq háripler (latında ş ç ğ ö ü ä ý ň o' g', kirillde і ұ һ)
+  tabılsa, check.mjs onı qáte dep kórsetedi.
+- `check.mjs` hár gúmanlı sózge belgi qoyadı: «qazaqsha boliwı múmkin: úshin → ushın».
+  Ol ushın skriptte til-marker dizimi boladı (`data/interference.tsv`: sóz, til, durısı).
+- Test toplamında hár til ushın keminde 50 jup boladı. Esabat procentti tilge bólip kórsetedi.
+
+## Kirill jazıwı (jası úlken paydalanıwshılar ushın)
+
+Kóp adamlar kirill jazıwında isleydi. Skill eki jazıwda da isleydi:
+
+- **Jazıw:** paydalanıwshı kirillde jazsa yamasa «kirillshe jaz» dese, AI juwaptı kirillde beredi.
+  Ishki tekseriw latın formasında júredi: AI latında oylaydı, check.mjs penen tekseredi, keyin
+  `--to-kirill` menen ótkeredi. Sonda bir qaǵıydalar toplamı eki jazıwǵa da isleydi.
+- **check.mjs:** kirill tekstti de qabıl etedi (ózi latınǵa ótkerip tekseredi, nátiyjeni kirillde
+  qaytaradı). Jańa komandalar: `--to-kirill "tekst"`, `--to-latin "текст"`.
+- **Ótkeriw qaǵıydaları** `reference/07-kirill.md` faylında: hárip kestesi (á↔ә, ǵ↔ғ, q↔қ,
+  ń↔ң, ó↔ө, ú↔ү, ı↔ы, h↔ҳ, x↔х, sh↔ш, ch↔ч, ya↔я, yu↔ю …) hám qıyın jaǵdaylar: w (ў yamasa у),
+  sóz basındaǵı e/э, orıs sózleri (ь, ъ, ц, щ), bas hárip.
+- **Kirill README:** `README.kirill.md`. Ornatıw hám paydalanıw kirillde, ápiwayı tilde jazıladı.
+- Testler: hár test jupınıń kirill nusqası da tekseriledi (latın → kirill → latın ózgerissiz
+  qaytıwı kerek).
+
 ## Derekler
 
 | derek | jaǵdayı | repoǵa ne túsedi |
@@ -24,7 +55,8 @@ jergilikli qaladı, `.data/` `.gitignore`'da.
 
 ```
 qaraqalpaq-tili/
-  README.md                     qaraqalpaqsha + inglisshe, ornatıw hár AI ushın
+  README.md                     qaraqalpaqsha (latın) + inglisshe, ornatıw hár AI ushın
+  README.kirill.md              qaraqalpaqsha kirillde
   LICENSE                       kod: MIT; sóz dizimi: derek kórsetiw shárti menen
   skills/qaraqalpaq-tili/       TIYKARǴI DEREK
     SKILL.md                    qısqa: tártip + eń zárúr qaǵıydalar + fayllar
@@ -35,7 +67,8 @@ qaraqalpaq-tili/
       04-sintaksis.md           sóz tártibi, gáp túrleri, baylanıstırıwshılar
       05-leksika.md             qazaq/ózbek/orıs sózleri → qaraqalpaqsha (qáte → durıs kestesi)
       06-stil-punktuaciya.md    tınıs belgileri, rásmiy hám sóylew stili, sanlar, sáneler
-    data/heads.txt words.txt lexicon.txt
+      07-kirill.md              latın ↔ kirill ótkeriw qaǵıydaları
+    data/heads.txt words.txt lexicon.txt interference.tsv
     scripts/check.mjs           imla tekseriw, --soz, --kirill (Node 18+, paketsiz)
   AGENTS.md                     Codex + Antigravity ushın (build jasaydı)
   .github/copilot-instructions.md  Copilot ushın (build jasaydı)
@@ -86,6 +119,9 @@ Hár qaǵıydanıń ID'i bar, test jupları usı ID'ge silteme beredi.
 MCP server, veb sayt, morfologiyalıq analizator (sóz túbirin qosımtalardan ajıratıw) — keyin.
 
 ## Ashıq sorawlar
+
+- Kirillde «w» qalay jazıladı: hámme jerde «ў» be («аўыл»), yamasa dawıslıdan keyin «у»
+  («ауыл»)? 7 tomnıń skanınan tekseriledi hám iyesi tastıyıqlaydı.
 
 - Antigravity skills ushın papka atı (`.agent/skills/` yamasa basqa) — iske asırǵanda házirgi
   hújjetten tekseriledi; birinshi versiyada `AGENTS.md` jetkilikli.
