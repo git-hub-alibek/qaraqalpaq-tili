@@ -1,0 +1,13 @@
+{
+  "name": "qaraqalpaq-tili",
+  "version": "0.1.0",
+  "description": "Qaraqalpaq tili skill: imla, grammatika, latın/kirill, basqa túrkiy tillerdi aralastırmaw",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "build": "node tools/build.mjs",
+    "eval": "node tests/run.mjs"
+  }
+}

@@ -1,0 +1,101 @@
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const SKILL = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
+const DATA = path.join(SKILL, "data");
+// Tomlardıń tolıq teksti repoda joq; bar bolsa (jergilikli) article() onı da paydalanadı.
+const TOMLAR = process.env.KK_TOMLAR || path.join(SKILL, "..", "..", ".data", "karakalpak-imla", "data", "tomlar");
+export const WORD_RE = /[A-Za-zÁáǴǵÍıŃńÓóÚúÝýŞşÇçĞğÄäÖöÜüŇň'’-]+/g;
+
+/* ---------------------------------------------------- sózlik */
+let dict;
+function load() {
+  if (dict) return dict;
+  const words = new Set();
+  const heads = new Set();
+  for (const line of fs.readFileSync(path.join(DATA, "words.txt"), "utf8").split("\n")) if (line) words.add(line.split("\t")[0]);
+  for (const line of fs.readFileSync(path.join(DATA, "heads.txt"), "utf8").split("\n")) {
+    const h = line.trim();
+    if (!h) continue;
+    heads.add(h);
+    const stem = h.replace(/(ı|i|u|ú)?w$/, ""); // feyil: «islew» → «isle»
+    if (stem !== h && stem.length >= 3) heads.add(stem);
+  }
+  dict = { words, heads, list: [...heads] };
+  return dict;
+}
+const ALLOW = ["direct", "komment", "instagram", "telegram", "reel", "video", "sklad", "tovar", "kassa", "nasiya", "perevod", "programma", "qáte", "biznes", "onlayn", "demo"];
+
+export function known(w) {
+  if (ALLOW.some((a) => w.startsWith(a))) return true;
+  const d = load();
+  // Sózlikte «хәм» → «xám» sıyaqlı: h/x ekewin de tekseremiz.
+  for (const v of w.includes("h") ? [w, w.replace(/h/g, "x")] : [w]) {
+    if (d.words.has(v) || d.heads.has(v)) return true;
+    for (let i = v.length - 1; i >= 3; i--) if (d.heads.has(v.slice(0, i))) return true;
+  }
+  return false;
+}
+
+export function unknown(text) {
+  const out = new Set();
+  for (const [raw] of text.matchAll(WORD_RE)) {
+    if (raw.length < 4 || /[A-Z].*[A-Z]/.test(raw.slice(1))) continue;
+    const w = raw.toLowerCase().replace(/[’']/g, "");
+    if (/[ýşçğäöüň]/.test(w) || !known(w)) out.add(w);
+  }
+  return [...out];
+}
+
+function dist(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    let best = i;
+    for (let j = 1; j <= b.length; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      best = Math.min(best, cur[j]);
+    }
+    if (best > max) return max + 1;
+    prev = cur;
+  }
+  return prev[b.length];
+}
+
+export function suggest(w) {
+  const stem = w.slice(0, Math.max(4, Math.min(w.length, 7)));
+  return load()
+    .list.filter((h) => h[0] === w[0])
+    .map((h) => ({ h, d: dist(stem, h.slice(0, stem.length), 2) }))
+    .filter((x) => x.d <= 2)
+    .sort((a, b) => a.d - b.d || a.h.length - b.h.length)
+    .slice(0, 3)
+    .map((x) => x.h);
+}
+
+/** Sózdiń maqalası: lexicon.txt qısqa túsindirmesi + tomlardaǵı tolıq maqala (bas sóz úlken háripler menen baslanadı). */
+export function article(word) {
+  const w = word.toLowerCase();
+  const short = fs.readFileSync(path.join(DATA, "lexicon.txt"), "utf8").split("\n").filter((l) => l.split("\t")[0] === w);
+  const up = w.toUpperCase();
+  const full = [];
+  for (const f of fs.existsSync(TOMLAR) ? fs.readdirSync(TOMLAR).sort() : []) {
+    const lines = fs.readFileSync(path.join(TOMLAR, f), "utf8").split("\n");
+    let page = "";
+    for (let i = 0; i < lines.length; i++) {
+      if (lines[i].startsWith("=== ")) page = lines[i].replace(/=/g, "").trim();
+      if (lines[i].startsWith(`${up} `)) {
+        const body = [lines[i]];
+        for (let j = i + 1; j < lines.length && j < i + 25; j++) {
+          if (/^[A-ZÁǴÍŃÓÚ][A-ZÁǴÍŃÓÚ-]+ [a-zı]{1,6}\./.test(lines[j]) || lines[j].startsWith("=== ")) break;
+          body.push(lines[j]);
+        }
+        full.push(`[${page}]\n${body.join("\n").trim()}`);
+      }
+    }
+  }
+  return [...(short.length ? ["Qısqa: " + short.map((l) => l.split("\t")[1]).join(" | ")] : []), ...full].join("\n\n") || `«${word}» sózlikte bas sóz retinde tabılmadı. Uqsas: ${suggest(w).join(", ") || "—"}`;
+}
+

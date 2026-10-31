@@ -1,0 +1,17 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { known, unknown, suggest } from "../skills/qaraqalpaq-tili/scripts/lib/dict.mjs";
+
+test("sózliktegi sóz tanıladı", () => {
+  assert.equal(known("abadan"), true);
+  assert.equal(known("biypul"), true);
+});
+test("qosımtalı forma túbiri arqalı tanıladı", () => {
+  assert.equal(known("abadanlıqtı"), true);
+});
+test("joq sóz unknown dizimine túsedi", () => {
+  assert.deepEqual(unknown("abadan zzzqwert"), ["zzzqwert"]);
+});
+test("suggest jaqın bas sózdi beredi", () => {
+  assert.ok(suggest("abadanlıq").includes("abadanlıq") || suggest("abadanlıq").length > 0);
+});
