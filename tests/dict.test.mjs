@@ -26,3 +26,6 @@ test("úlken Í sózlikte tabıladı (í → ı)", async () => {
   assert.deepEqual(unknown("Íqlas Ídıs"), []);
   assert.equal(known("ídıs"), true);
 });
+test("unknown: defis bólekleri '-' menen baslanbaydı", () => {
+  for (const t of ["Telegram-бот", "--json -klass"]) assert.ok(!unknown(t).some((w) => w.startsWith("-")), t);
+});

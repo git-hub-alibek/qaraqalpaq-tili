@@ -6,7 +6,7 @@ const SKILL = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", ".."
 const DATA = path.join(SKILL, "data");
 // Tomlardıń tolıq teksti repoda joq; bar bolsa (jergilikli) article() onı da paydalanadı.
 const TOMLAR = process.env.KK_TOMLAR || path.join(SKILL, "..", "..", ".data", "karakalpak-imla", "data", "tomlar");
-export const WORD_RE = /[A-Za-zÁáǴǵÍıŃńÓóÚúÝýŞşÇçĞğÄäÖöÜüŇňŊŋİ'’‘ʻ-]+/g;
+export const WORD_RE = /[A-Za-zÁáǴǵÍıŃńÓóÚúÝýŞşÇçĞğÄäÖöÜüŇňŊŋÑñŪūŽžƏəİ'’‘ʻ-]+/g;
 
 /* ---------------------------------------------------- sózlik */
 let dict;
@@ -41,7 +41,8 @@ export function known(w) {
 
 export function unknown(text) {
   const out = new Set();
-  for (const [raw] of text.matchAll(WORD_RE)) {
+  for (const [raw0] of text.matchAll(WORD_RE)) {
+    const raw = raw0.replace(/^-+|-+$/g, ""); // «--json», «Telegram-» → defis bólekleri emes
     if (raw.length < 4 || /[A-Z].*[A-Z]/.test(raw.slice(1))) continue;
     const w = raw.toLowerCase().replace(/í/g, "ı").replace(/[’'‘ʻ]/g, "");
     if (/[ýşçğäöüň]/.test(w) || !known(w)) out.add(w);

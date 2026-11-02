@@ -51,3 +51,8 @@ test("qazaq kirill háripleri і, ұ, һ eskertiledi", () => {
   assert.ok(r.hits.some((h) => h.lang === "kaz" && h.action === "warn" && h.word === "Біз"));
   assert.equal(checkText("Бул ушын керек").hits.length, 0);
 });
+test("qazaq/tatar/túrkmen latın háripleri ñ, ū tabıladı", () => {
+  const r = checkText("Meniñ ūlım keldi");
+  assert.ok(r.hits.length >= 2);
+  assert.ok(r.fixed.includes("Meniń"));
+});

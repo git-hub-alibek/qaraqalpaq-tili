@@ -3,7 +3,7 @@ import { match } from "./interference.mjs";
 
 const LETTERS = [
   [/ý/g, "y"], [/Ý/g, "Y"], [/ş/g, "sh"], [/Ş/g, "Sh"], [/ğ/g, "ǵ"], [/Ğ/g, "Ǵ"],
-  [/İ/g, "I"], [/ä/g, "á"], [/Ä/g, "Á"], [/ö/g, "ó"], [/Ö/g, "Ó"], [/ü/g, "ú"], [/Ü/g, "Ú"], [/[ňŋ]/g, "ń"], [/Ň/g, "Ń"],
+  [/İ/g, "I"], [/ä/g, "á"], [/Ä/g, "Á"], [/ö/g, "ó"], [/Ö/g, "Ó"], [/ü/g, "ú"], [/Ü/g, "Ú"], [/[ňŋ]/g, "ń"], [/Ň/g, "Ń"], [/ñ/g, "ń"], [/Ñ/g, "Ń"],
 ];
 const keepCase = (src, to) =>
   src.length > 1 && src === src.toUpperCase() ? to.toUpperCase() : src[0] !== src[0].toLowerCase() ? to[0].toUpperCase() + to.slice(1) : to;

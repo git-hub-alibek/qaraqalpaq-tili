@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import { WORD_RE } from "./dict.mjs";
 
 const FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..", "data", "interference.tsv");
-export const FOREIGN_LETTERS = /[ýşçğäöüňŋ]|[og]['‘’ʻ]/i;
+export const FOREIGN_LETTERS = /[ýşçğäöüňŋñūžə]|[og]['‘’ʻ]/i;
 // Túrk nuqtalı İ: toLowerCase() onı «i + nuqta» etedi, sonlıqtan aldın I ge ótkeremiz.
 export const lower = (w) => w.replace(/İ/g, "I").toLowerCase().replace(/í/g, "ı");
 let rows;
