@@ -35,7 +35,7 @@ Durıs: qáte · Qáte: qate
 Derek: Iyesiniń dúzetiwi, 2026; Ana tili 10-klass (2022), 11-bet (durıs forma)
 
 ### Q-05-005 · kób → kóp (kaz)
-Qaǵıyda: Qazaqsha forma bolıwı múmkin: «kób» ornına «kóp»; tek eskertiledi (sabaqlıqta bar (bóliw belgisi: kób+irek); iyesi tekseredi).
+Qaǵıyda: Qazaqsha «kób» jazılmaydı; qaraqalpaqsha «kóp».
 Durıs: kóp · Qáte: kób
 Derek: Iyesiniń dúzetiwi, 2026; Ana tili 10-klass (2022), 4-bet (durıs forma)
 
@@ -138,12 +138,12 @@ Durıs: azanǵı · Qáte: ertalabki
 Derek: Iyesiniń dúzetiwi, 2026; Ana tili 10-klass (2022), 214-bet (durıs forma)
 
 ### Q-05-025 · uchun → ushın (uzb)
-Qaǵıyda: Ózbekshe forma bolıwı múmkin: «uchun» ornına «ushın»; tek eskertiledi (sabaqlıqta bar (ózbekshe baspa maǵlıwmatı)).
+Qaǵıyda: Ózbekshe «uchun» jazılmaydı; qaraqalpaqsha «ushın».
 Durıs: ushın · Qáte: uchun
 Derek: Ana tili 10-klass (2022), 1-bet (durıs forma)
 
 ### Q-05-026 · bilan → menen (uzb)
-Qaǵıyda: Ózbekshe forma bolıwı múmkin: «bilan» ornına «menen»; tek eskertiledi (sózlikte bar).
+Qaǵıyda: Ózbekshe «bilan» jazılmaydı; qaraqalpaqsha «menen».
 Durıs: menen · Qáte: bilan
 Derek: Ana tili 10-klass (2022), 3-bet (durıs forma)
 
@@ -254,7 +254,7 @@ Durıs: qanday · Qáte: kandai
 Derek: Ana tili 10-klass (2022), 7-bet (durıs forma)
 
 ### Q-05-047 · bugin → búgin (kaz)
-Qaǵıyda: Qazaqsha forma bolıwı múmkin: «bugin» ornına «búgin»; tek eskertiledi (sózlikte bar).
+Qaǵıyda: Qazaqsha «bugin» jazılmaydı; qaraqalpaqsha «búgin».
 Durıs: búgin · Qáte: bugin
 Derek: Ana tili 10-klass (2022), 13-bet (durıs forma)
 

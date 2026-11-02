@@ -3,7 +3,7 @@
 nemese	kaz	yamasa	fix
 qazir	kaz	házir	fix
 qate	kaz	qáte	fix
-kób	kaz	kóp	warn	sabaqlıqta bar (bóliw belgisi: kób+irek); iyesi tekseredi
+kób	kaz	kóp	fix	iyesiniń dúzetiwi; sózlik/kitap ushırasıwı — shawqım
 dúken	kaz	dúkan	fix
 qızmet	kaz	xızmet	fix
 tegin	kaz	biypul	warn	sabaqlıqta bar; iyesi tekseredi
@@ -23,8 +23,8 @@ lekin	kaz	biraq	warn	sózlikte bar, biraq iyesi «biraq» dı qáleydi
 ertalab	uzb	azanda	fix
 ertalap	uzb	azanda	fix
 ertalabki	uzb	azanǵı	fix
-uchun	uzb	ushın	warn	sabaqlıqta bar (ózbekshe baspa maǵlıwmatı)
-bilan	uzb	menen	warn	sózlikte bar
+uchun	uzb	ushın	fix	iyesiniń dúzetiwi; sózlik/kitap ushırasıwı — shawqım
+bilan	uzb	menen	fix	iyesiniń dúzetiwi; sózlik/kitap ushırasıwı — shawqım
 yaxshi	uzb	jaqsı	fix
 kerak	uzb	kerek	fix
 faol	uzb	aktiv	fix
@@ -45,7 +45,7 @@ nasıl	tur	qalay	fix
 bügün	kir	búgin	fix
 jakshı	kir	jaqsı	fix
 kandai	kir	qanday	fix
-bugin	kaz	búgin	warn	sózlikte bar
+bugin	kaz	búgin	fix	iyesiniń dúzetiwi; sózlik/kitap ushırasıwı — shawqım
 úchún	kir	ushın	fix
 búgún	kir	búgin	warn	sabaqlıqta bar
 jaqshı	kir	jaqsı	fix

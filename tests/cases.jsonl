@@ -2,7 +2,7 @@
 {"qate":"Men nemese dedim.","durıs":"Men yamasa dedim.","til":"kaz","qaǵıyda":"Q-05-002"}
 {"qate":"Men qazir dedim.","durıs":"Men házir dedim.","til":"kaz","qaǵıyda":"Q-05-003"}
 {"qate":"Men qate dedim.","durıs":"Men qáte dedim.","til":"kaz","qaǵıyda":"Q-05-004"}
-{"qate":"Men kób dedim.","durıs":"Men kób dedim.","til":"kaz","qaǵıyda":"Q-05-005","tek_tabıw":true}
+{"qate":"Men kób dedim.","durıs":"Men kóp dedim.","til":"kaz","qaǵıyda":"Q-05-005"}
 {"qate":"Men dúken dedim.","durıs":"Men dúkan dedim.","til":"kaz","qaǵıyda":"Q-05-006"}
 {"qate":"Men qızmet dedim.","durıs":"Men xızmet dedim.","til":"kaz","qaǵıyda":"Q-05-007"}
 {"qate":"Men tegin dedim.","durıs":"Men tegin dedim.","til":"kaz","qaǵıyda":"Q-05-008","tek_tabıw":true}
@@ -22,8 +22,8 @@
 {"qate":"Men ertalab dedim.","durıs":"Men azanda dedim.","til":"uzb","qaǵıyda":"Q-05-022"}
 {"qate":"Men ertalap dedim.","durıs":"Men azanda dedim.","til":"uzb","qaǵıyda":"Q-05-023"}
 {"qate":"Men ertalabki dedim.","durıs":"Men azanǵı dedim.","til":"uzb","qaǵıyda":"Q-05-024"}
-{"qate":"Men uchun dedim.","durıs":"Men uchun dedim.","til":"uzb","qaǵıyda":"Q-05-025","tek_tabıw":true}
-{"qate":"Men bilan dedim.","durıs":"Men bilan dedim.","til":"uzb","qaǵıyda":"Q-05-026","tek_tabıw":true}
+{"qate":"Men uchun dedim.","durıs":"Men ushın dedim.","til":"uzb","qaǵıyda":"Q-05-025"}
+{"qate":"Men bilan dedim.","durıs":"Men menen dedim.","til":"uzb","qaǵıyda":"Q-05-026"}
 {"qate":"Men yaxshi dedim.","durıs":"Men jaqsı dedim.","til":"uzb","qaǵıyda":"Q-05-027"}
 {"qate":"Men kerak dedim.","durıs":"Men kerek dedim.","til":"uzb","qaǵıyda":"Q-05-028"}
 {"qate":"Men faol dedim.","durıs":"Men aktiv dedim.","til":"uzb","qaǵıyda":"Q-05-029"}
@@ -44,7 +44,7 @@
 {"qate":"Men bügün dedim.","durıs":"Men búgin dedim.","til":"kir","qaǵıyda":"Q-05-044","jazıw":["latin"]}
 {"qate":"Men jakshı dedim.","durıs":"Men jaqsı dedim.","til":"kir","qaǵıyda":"Q-05-045"}
 {"qate":"Men kandai dedim.","durıs":"Men qanday dedim.","til":"kir","qaǵıyda":"Q-05-046"}
-{"qate":"Men bugin dedim.","durıs":"Men bugin dedim.","til":"kaz","qaǵıyda":"Q-05-047","tek_tabıw":true}
+{"qate":"Men bugin dedim.","durıs":"Men búgin dedim.","til":"kaz","qaǵıyda":"Q-05-047"}
 {"qate":"Men úchún dedim.","durıs":"Men ushın dedim.","til":"kir","qaǵıyda":"Q-05-048"}
 {"qate":"Men búgún dedim.","durıs":"Men búgún dedim.","til":"kir","qaǵıyda":"Q-05-049","tek_tabıw":true}
 {"qate":"Men jaqshı dedim.","durıs":"Men jaqsı dedim.","til":"kir","qaǵıyda":"Q-05-050"}
@@ -62,7 +62,7 @@
 {"qate":"İlim jolı uzaq.","durıs":"Ilim jolı uzaq.","til":"tur","qaǵıyda":"Q-01-004"}
 {"qate":"Bul úshin kerek.","durıs":"Bul ushın kerek.","til":"kaz","qaǵıyda":"Q-01-004"}
 {"qate":"Bul qate jazıw.","durıs":"Bul qáte jazıw.","til":"kaz","qaǵıyda":"Q-01-005"}
-{"qate":"Kób adam keldi.","durıs":"Kób adam keldi.","til":"kaz","qaǵıyda":"Q-01-005","tek_tabıw":true,"eskertiw":"qatar warn boldı (fix round 1B)"}
+{"qate":"Kób adam keldi.","durıs":"Kóp adam keldi.","til":"kaz","qaǵıyda":"Q-01-005"}
 {"qate":"Qazir keledi.","durıs":"Házir keledi.","til":"kaz","qaǵıyda":"Q-01-010"}
 {"qate":"Ol qızmet kórsetedi.","durıs":"Ol xızmet kórsetedi.","til":"kaz","qaǵıyda":"Q-01-010"}
 {"qate":"Búgún mektepke bardım.","durıs":"Búgún mektepke bardım.","til":"kir","qaǵıyda":"Q-02-002","tek_tabıw":true,"eskertiw":"qatar warn boldı (fix round 1B)"}
