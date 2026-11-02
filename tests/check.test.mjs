@@ -51,6 +51,22 @@ test("qazaq kirill háripleri і, ұ, һ eskertiledi", () => {
   assert.ok(r.hits.some((h) => h.lang === "kaz" && h.action === "warn" && h.word === "Біз"));
   assert.equal(checkText("Бул ушын керек").hits.length, 0);
 });
+test("aralas álipbe: kóbirek latın sóz bolsa tekst latın, kirill sóz tiyilmeydi", () => {
+  const t = "[Кирилл](x) Men qwertyuz dedim";
+  const r = checkText(t);
+  assert.equal(r.script, "latin");
+  assert.ok(r.unknown.some((u) => u.word === "qwertyuz"));
+  assert.equal(r.fixed, t);
+});
+test("aralas álipbe: latın tekstte tırnaqtaǵı kirill sóz ózgermeydi, biraq tabıladı", () => {
+  const t = "Bul sóz «үшін» qazaqsha";
+  const r = checkText(t);
+  assert.equal(r.fixed, t);
+  assert.ok(r.hits.some((h) => h.lang === "kaz"));
+});
+test("aralas álipbe: latın kópshilik bolsa latın qáte dúzetiledi", () => {
+  assert.ok(checkText("Kirill: Мен. Men kerak dedim").fixed.includes("kerek"));
+});
 test("qazaq/tatar/túrkmen latın háripleri ñ, ū tabıladı", () => {
   const r = checkText("Meniñ ūlım keldi");
   assert.ok(r.hits.length >= 2);

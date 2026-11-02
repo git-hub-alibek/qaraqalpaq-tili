@@ -10,7 +10,7 @@ description: Use whenever writing, translating, editing or proofreading Karakalp
 ## Tártip
 1. Tómendegi eń zárúr qaǵıydalar tiykarǵı bólim. `reference/05-leksika.md` faylın (86 KB) tolıq oqıma: basqa tillerdiń aralasıwın `check.mjs` tutadı (ishinde tolıq interference kestesi bar). Bir sózdi tekseriw ushın faylda sol sózdi izle, mısalı: `grep -n "menen" reference/05-leksika.md`.
 2. Tekstti latın álipbesinde (2016) jaz. Paydalanıwshı kirillde jazsa yamasa «kirillshe» dese, juwaptı kirillde qaytar: w háribi hámme jerde «ў» (hesh qashan «у» emes).
-3. Tayın tekstti tekser (komandalar skill papkasınan, `skills/qaraqalpaq-tili`, iske tústi): `node scripts/check.mjs "tekst"` (kirill de boladı). Basqa tilden kelgen sózlerdi mindetli dúzet; «sózlikte joq» sózlerdi tek haqıyqıy qáte bolsa dúzet.
+3. Tayın tekstti tekser (komandalar skill papkasınan, `skills/qaraqalpaq-tili`, iske túsiriledi): `node scripts/check.mjs "tekst"` (kirill de boladı). Basqa tilden kelgen sózlerdi mindetli dúzet; «sózlikte joq» sózlerdi tek haqıyqıy qáte bolsa dúzet.
 4. Kirillge ótkeriw: `node scripts/check.mjs --to-kirill "tekst"`. Sózdiń mánisi: `node scripts/check.mjs --soz <sóz>`.
 
 ## Eń zárúr qaǵıydalar

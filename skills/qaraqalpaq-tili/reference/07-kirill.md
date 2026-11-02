@@ -60,7 +60,7 @@ Durıs: Shımbay – Шымбай, ÚY – ҮЙ, SHAHAR – ШАҲАР · Kemshi
 Derek: translit.mjs (iyesi tastıyıqlaǵan)
 
 ### Q-07-010 · Aralas tekst: brend atları latınsha qaladı
-Qaǵıyda: Kirill tekstte brend hám programma atları latınsha qaladı: check.mjs kirill tekstti tekseregende latın sózlerge tiymeydi. Al --to-kirill latın sózlerdiń bárin kirillge ótkeredi, sonlıqtan brendlerdi qolda qaytarıń.
+Qaǵıyda: Kirill tekstte brend hám programma atları latınsha qaladı: check.mjs kirill tekstti tekseregende latın sózlerge tiymeydi. Skript tekstti kóbirek qollanılǵan álipbe boyınsha tekseredi; ekinshi álipbedegi sózlerde basqa til sózleri hám háripleri izlenedi, biraq olar ózgertilmeydi. Al --to-kirill latın sózlerdiń bárin kirillge ótkeredi, sonlıqtan brendlerdi qolda qaytarıń.
 Durıs: Аўыл TexnoPOS ушын, Telegram, Instagram · Qáte: Технопос, Телеграм
 Derek: translit.mjs hám check.mjs (iyesi tastıyıqlaǵan); Iyesiniń dúzetiwi, 2026 (brend atları ózgermeydi)
 

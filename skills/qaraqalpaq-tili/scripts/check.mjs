@@ -18,43 +18,55 @@ const LANG = { kaz: "qazaqsha", kir: "qırǵızsha", uzb: "ózbekshe", tur: "tú
 const stripApos = (w) => w.toLowerCase().replace(/[’'‘ʻ]/g, "");
 
 const KAZ_WORD = /[А-ЯЁӘҒҚҢӨҮЎҲҺІҰа-яёәғқңөүўҳһіұ]*[ІіҰұҺһ][А-ЯЁӘҒҚҢӨҮЎҲҺІҰа-яёәғқңөүўҳһіұ]*/g;
-const LATIN_TOKEN = /[A-Za-zÀ-ɏʻ][A-Za-zÀ-ɏ0-9’'‘ʻ]*/g;
-const PH = "\u0001";
+const LATIN_TOKEN = /[A-Za-zÀ-ɏəʻ][A-Za-zÀ-ɏə0-9’'‘ʻ]*/g;
+const KIR_TOKEN = /[А-ЯЁӘҒҚҢӨҮЎҲҺІҰа-яёәғқңөүўҳһіұ]+/g;
+const PH = "";
 const PH_RE = new RegExp(PH + "([0-9]+)" + PH, "g");
+const count = (t, re) => (t.match(re) || []).length;
+// Álipbe sózlerdiń kópshiligi boyınsha (teń bolsa — kirill).
+const scriptOf = (t) => (isKirill(t) && count(t, KIR_TOKEN) >= count(t, LATIN_TOKEN) ? "kirill" : "latin");
+// Az álipbedegi sózden tabılǵan hit: src — sózdiń óz álipbesi (report() ushın), JSON-ǵa túspeydi.
+const withSrc = (src) => (h) => Object.defineProperty(h, "src", { value: src });
 
 export function checkText(text) {
-  const kir = isKirill(text);
-  let latin = text;
+  const kir = scriptOf(text) === "kirill";
+  // Az álipbedegi sózler orın tutqıshpen qorǵaladı: ózgertilmeydi, sózlikten tekserilmeydi.
   const saved = [];
-  if (kir) {
-    // Kirill tekstte latın sózler (brendler) tiyilmeydi: orın tutqıshpen qorǵaladı
-    latin = toLatin(text.replace(LATIN_TOKEN, (t) => PH + (saved.push(t) - 1) + PH));
-  }
-  const hits = kir ? [...detect(latin), ...detect(saved.join(" ")).map((h) => Object.defineProperty(h, "keepLatin", { value: true }))] : detect(latin);
+  const mask = (t) => PH + (saved.push(t) - 1) + PH;
+  const masked = text.replace(kir ? LATIN_TOKEN : KIR_TOKEN, mask);
+  const latin = kir ? toLatin(masked) : masked;
+  const minority = saved.join(" ");
+  const hits = [...detect(latin), ...detect(kir ? minority : toLatin(minority)).map(withSrc(kir ? "latin" : "kirill"))];
   // Qazaq kirill háripleri і, ұ, һ: translit olardı ótkeredi, biraq eskertiw kerek
-  if (kir) for (const [w] of text.matchAll(KAZ_WORD)) hits.push({ word: w, lang: "kaz", right: toLatin(w), action: "warn", note: "qazaq hárpi: і/ұ/һ" });
+  for (const [w] of text.matchAll(KAZ_WORD)) {
+    const h = { word: w, lang: "kaz", right: toLatin(w), action: "warn", note: "qazaq hárpi: і/ұ/һ" };
+    hits.push(kir ? h : withSrc("kirill")(h));
+  }
   const fixedLatin = fix(latin);
   // unknown() apostrofsız, detect() apostroflı — salıstırıw aldınan apostrofsız etiledi
   const hitWords = new Set(hits.map((h) => stripApos(h.word)));
   const unk = unknown(fixedLatin.replace(PH_RE, " "))
     .filter((w) => !hitWords.has(stripApos(w)))
     .map((w) => ({ word: w, suggest: suggest(w) }));
-  const fixed = kir ? toKirill(fixedLatin).replace(PH_RE, (_, i) => saved[+i]) : fixedLatin;
+  const fixed = (kir ? toKirill(fixedLatin) : fixedLatin).replace(PH_RE, (_, i) => saved[+i]);
   return { script: kir ? "kirill" : "latin", fixed, hits, unknown: unk };
 }
 
 function report(r, original) {
-  const out = (s) => (r.script === "kirill" ? toKirill(s) : s);
+  const out = (s, script = r.script) => (script === "kirill" ? toKirill(s) : s);
   const lines = [];
   lines.push(r.fixed !== original ? "=== Dúzetilgen tekst ===\n" + r.fixed + "\n" : "=== Avtomat dúzetiw kerek bolmadı ===\n");
   if (r.hits.length) {
     lines.push(`=== Basqa tilden kelgen sózler: ${r.hits.length} ===`);
-    for (const h of r.hits) lines.push(`- ${h.keepLatin ? h.word : out(h.word)} (${LANG[h.lang] ?? h.lang}) → ${(h.keepLatin ? h.right : out(h.right)) || "?"}${h.action === "warn" ? " [tekseriń]" : ""}${h.note ? " — " + h.note : ""}`);
+    for (const h of r.hits) {
+      const sc = h.src ?? r.script;
+      lines.push(`- ${out(h.word, sc)} (${LANG[h.lang] ?? h.lang}) → ${out(h.right, sc) || "?"}${h.action === "warn" ? " [tekseriń]" : ""}${h.note ? " — " + h.note : ""}`);
+    }
   }
   if (r.unknown.length) {
     lines.push(`=== Sózlikte joq (gúmanlı) sózler: ${r.unknown.length} ===`);
     lines.push("(Qosımtalı forma, at yamasa jańa sóz durıs bolıwı múmkin — tek haqıyqıy qátelerdi dúzetiń.)");
-    for (const u of r.unknown) lines.push(`- ${out(u.word)} → ${u.suggest.map(out).join(", ") || "uqsas bas sóz joq"}`);
+    for (const u of r.unknown) lines.push(`- ${out(u.word)} → ${u.suggest.map((x) => out(x)).join(", ") || "uqsas bas sóz joq"}`);
   }
   if (!r.hits.length && !r.unknown.length) lines.push("Qáte tabılmadı ✓");
   return lines.join("\n");

@@ -26,7 +26,7 @@ for (const f of fs.readdirSync(REF).filter((x) => x.endsWith(".md")).sort()) {
   for (const m of s.matchAll(/<!-- core -->\n([\s\S]*?)<!-- \/core -->/g)) cores.push(m[1].trim());
 }
 const core = cores.join("\n\n");
-const HOW = "Tekseriw: `node skills/qaraqalpaq-tili/scripts/check.mjs \"tekst\"` (latın yamasa kirill). Kirillge: `--to-kirill`.\nBul jol tek proektte `qaraqalpaq-tili` repozitoriyi (yamasa onıń `skills/qaraqalpaq-tili` papkası) bolǵanda bar; bolmasa, tómendegi qaǵıydalarǵa say jaz hám skriptti iske qosıp otırma.";
+const HOW = "Tekseriw: `node skills/qaraqalpaq-tili/scripts/check.mjs \"tekst\"` (latın yamasa kirill). Kirillge: `--to-kirill`.\nBul buyrıq tek proektte `qaraqalpaq-tili` repozitoriyi (yamasa onıń `skills/qaraqalpaq-tili` papkası) bolǵanda isleydi; bolmasa, skriptti iske túsirme, tómendegi qaǵıydalarǵa say jaz.";
 const template = fs.readFileSync(p("tools", "SKILL.template.md"), "utf8").replace(/\r\n/g, "\n");
 const out = {
   [p(SKILL, "SKILL.md")]: template.replace("<!-- build: core -->", () => core) + "\n",

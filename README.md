@@ -76,7 +76,7 @@ VS Code'taǵı Copilot Chat `.github/copilot-instructions.md` faylın qashan oq�
 
 ## Tekstti tekseriw
 
-Node.js 18 yamasa onnan jańası kerek. Buyrıqlar repozitoriy túbirinen iske túsedi:
+Node.js 18 yamasa onnan jańası kerek. Buyrıqlar repozitoriy túbirinen iske túsiriledi:
 
 ```bash
 # tekstti tekseriw (latın yamasa kirill)
@@ -97,8 +97,7 @@ node skills/qaraqalpaq-tili/scripts/check.mjs --to-latin "Қарақалпақ �
 ```
 
 Skript nátiyjeni ekranǵa jazadı: dúzetilgen tekst, basqa tilden kelgen sózler hám sózlikte joq sózler.
-Tekstte bir kirill háribi bolsa da, skript onı kirill tekst dep esaplaydı hám ondaǵı latın sózlerdi sózlik
-boyınsha tekserbeydi. Sonlıqtan latın hám kirill bólimlerdi bólek tekseriń.
+Skript tekstti kóbirek qollanılǵan álipbe boyınsha tekseredi; ekinshi álipbedegi sózlerde basqa til sózleri hám háripleri izlenedi, biraq olar ózgertilmeydi.
 `--soz` repozitoriyde tek qısqa túsindirmeni beredi; tolıq sózlik maqalaları repozitoriyde joq.
 
 Islep shıǵıwshılar ushın:
@@ -121,12 +120,11 @@ npm run eval -- --min 95    # 839 mısal boyınsha procent
 ## Derekler hám ruxsat
 
 - «Qaraqalpaq tiliniń túsindirme sózligi», 7 tom, tolıqtırılǵan ekinshi basılımı, Nókis, 2023.
-  Bas ilimiy redaktor — Sh. Abdinazimov. Repozitoriyde tek usı sózlikten alınǵan sóz dizimleri bar
-  (`skills/qaraqalpaq-tili/data/*.txt`); sózliktiń tolıq teksti joq.
-- Mektep sabaqlıqları «Ana tili» hám «Qaraqalpaq tili», 5–10-klass. Olardan tek qaǵıydalar alındı hám
+  Bas ilimiy redaktor — Sh. Abdinazimov. Repozitoriyde usı sózlikten alınǵan bas sózler, sóz formaları hám qısqa túsindirmeler bar (`skills/qaraqalpaq-tili/data/*.txt`); sózliktiń tolıq teksti joq.
+- Mektep sabaqlıqları «Ana tili» 5, 6, 7, 10-klass (8, 9-klass «Qaraqalpaq tili» keyin qosıladı). Olardan tek qaǵıydalar alındı hám
   óz sózimiz benen jazıldı. Sabaqlıqlardıń tolıq teksti repozitoriyde joq.
 
-**Sóz dizimleri haqqında.** `data/*.txt` faylları joqarıdaǵı sózlikten alınǵan. Olardı paydalanǵanda derekti
+**Sózlik maǵlıwmatı haqqında.** `data/*.txt` faylları joqarıdaǵı sózlikten alınǵan. Olardı paydalanǵanda derekti
 kórsetiń: «Qaraqalpaq tiliniń túsindirme sózligi», 7 tom, Nókis, 2023, bas ilimiy redaktor Sh. Abdinazimov.
 MIT licenziyası bul fayllardaǵı sózlik maǵlıwmatına tiyisli emes.
 
@@ -159,7 +157,7 @@ stop models from mixing Kazakh, Uzbek, Turkish and Kyrgyz words, suffixes and le
 **Limits.** The checker reduces errors but does not guarantee error-free text. The interference table has not yet
 been reviewed by a native-speaker expert. Corrections are welcome — please open an issue.
 
-**Sources.** Word lists in `skills/qaraqalpaq-tili/data/*.txt` are derived from «Qaraqalpaq tiliniń túsindirme
+**Sources.** Headwords, word forms and short definitions in `skills/qaraqalpaq-tili/data/*.txt` are derived from «Qaraqalpaq tiliniń túsindirme
 sózligi» (7 volumes, 2nd expanded edition, Nukus 2023, chief editor Sh. Abdinazimov); please credit it when you
-reuse them. Rules from the school textbooks «Ana tili» / «Qaraqalpaq tili» (grades 5–10) are restated in our own
+reuse them. Rules from the school textbooks «Ana tili» 5, 6, 7, 10-klass (8, 9-klass «Qaraqalpaq tili» keyin qosıladı / grades 5, 6, 7, 10; grades 8, 9 to be added later) are restated in our own
 words; no full texts of the dictionary or the textbooks are included. Code is MIT licensed.
