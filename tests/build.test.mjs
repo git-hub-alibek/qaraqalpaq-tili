@@ -4,6 +4,11 @@ import { execFileSync, spawnSync } from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const BUILD = path.join(REPO, "tools/build.mjs");
+process.chdir(REPO);
 
 test("build --check ótedi (adapterler jańa, qaǵıydalar durıs)", () => {
   execFileSync("node", ["tools/build.mjs", "--check"], { stdio: "pipe" });
@@ -29,7 +34,7 @@ function tmpCopy() {
   return root;
 }
 function run(root, ...args) {
-  return spawnSync("node", [path.resolve("tools/build.mjs"), ...args], { env: { ...process.env, KK_ROOT: root }, encoding: "utf8" });
+  return spawnSync("node", [BUILD, ...args], { env: { ...process.env, KK_ROOT: root }, encoding: "utf8" });
 }
 const REF = (root, f) => path.join(root, "skills/qaraqalpaq-tili/reference", f);
 
@@ -65,4 +70,8 @@ test("--check: adapter eskirse exit 1", () => {
     assert.equal(r.status, 1);
     assert.match(r.stderr, /eskirgen/);
   } finally { fs.rmSync(root, { recursive: true, force: true }); }
+});
+test("--check cwd-ge baylanıslı emes (cwd = tmpdir)", () => {
+  const r = spawnSync("node", [BUILD, "--check"], { cwd: os.tmpdir(), encoding: "utf8" });
+  assert.equal(r.status, 0, r.stderr);
 });

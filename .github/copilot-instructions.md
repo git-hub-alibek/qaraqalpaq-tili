@@ -3,6 +3,7 @@
 
 Qaraqalpaqsha jazǵanda qazaq, qırǵız, ózbek, túrk sózlerin, qosımtaların hám háriplerin aralastırma.
 Tekseriw: `node skills/qaraqalpaq-tili/scripts/check.mjs "tekst"` (latın yamasa kirill). Kirillge: `--to-kirill`.
+Bul jol tek proektte `qaraqalpaq-tili` repozitoriyi (yamasa onıń `skills/qaraqalpaq-tili` papkası) bolǵanda bar; bolmasa, tómendegi qaǵıydalarǵa say jaz hám skriptti iske qosıp otırma.
 
 Qaǵıyda: 34 hárip: a á b d e f g ǵ h x ı i j k q l m n ń o ó p r s t u ú v w y z sh c ch. ş ç ğ ä ö ü ý ň ŋ joq: ş → sh, ğ → ǵ, ä → á, ö → ó, ü → ú, ý → y, ň/ŋ → ń.
 Durıs: qanday, úy · Qáte: qandaý, üy

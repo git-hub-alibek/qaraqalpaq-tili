@@ -2,8 +2,9 @@
 // `--check` — hesh nárse jazbaydı, tek tekseredi. KK_ROOT — ildiz papkanı almastırıw (testler ushın).
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const ROOT = process.env.KK_ROOT ? path.resolve(process.env.KK_ROOT) : process.cwd();
+const ROOT = process.env.KK_ROOT ? path.resolve(process.env.KK_ROOT) : path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const p = (...a) => path.join(ROOT, ...a);
 const SKILL = "skills/qaraqalpaq-tili";
 const REF = p(SKILL, "reference");
@@ -25,7 +26,7 @@ for (const f of fs.readdirSync(REF).filter((x) => x.endsWith(".md")).sort()) {
   for (const m of s.matchAll(/<!-- core -->\n([\s\S]*?)<!-- \/core -->/g)) cores.push(m[1].trim());
 }
 const core = cores.join("\n\n");
-const HOW = "Tekseriw: `node skills/qaraqalpaq-tili/scripts/check.mjs \"tekst\"` (latın yamasa kirill). Kirillge: `--to-kirill`.";
+const HOW = "Tekseriw: `node skills/qaraqalpaq-tili/scripts/check.mjs \"tekst\"` (latın yamasa kirill). Kirillge: `--to-kirill`.\nBul jol tek proektte `qaraqalpaq-tili` repozitoriyi (yamasa onıń `skills/qaraqalpaq-tili` papkası) bolǵanda bar; bolmasa, tómendegi qaǵıydalarǵa say jaz hám skriptti iske qosıp otırma.";
 const template = fs.readFileSync(p("tools", "SKILL.template.md"), "utf8").replace(/\r\n/g, "\n");
 const out = {
   [p(SKILL, "SKILL.md")]: template.replace("<!-- build: core -->", () => core) + "\n",
