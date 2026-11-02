@@ -2,6 +2,18 @@ import fs from "node:fs";
 import { checkText } from "../skills/qaraqalpaq-tili/scripts/check.mjs";
 import { toKirill } from "../skills/qaraqalpaq-tili/scripts/lib/translit.mjs";
 
+// --min N: jámi procent N-nen kem bolsa exit 1. Mánisi joq yamasa san emes bolsa — qáte, exit 2.
+const mi = process.argv.indexOf("--min");
+let min = null;
+if (mi > 0) {
+  const raw = process.argv[mi + 1];
+  min = raw === undefined || raw.trim() === "" ? NaN : Number(raw);
+  if (!Number.isFinite(min)) {
+    console.error(`Qáte: --min sandı talap etedi (mısalı: --min 95), berilgeni: ${raw === undefined ? "hesh nárse" : JSON.stringify(raw)}`);
+    process.exit(2);
+  }
+}
+
 const cases = fs.readFileSync(new URL("./cases.jsonl", import.meta.url), "utf8").split(/\r?\n/).filter(Boolean).map((l) => JSON.parse(l));
 const stat = {};
 const fails = [];
@@ -29,5 +41,4 @@ for (const [k, v] of Object.entries(stat).sort()) {
 const pct = 100 * okAll / total;
 console.log(`JÁMI         ${okAll}/${total}  ${pct.toFixed(1)}%`);
 if (fails.length) console.log("\nÓtpegenler:\n" + fails.join("\n"));
-const i = process.argv.indexOf("--min");
-if (i > 0 && pct < Number(process.argv[i + 1])) process.exit(1);
+if (min !== null && pct < min) process.exit(1);

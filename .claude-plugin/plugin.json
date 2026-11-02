@@ -1,0 +1,9 @@
+{
+  "name": "qaraqalpaq-tili",
+  "displayName": "Qaraqalpaq tili",
+  "version": "0.1.0",
+  "description": "Qaraqalpaq tili: imla, grammatika, latın/kirill, basqa túrkiy tillerdi aralastırmaw",
+  "author": { "name": "qaraqalpaq-tili" },
+  "license": "MIT",
+  "keywords": ["karakalpak", "qaraqalpaq", "language", "orthography", "cyrillic", "latin"]
+}

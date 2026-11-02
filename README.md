@@ -1,0 +1,165 @@
+**Latın** · [Кирилл](README.kirill.md) · [English](#english)
+
+# Qaraqalpaq tili — AI ushın skill
+
+Bul skill jasalma intellektke (Claude, Codex, Antigravity, GitHub Copilot) qaraqalpaq tilinde durıs jazıwdı úyretedi:
+imla, grammatika, latın hám kirill álipbesi. Eń tiykarǵı maqseti — qaraqalpaq tekstine qazaq, ózbek, túrk hám
+qırǵız sózleri, qosımtaları hám háripleri aralaspawı.
+
+## Ne isleydi
+
+- **Qaǵıydalar.** 498 qaǵıyda: álipbe hám imla, fonetika, morfologiya, sintaksis, leksika, stil hám punktuaciya,
+  kirill jazıwı (`skills/qaraqalpaq-tili/reference/01…07`).
+- **Basqa tillerdiń aralasıwı.** 380 qatarlı keste: qazaq 111, ózbek 108, túrk 88, qırǵız 73
+  (`skills/qaraqalpaq-tili/data/interference.tsv`).
+- **Tekseriw skripti.** `check.mjs` tekstti tekseredi, basqa tilden kelgen sózlerdi dúzetedi, sózlikte joq
+  sózlerdi kórsetedi hám tekstti latınnan kirillge (yamasa kerisinshe) ótkeredi.
+- **Testler.** 839 mısal menen tekseriledi (`npm run eval`).
+
+## Ornatıw
+
+Tómende `<owner>` — GitHub'taǵı account atı. Repozitoriy járiyalanǵannan keyin ol haqıyqıy at penen almastırıladı.
+
+### Claude Code
+
+Claude Code ishinde (plugin marketplace arqalı):
+
+```
+/plugin marketplace add <owner>/qaraqalpaq-tili
+/plugin install qaraqalpaq-tili@qaraqalpaq-tili
+```
+
+Terminalda da boladı:
+
+```bash
+claude plugin marketplace add <owner>/qaraqalpaq-tili
+claude plugin install qaraqalpaq-tili@qaraqalpaq-tili
+```
+
+Repozitoriy kompyuterińizde bolsa, onı marketplace'siz de júklewge boladı: `claude --plugin-dir ./qaraqalpaq-tili`.
+
+### Claude.ai hám Claude Desktop
+
+1. `skills/qaraqalpaq-tili` papkasın tolıǵı menen ZIP etip qısıń (ZIP ishinde `qaraqalpaq-tili/SKILL.md` bolıwı kerek).
+2. Settings > Capabilities bóliminde «Code execution and file creation» qosılǵan bolsın.
+3. Customize > Skills bólimine ótiń, «+» → «Create skill» → «Upload a skill» basıp, ZIP fayldı júkleń.
+4. Skill qosılǵanın (toggle) tekseriń.
+
+Claude Desktop ushın da usı jol isleydi dep kútiledi, biraq Desktop'taǵı menyu atları hújjette tastıyıqlanbadı
+**(tekseriledi)**. Skill hár jerge bólek júklenedi: claude.ai'ǵa júklengen skill API'de óz-ózinen payda bolmaydı.
+
+### Codex (OpenAI)
+
+Eki jol bar:
+
+- **AGENTS.md.** Repozitoriydegi `AGENTS.md` faylın proektińizdiń túbir papkasına kóshiriń
+  (yamasa barlıq proektler ushın `~/.codex/AGENTS.md` etip saqlań).
+- **Skill.** `skills/qaraqalpaq-tili` papkasın proekttegi `.agents/skills/` ishine
+  (yamasa barlıq proektler ushın `~/.agents/skills/` ishine) kóshiriń.
+
+### Antigravity (Google)
+
+- **AGENTS.md.** `AGENTS.md` faylın workspace túbirine kóshiriń (yamasa barlıq workspace ushın `~/.gemini/AGENTS.md`).
+- **Skill.** `skills/qaraqalpaq-tili` papkasın `.agents/skills/` ishine
+  (yamasa barlıq workspace ushın `~/.gemini/config/skills/` ishine) kóshiriń.
+
+### GitHub Copilot
+
+- **Instructions.** `.github/copilot-instructions.md` faylın óz repozitoriyińizdiń `.github/` papkasına kóshiriń.
+  Copilot `AGENTS.md` faylın da oqıydı.
+- **Skill.** `skills/qaraqalpaq-tili` papkasın repozitoriydegi `.github/skills/` ishine
+  (yamasa óz kompyuterińizde `~/.copilot/skills/` ishine) kóshiriń. Skill'lerdi Copilot cloud agent, Copilot CLI
+  hám VS Code'taǵı agent mode isletedi.
+
+VS Code'taǵı Copilot Chat `.github/copilot-instructions.md` faylın qashan oqıytuǵını bul jerde bólek tekserilmedi
+**(tekseriledi)**.
+
+## Tekstti tekseriw
+
+Node.js 18 yamasa onnan jańası kerek. Buyrıqlar repozitoriy túbirinen iske túsedi:
+
+```bash
+# tekstti tekseriw (latın yamasa kirill)
+node skills/qaraqalpaq-tili/scripts/check.mjs "Men kitap oqıyman"
+
+# fayldı tekseriw
+node skills/qaraqalpaq-tili/scripts/check.mjs -f maqala.txt
+
+# nátiyje JSON túrinde
+node skills/qaraqalpaq-tili/scripts/check.mjs --json "tekst"
+
+# sózdiń mánisi
+node skills/qaraqalpaq-tili/scripts/check.mjs --soz kitap
+
+# latınnan kirillge hám kirillden latınǵa
+node skills/qaraqalpaq-tili/scripts/check.mjs --to-kirill "Qaraqalpaq tili"
+node skills/qaraqalpaq-tili/scripts/check.mjs --to-latin "Қарақалпақ тили"
+```
+
+Skript nátiyjeni ekranǵa jazadı: dúzetilgen tekst, basqa tilden kelgen sózler hám sózlikte joq sózler.
+Tekstte bir kirill háribi bolsa da, skript onı kirill tekst dep esaplaydı hám ondaǵı latın sózlerdi sózlik
+boyınsha tekserbeydi. Sonlıqtan latın hám kirill bólimlerdi bólek tekseriń.
+`--soz` repozitoriyde tek qısqa túsindirmeni beredi; tolıq sózlik maqalaları repozitoriyde joq.
+
+Islep shıǵıwshılar ushın:
+
+```bash
+npm test                    # barlıq testler
+npm run build               # SKILL.md, AGENTS.md, .github/copilot-instructions.md faylların jańalaw
+npm run eval -- --min 95    # 839 mısal boyınsha procent
+```
+
+## Eskertiwler
+
+- `check.mjs` qátelerdi kemeytedi, biraq tekstte hesh qanday qáte qalmaydı dep kepillik bermeydi.
+  Áhmiyetli tekstti adam da oqıp shıqsın.
+- Basqa tillerdiń sózleri kestesi (`reference/05-leksika.md`, `data/interference.tsv`) ele qaraqalpaq tilin
+  jaqsı biletuǵın qánige tárepinen tekserilgen joq.
+- Dúzetiw hám usınıslarıńızdı qabıl etemiz: GitHub'ta issue ashıń. Qáte sózdi, durıs nusqasın hám,
+  múmkin bolsa, deregin (sózlik, sabaqlıq) jazıń.
+
+## Derekler hám ruxsat
+
+- «Qaraqalpaq tiliniń túsindirme sózligi», 7 tom, tolıqtırılǵan ekinshi basılımı, Nókis, 2023.
+  Bas ilimiy redaktor — Sh. Abdinazimov. Repozitoriyde tek usı sózlikten alınǵan sóz dizimleri bar
+  (`skills/qaraqalpaq-tili/data/*.txt`); sózliktiń tolıq teksti joq.
+- Mektep sabaqlıqları «Ana tili» hám «Qaraqalpaq tili», 5–10-klass. Olardan tek qaǵıydalar alındı hám
+  óz sózimiz benen jazıldı. Sabaqlıqlardıń tolıq teksti repozitoriyde joq.
+
+**Sóz dizimleri haqqında.** `data/*.txt` faylları joqarıdaǵı sózlikten alınǵan. Olardı paydalanǵanda derekti
+kórsetiń: «Qaraqalpaq tiliniń túsindirme sózligi», 7 tom, Nókis, 2023, bas ilimiy redaktor Sh. Abdinazimov.
+MIT licenziyası bul fayllardaǵı sózlik maǵlıwmatına tiyisli emes.
+
+## Licenziya
+
+Kod — [MIT](LICENSE).
+
+---
+
+## English
+
+**Qaraqalpaq tili** is an AI skill for writing correct Karakalpak (Latin 2016 and Cyrillic). Its main job is to
+stop models from mixing Kazakh, Uzbek, Turkish and Kyrgyz words, suffixes and letters into Karakalpak text.
+
+- 498 rules (orthography, phonetics, morphology, syntax, lexicon, style, Cyrillic) in `skills/qaraqalpaq-tili/reference/`.
+- A 380-row interference table (Kazakh 111, Uzbek 108, Turkish 88, Kyrgyz 73).
+- `check.mjs`: checks and auto-fixes text, flags words missing from the dictionary, converts Latin ⇄ Cyrillic.
+- 839 evaluation cases (`npm run eval`).
+
+**Install.** Replace `<owner>` with the GitHub account once the repository is published.
+
+| Tool | How |
+| --- | --- |
+| Claude Code | `/plugin marketplace add <owner>/qaraqalpaq-tili`, then `/plugin install qaraqalpaq-tili@qaraqalpaq-tili` |
+| Claude.ai | Zip the `skills/qaraqalpaq-tili` folder, then Customize > Skills > Upload a skill (code execution must be on). Claude Desktop: expected to work the same way, not yet verified |
+| Codex | Copy `AGENTS.md` to your project root or `~/.codex/AGENTS.md`; or copy the skill folder to `.agents/skills/` or `~/.agents/skills/` |
+| Antigravity | Copy `AGENTS.md` to the workspace root or `~/.gemini/AGENTS.md`; or copy the skill folder to `.agents/skills/` or `~/.gemini/config/skills/` |
+| GitHub Copilot | Copy `.github/copilot-instructions.md` into your repo; or copy the skill folder to `.github/skills/` or `~/.copilot/skills/` |
+
+**Limits.** The checker reduces errors but does not guarantee error-free text. The interference table has not yet
+been reviewed by a native-speaker expert. Corrections are welcome — please open an issue.
+
+**Sources.** Word lists in `skills/qaraqalpaq-tili/data/*.txt` are derived from «Qaraqalpaq tiliniń túsindirme
+sózligi» (7 volumes, 2nd expanded edition, Nukus 2023, chief editor Sh. Abdinazimov); please credit it when you
+reuse them. Rules from the school textbooks «Ana tili» / «Qaraqalpaq tili» (grades 5–10) are restated in our own
+words; no full texts of the dictionary or the textbooks are included. Code is MIT licensed.

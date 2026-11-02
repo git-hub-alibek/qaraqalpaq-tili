@@ -1,0 +1,12 @@
+{
+  "name": "qaraqalpaq-tili",
+  "description": "Qaraqalpaq tili skill: imla, grammatika, latın/kirill",
+  "owner": { "name": "qaraqalpaq-tili" },
+  "plugins": [
+    {
+      "name": "qaraqalpaq-tili",
+      "source": "./",
+      "description": "Qaraqalpaq tili: imla, grammatika, latın/kirill, basqa túrkiy tillerdi aralastırmaw"
+    }
+  ]
+}
