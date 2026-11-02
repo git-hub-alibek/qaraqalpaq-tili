@@ -3,14 +3,14 @@
 nemese	kaz	yamasa	fix
 qazir	kaz	házir	fix
 qate	kaz	qáte	fix
-kób	kaz	kóp	fix
+kób	kaz	kóp	warn	sabaqlıqta bar (bóliw belgisi: kób+irek); iyesi tekseredi
 dúken	kaz	dúkan	fix
 qızmet	kaz	xızmet	fix
 tegin	kaz	biypul	warn	sabaqlıqta bar; iyesi tekseredi
 surap	kaz	sorap	fix
 taratıw	kaz	tarqatıw	warn	sabaqlıqta bar; iyesi tekseredi
 kezdesiw	kaz	ushırasıw	fix
-jaylı	kaz	haqqında	fix
+jaylı	kaz	haqqında	warn	KK-da «qolaylı» mánisi bar; «haqqında» mánisinde iyesi dúzetken
 osı	kaz	usı	fix
 dúysembi	kaz	dúyshembi	fix
 seysenbi	kaz	siyshembi	fix
@@ -23,8 +23,8 @@ lekin	kaz	biraq	warn	sózlikte bar, biraq iyesi «biraq» dı qáleydi
 ertalab	uzb	azanda	fix
 ertalap	uzb	azanda	fix
 ertalabki	uzb	azanǵı	fix
-uchun	uzb	ushın	fix
-bilan	uzb	menen	fix
+uchun	uzb	ushın	warn	sabaqlıqta bar (ózbekshe baspa maǵlıwmatı)
+bilan	uzb	menen	warn	sózlikte bar
 yaxshi	uzb	jaqsı	fix
 kerak	uzb	kerek	fix
 faol	uzb	aktiv	fix
@@ -45,9 +45,9 @@ nasıl	tur	qalay	fix
 bügün	kir	búgin	fix
 jakshı	kir	jaqsı	fix
 kandai	kir	qanday	fix
-bugin	kaz	búgin	fix
+bugin	kaz	búgin	warn	sózlikte bar
 úchún	kir	ushın	fix
-búgún	kir	búgin	fix
+búgún	kir	búgin	warn	sabaqlıqta bar
 jaqshı	kir	jaqsı	fix
 oqushı	kaz	oqıwshı	fix
 jazushı	kaz	jazıwshı	fix
@@ -90,7 +90,7 @@ mınau	kaz	mınaw	fix
 anau	kaz	anaw	fix
 osılay	kaz	usılay	fix
 osınday	kaz	usınday	fix
-osında	kaz	usı jerde	fix
+osında	kaz	usında	fix
 osınıń	kaz	usınıń	fix
 jayında	kaz	haqqında	warn	sabaqlıqta tirkewish retinde bar; iyesi «haqqında» nı qáleydi
 eseptew	kaz	esaplaw	fix
@@ -108,7 +108,7 @@ ertaga	uzb	erteń	fix
 kecha	uzb	keshe	fix
 yil	uzb	jıl	fix
 hafta	uzb	hápte	fix
-soat	uzb	saǵat	fix
+soat	uzb	saat	fix
 yomon	uzb	jaman	fix
 katta	uzb	úlken	warn	sabaqlıqta dialekt salıstırıwında bar
 kichik	uzb	kishi	fix
@@ -240,7 +240,7 @@ ortalama	tur	ortasha	fix
 ve	tur	hám	warn	sabaqlıqta hárip atı retinde bar (Vv – ve)
 emne	kir	ne	fix
 kachan	kir	qashan	fix
-siler	kir	sizler	fix
+siler	kir	sizler	warn	sizler yamasa senler bolıwı múmkin; «senler» sózlikte joq
 ushul	kir	usı	fix
 oshol	kir	sol	fix
 birok	kir	biraq	fix
@@ -310,8 +310,8 @@ barasıń	kaz	barasań	fix
 bilesiń	kaz	bileseń	fix
 istep	kaz	islep	fix
 isteydi	kaz	isleydi	fix
-jatırmın	kaz	atırman	fix
-jatırsıń	kaz	atırsań	fix
+jatırmın	kaz	atırman	warn	jatır — KK-da tolıq feyil; tek kómekshi feyil bolsa atır
+jatırsıń	kaz	atırsań	warn	jatır — KK-da tolıq feyil; tek kómekshi feyil bolsa atır
 isleydiǵin	kaz	isleytuǵın	fix
 ósetin	kaz	ósetuǵın	fix
 keletin	kaz	keletuǵın	fix
@@ -359,7 +359,7 @@ boldu	kir	boldı	fix
 kórúp	kir	kórip	fix
 bolot	kir	boladı	fix
 anın	kir	onıń	fix
-bizdin	kir	bizdiń	fix
+bizdin	kir	biziń	fix
 maga	kir	maǵan	fix
 saga	kir	saǵan	fix
 baldar	kir	balalar	fix

@@ -12,7 +12,7 @@ Bul bloklar interference.tsv-tegi dáslepki 50 qatarǵa sáykes (sol tártipte).
 
 ### Q-05-001 · úshin → ushın (kaz)
 <!-- core -->
-Qaǵıyda: Qazaqsha emes: úshin→ushın, nemese→yamasa, qazir→házir, qate→qáte, kób→kóp, dúken→dúkan, qızmet→xızmet, jaylı→haqqında, osı→usı, kezdesiw→ushırasıw, surap→sorap, lekin→biraq; tegin→biypul, taratıw→tarqatıw (eskertiw).
+Qaǵıyda: Qazaqsha emes: úshin→ushın, nemese→yamasa, qazir→házir, qate→qáte, kób→kóp, dúken→dúkan, qızmet→xızmet, jaylı→haqqında («qolaylı» mánisi durıs), osı→usı, kezdesiw→ushırasıw, surap→sorap, lekin→biraq; tegin→biypul, taratıw→tarqatıw (eskertiw).
 Hápte: dúyshembi, siyshembi, sárshembi, piyshembi, juma, shembi, ekshembi.
 <!-- /core -->
 Qaǵıyda: Qazaqsha «úshin» jazılmaydı; qaraqalpaqsha «ushın».
@@ -35,7 +35,7 @@ Durıs: qáte · Qáte: qate
 Derek: Iyesiniń dúzetiwi, 2026; Ana tili 10-klass (2022), 11-bet (durıs forma)
 
 ### Q-05-005 · kób → kóp (kaz)
-Qaǵıyda: Qazaqsha «kób» jazılmaydı; qaraqalpaqsha «kóp».
+Qaǵıyda: Qazaqsha forma bolıwı múmkin: «kób» ornına «kóp»; tek eskertiledi (sabaqlıqta bar (bóliw belgisi: kób+irek); iyesi tekseredi).
 Durıs: kóp · Qáte: kób
 Derek: Iyesiniń dúzetiwi, 2026; Ana tili 10-klass (2022), 4-bet (durıs forma)
 
@@ -70,7 +70,7 @@ Durıs: ushırasıw · Qáte: kezdesiw
 Derek: Iyesiniń dúzetiwi, 2026; Ana tili 5-klass, 2-bólim (2024), 24-bet (durıs forma)
 
 ### Q-05-012 · jaylı → haqqında (kaz)
-Qaǵıyda: Qazaqsha «jaylı» jazılmaydı; qaraqalpaqsha «haqqında».
+Qaǵıyda: Qazaqsha forma bolıwı múmkin: «jaylı» ornına «haqqında»; tek eskertiledi (KK-da «qolaylı» mánisi bar; «haqqında» mánisinde iyesi dúzetken).
 Durıs: haqqında · Qáte: jaylı
 Derek: Iyesiniń dúzetiwi, 2026; Ana tili 10-klass (2022), 3-bet (durıs forma)
 
@@ -121,7 +121,7 @@ Derek: Iyesiniń dúzetiwi, 2026; Ana tili 10-klass (2022), 4-bet (durıs forma)
 
 ### Q-05-022 · ertalab → azanda (uzb)
 <!-- core -->
-Qaǵıyda: Ózbekshe emes: uchun→ushın, bilan→menen, yaxshi→jaqsı, kerak→kerek, faol→aktiv, narx→baha, xato→qáte, ertalab→azanda, eslatma→eske salıw, emas→emes, hozir→házir, yoki→yamasa, eng→eń, ertaga→erteń, kabi→sıyaqlı, yangi→jańa, malumot→maǵlıwmat, yordam→járdem, -yapti→-ıp atır.
+Qaǵıyda: Ózbekshe emes: uchun→ushın, bilan→menen, yaxshi→jaqsı, kerak→kerek, faol→aktiv, narx→baha, xato→qáte, ertalab→azanda, eslatma→eske salıw, emas→emes, hozir→házir, yoki→yamasa, eng→eń, ertaga→erteń, kabi→sıyaqlı, yangi→jańa, malumot→maǵlıwmat, yordam→járdem.
 <!-- /core -->
 Qaǵıyda: Ózbekshe «ertalab» jazılmaydı; qaraqalpaqsha «azanda».
 Durıs: azanda · Qáte: ertalab
@@ -138,12 +138,12 @@ Durıs: azanǵı · Qáte: ertalabki
 Derek: Iyesiniń dúzetiwi, 2026; Ana tili 10-klass (2022), 214-bet (durıs forma)
 
 ### Q-05-025 · uchun → ushın (uzb)
-Qaǵıyda: Ózbekshe «uchun» jazılmaydı; qaraqalpaqsha «ushın».
+Qaǵıyda: Ózbekshe forma bolıwı múmkin: «uchun» ornına «ushın»; tek eskertiledi (sabaqlıqta bar (ózbekshe baspa maǵlıwmatı)).
 Durıs: ushın · Qáte: uchun
 Derek: Ana tili 10-klass (2022), 1-bet (durıs forma)
 
 ### Q-05-026 · bilan → menen (uzb)
-Qaǵıyda: Ózbekshe «bilan» jazılmaydı; qaraqalpaqsha «menen».
+Qaǵıyda: Ózbekshe forma bolıwı múmkin: «bilan» ornına «menen»; tek eskertiledi (sózlikte bar).
 Durıs: menen · Qáte: bilan
 Derek: Ana tili 10-klass (2022), 3-bet (durıs forma)
 
@@ -194,7 +194,7 @@ Derek: Iyesiniń dúzetiwi, 2026; Ana tili 10-klass (2022), 84-bet (durıs forma
 
 ### Q-05-036 · için → ushın (tur)
 <!-- core -->
-Qaǵıyda: Túrkshe emes: için→ushın, değil→emes, şimdi→házir, bugün→búgin, evet→awa, nasıl→qalay, çok→kóp, var→bar, yok→joq, gibi→sıyaqlı, yerde→jerde, sonra→keyin, önce→aldın, ama→biraq, çünkü→sebebi, kadar→shekem, -iyor→-ıp atır.
+Qaǵıyda: Túrkshe emes: için→ushın, değil→emes, şimdi→házir, bugün→búgin, evet→awa, nasıl→qalay, çok→kóp, var→bar, yok→joq, gibi→sıyaqlı, yerde→jerde, sonra→keyin, önce→aldın, çünkü→sebebi, kadar→shekem.
 <!-- /core -->
 Qaǵıyda: Túrkshe «için» jazılmaydı; qaraqalpaqsha «ushın».
 Durıs: ushın · Qáte: için
@@ -232,7 +232,7 @@ Derek: Ana tili 10-klass (2022), 3-bet (durıs forma)
 
 ### Q-05-043 · üchün → ushın (kir)
 <!-- core -->
-Qaǵıyda: Qırǵızsha emes: üchün/úchún→ushın, bügün/búgún→búgin, jakshı→jaqsı, emne→ne, kanday→qanday, siler→sizler, birok→biraq, menin→meniń, maga→maǵan, choń→úlken, raxmat→raxmet, ooba→awa, bolup→bolıp.
+Qaǵıyda: Qırǵızsha emes: üchün/úchún→ushın, bügün/búgún→búgin, jakshı→jaqsı, emne→ne, kanday→qanday, siler→sizler/senler, birok→biraq, menin→meniń, maga→maǵan, choń→úlken, raxmat→raxmet, ooba→awa.
 <!-- /core -->
 Qaǵıyda: Qırǵızsha «üchün» jazılmaydı; qaraqalpaqsha «ushın».
 Durıs: ushın · Qáte: üchün
@@ -254,7 +254,7 @@ Durıs: qanday · Qáte: kandai
 Derek: Ana tili 10-klass (2022), 7-bet (durıs forma)
 
 ### Q-05-047 · bugin → búgin (kaz)
-Qaǵıyda: Qazaqsha «bugin» jazılmaydı; qaraqalpaqsha «búgin».
+Qaǵıyda: Qazaqsha forma bolıwı múmkin: «bugin» ornına «búgin»; tek eskertiledi (sózlikte bar).
 Durıs: búgin · Qáte: bugin
 Derek: Ana tili 10-klass (2022), 13-bet (durıs forma)
 
@@ -264,7 +264,7 @@ Durıs: ushın · Qáte: úchún
 Derek: Ana tili 10-klass (2022), 1-bet (durıs forma)
 
 ### Q-05-049 · búgún → búgin (kir)
-Qaǵıyda: Qırǵızsha «búgún» jazılmaydı; qaraqalpaqsha «búgin».
+Qaǵıyda: Qırǵızsha forma bolıwı múmkin: «búgún» ornına «búgin»; tek eskertiledi (sabaqlıqta bar).
 Durıs: búgin · Qáte: búgún
 Derek: Ana tili 10-klass (2022), 13-bet (durıs forma)
 
@@ -278,7 +278,7 @@ Derek: Ana tili 10-klass (2022), 17-bet (durıs forma)
 ### Q-05-051 · oqushı → oqıwshı (kaz)
 <!-- core -->
 Qaǵıyda: Qazaqsha emes: oqushı→oqıwshı, muǵalim→muǵallim, arqılı→arqalı, sekildi→sıyaqlı, odan→onnan, árbir→hárbir, búkil→pútkil, ǵasır→ásir, ǵalım→alım, memleket→mámleket, keyde→geyde, sizder→sizler, sondıqtan→sonlıqtan, osılay→usılay.
-Sanlar: jigirma, otız, qırq, eliw, alpıs, jetpis, júz, mıń (jiyırma, elu, yigirma emes).
+Sanlar: jigirma, otız, qırq, eliw, alpıs, jetpis, júz, mıń (jiyırma, elu emes).
 Aylar orısha: yanvar, fevral, may, iyun, sentyabr, dekabr (qańtar, mamır emes).
 <!-- /core -->
 Qaǵıyda: Qazaqsha «oqushı» jazılmaydı; qaraqalpaqsha «oqıwshı».
@@ -485,10 +485,10 @@ Qaǵıyda: Qazaqsha «osınday» jazılmaydı; qaraqalpaqsha «usınday».
 Durıs: usınday · Qáte: osınday
 Derek: Ana tili 10-klass (2022), 18-bet (durıs forma)
 
-### Q-05-092 · osında → usı jerde (kaz)
-Qaǵıyda: Qazaqsha «osında» jazılmaydı; qaraqalpaqsha «usı jerde».
-Durıs: usı jerde · Qáte: osında
-Derek: Ana tili 10-klass (2022), 4-bet (durıs forma)
+### Q-05-092 · osında → usında (kaz)
+Qaǵıyda: Qazaqsha «osında» jazılmaydı; qaraqalpaqsha «usında».
+Durıs: usında · Qáte: osında
+Derek: Ana tili 6-klass (2022), 192-bet (durıs forma)
 
 ### Q-05-093 · osınıń → usınıń (kaz)
 Qaǵıyda: Qazaqsha «osınıń» jazılmaydı; qaraqalpaqsha «usınıń».
@@ -577,10 +577,10 @@ Qaǵıyda: Ózbekshe «hafta» jazılmaydı; qaraqalpaqsha «hápte».
 Durıs: hápte · Qáte: hafta
 Derek: Ana tili 10-klass (2022), 182-bet (durıs forma)
 
-### Q-05-110 · soat → saǵat (uzb)
-Qaǵıyda: Ózbekshe «soat» jazılmaydı; qaraqalpaqsha «saǵat».
-Durıs: saǵat · Qáte: soat
-Derek: Qaraqalpaq tiliniń túsindirme sózligi (data/heads.txt)
+### Q-05-110 · soat → saat (uzb)
+Qaǵıyda: Ózbekshe «soat» jazılmaydı; qaraqalpaqsha «saat».
+Durıs: saat · Qáte: soat
+Derek: Ana tili 10-klass (2022), 20-bet (durıs forma)
 
 ### Q-05-111 · yomon → jaman (uzb)
 Qaǵıyda: Ózbekshe «yomon» jazılmaydı; qaraqalpaqsha «jaman».
@@ -1242,7 +1242,7 @@ Durıs: qashan · Qáte: kachan
 Derek: Ana tili 10-klass (2022), 125-bet (durıs forma)
 
 ### Q-05-242 · siler → sizler (kir)
-Qaǵıyda: Qırǵızsha «siler» jazılmaydı; qaraqalpaqsha «sizler».
+Qaǵıyda: Qırǵızsha forma bolıwı múmkin: «siler» ornına «sizler»; tek eskertiledi (sizler yamasa senler bolıwı múmkin; «senler» sózlikte joq).
 Durıs: sizler · Qáte: siler
 Derek: Ana tili 10-klass (2022), 4-bet (durıs forma)
 
@@ -1472,7 +1472,7 @@ Qazaq -dar/-tar, -u, -mın/-sıń, -tin/-diǵin, jatır; ózbek -ish, -yapti/-mo
 
 ### Q-05-287 · kitaptar → kitaplar (kaz)
 <!-- core -->
-Qaǵıyda: Qosımta: -dar/-tar→-lar/-ler (kitaplar); -u→-ıw (oqıw); -mın→-man, -sıń→-sań (baraman); -tin, -diǵin→-tuǵın (isleytuǵın); jatır, -yapti, -moqda, -iyor→-ıp atır (islep atır); -ish, -mak→-ıw (jazıw); -up→-ıp, -nin→-niń (bolıp, meniń).
+Qaǵıyda: Qosımta: -dar/-tar→-lar/-ler (kitaplar); -u→-ıw (oqıw); -mın→-man, -sıń→-sań (baraman); -tin, -diǵin→-tuǵın (isleytuǵın); kómekshi jatır, -yapti, -moqda, -iyor→-ıp atır (islep atır), tolıq feyil jatır durıs; -ish, -mak→-ıw (jazıw); -up→-ıp, -nin→-niń (bolıp, meniń).
 <!-- /core -->
 Qaǵıyda: Qazaqsha «kitaptar» jazılmaydı; qaraqalpaqsha «kitaplar». Qaǵıyda: 03-morfologiya.md.
 Durıs: kitaplar · Qáte: kitaptar
@@ -1599,12 +1599,12 @@ Durıs: isleydi · Qáte: isteydi
 Derek: Ana tili 10-klass (2022), 44-bet (durıs forma)
 
 ### Q-05-312 · jatırmın → atırman (kaz)
-Qaǵıyda: Qazaqsha «jatırmın» jazılmaydı; qaraqalpaqsha «atırman». Qaǵıyda: 03-morfologiya.md.
+Qaǵıyda: Qazaqsha forma bolıwı múmkin: «jatırmın» ornına «atırman»; tek eskertiledi (jatır — KK-da tolıq feyil; tek kómekshi feyil bolsa atır). Qaǵıyda: 03-morfologiya.md.
 Durıs: atırman · Qáte: jatırmın
 Derek: Ana tili 10-klass (2022), 64-bet (durıs forma)
 
 ### Q-05-313 · jatırsıń → atırsań (kaz)
-Qaǵıyda: Qazaqsha «jatırsıń» jazılmaydı; qaraqalpaqsha «atırsań». Qaǵıyda: 03-morfologiya.md.
+Qaǵıyda: Qazaqsha forma bolıwı múmkin: «jatırsıń» ornına «atırsań»; tek eskertiledi (jatır — KK-da tolıq feyil; tek kómekshi feyil bolsa atır). Qaǵıyda: 03-morfologiya.md.
 Durıs: atırsań · Qáte: jatırsıń
 Derek: Ana tili 10-klass (2022), 213-bet (durıs forma)
 
@@ -1843,10 +1843,10 @@ Qaǵıyda: Qırǵızsha «anın» jazılmaydı; qaraqalpaqsha «onıń». Qaǵı
 Durıs: onıń · Qáte: anın
 Derek: Ana tili 10-klass (2022), 4-bet (durıs forma)
 
-### Q-05-361 · bizdin → bizdiń (kir)
-Qaǵıyda: Qırǵızsha «bizdin» jazılmaydı; qaraqalpaqsha «bizdiń». Qaǵıyda: 03-morfologiya.md.
-Durıs: bizdiń · Qáte: bizdin
-Derek: Ana tili 5-klass, 2-bólim (2024), 44-bet (durıs forma)
+### Q-05-361 · bizdin → biziń (kir)
+Qaǵıyda: Qırǵızsha «bizdin» jazılmaydı; qaraqalpaqsha «biziń». Qaǵıyda: 03-morfologiya.md.
+Durıs: biziń · Qáte: bizdin
+Derek: Ana tili 7-klass (2022), 31-bet (durıs forma)
 
 ### Q-05-362 · maga → maǵan (kir)
 Qaǵıyda: Qırǵızsha «maga» jazılmaydı; qaraqalpaqsha «maǵan». Qaǵıyda: 03-morfologiya.md.

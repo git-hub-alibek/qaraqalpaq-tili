@@ -67,7 +67,7 @@ Derek: Ana tili 7-klass (2022), 30-bet
 
 ### Q-03-009 · Altı seplik
 <!-- core -->
-Qaǵıyda: Iyelik -nıń/-niń, -dıń/-diń, -tıń/-tiń; barıs -ǵa/-ge, -qa/-ke, -a/-e; tabıs -nı/-ni, -dı/-di, -tı/-ti, -n; shıǵıs -nan/-nen, -dan/-den, -tan/-ten; orın -da/-de, -ta/-te.
+Qaǵıyda: Iyelik -nıń/-niń, -dıń/-diń, -tıń/-tiń; barıs -ǵa/-ge, -qa/-ke, -a/-e; tabıs -nı/-ni, -dı/-di, -tı/-ti, -n; shıǵıs -nan/-nen, -dan/-den, -tan/-ten; orın -da/-de, -ta/-te. III bet tartımınan soń orın -nda/-nde (úyinde).
 Durıs: balanıń, mekteptiń, kitapqa, kitaptı, qaladan, mektepte
 <!-- /core -->
 Qaǵıyda (tolıq): Ataw sepliginiń jalǵawı joq. Seplik jalǵawı birlik hám kóplik sanda jalǵana beredi. Qaysı túri jalǵanatuǵını sońǵı buwınǵa hám sońǵı seske baylanıslı (Q-02-008).
@@ -93,7 +93,7 @@ Derek: Ana tili 6-klass (2022), 94-bet
 
 ### Q-03-013 · Betlik jalǵawları
 <!-- core -->
-Qaǵıyda: Betlik: I -man/-men, -mız/-miz; II -sań/-seń, -sız/-siz; III jalǵawsız. -mın/-min, -sıń/-siń jazılmaydı.
+Qaǵıyda: Betlik: I -man/-men, -mız/-miz; II -sań/-seń, -sız/-siz; III jalǵawsız. Ótken máhál -dı/-di-den soń: -m, -ń, -q/-k, -ńız (bardım, oqıdıń, oqıdıq). -mın/-min, -sıń/-siń jazılmaydı.
 Durıs: baraman, oqıwshıman, barasań, oylaymız · Qáte: baramın, barasıń
 <!-- /core -->
 Qaǵıyda (tolıq): Betlik jalǵawı feyilge, sonday-aq bayanlawısh bolǵan atlıq, kelbetlik, sanlıqqa jalǵanadı. Ótken máhálde: oqıdım, oqıdıń, oqıdı, oqıdıq, oqıdıńız.
@@ -109,10 +109,10 @@ Derek: Ana tili 6-klass (2022), 34-bet
 
 ### Q-03-015 · Feyil máhálleri
 <!-- core -->
-Qaǵıyda: Ótken: -dı/-di (keldi); házirgi: -ıp/-ip + atır (islep atır); keler: -a/-e/-y + dı/di (isleydi).
+Qaǵıyda: Ótken: -dı/-di (keldi); házirgi: -ıp/-ip + atır (islep atır); keler: -a/-e/-y + dı/di (isleydi). Kómekshi jatır → atır (tolıq feyil jatır durıs).
 Qáte: istep jatır, ishlayapti, geliyor
 <!-- /core -->
-Qaǵıyda (tolıq): Házirgi máhál «ne qılıp atır?» sorawına juwap beredi hám betlenedi: islep atırman, oqıp atırsań. Qazaqsha «jatır», ózbekshe -yapti/-moqda, túrkshe -iyor qollanılmaydı (salıstırıw kitapta joq).
+Qaǵıyda (tolıq): Házirgi máhál «ne qılıp atır?» sorawına juwap beredi hám betlenedi: islep atırman, oqıp atırsań. Kómekshi feyil retinde qazaqsha «jatır» (tolıq feyil «jatır» — «jatıw» mánisinde — durıs), ózbekshe -yapti/-moqda, túrkshe -iyor qollanılmaydı (salıstırıw kitapta joq).
 Durıs: únemledi, únemlep atır, únemleydi · Awılda islep atırman.
 Derek: Ana tili 6-klass (2022), 38-bet; Ana tili 5-klass, 2-bólim (2024), 98-bet
 
