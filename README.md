@@ -18,21 +18,19 @@ qırǵız sózleri, qosımtaları hám háripleri aralaspawı.
 
 ## Ornatıw
 
-Tómende `<owner>` — GitHub'taǵı account atı. Repozitoriy járiyalanǵannan keyin ol haqıyqıy at penen almastırıladı.
-
 ### Claude Code
 
 Claude Code ishinde (plugin marketplace arqalı):
 
 ```
-/plugin marketplace add <owner>/qaraqalpaq-tili
+/plugin marketplace add alibekembergenovv-byte/qaraqalpaq-tili
 /plugin install qaraqalpaq-tili@qaraqalpaq-tili
 ```
 
 Terminalda da boladı:
 
 ```bash
-claude plugin marketplace add <owner>/qaraqalpaq-tili
+claude plugin marketplace add alibekembergenovv-byte/qaraqalpaq-tili
 claude plugin install qaraqalpaq-tili@qaraqalpaq-tili
 ```
 
@@ -144,11 +142,11 @@ stop models from mixing Kazakh, Uzbek, Turkish and Kyrgyz words, suffixes and le
 - `check.mjs`: checks and auto-fixes text, flags words missing from the dictionary, converts Latin ⇄ Cyrillic.
 - 839 evaluation cases (`npm run eval`).
 
-**Install.** Replace `<owner>` with the GitHub account once the repository is published.
+**Install.**
 
 | Tool | How |
 | --- | --- |
-| Claude Code | `/plugin marketplace add <owner>/qaraqalpaq-tili`, then `/plugin install qaraqalpaq-tili@qaraqalpaq-tili` |
+| Claude Code | `/plugin marketplace add alibekembergenovv-byte/qaraqalpaq-tili`, then `/plugin install qaraqalpaq-tili@qaraqalpaq-tili` |
 | Claude.ai | Zip the `skills/qaraqalpaq-tili` folder, then Customize > Skills > Upload a skill (code execution must be on). Claude Desktop: expected to work the same way, not yet verified |
 | Codex | Copy `AGENTS.md` to your project root or `~/.codex/AGENTS.md`; or copy the skill folder to `.agents/skills/` or `~/.agents/skills/` |
 | Antigravity | Copy `AGENTS.md` to the workspace root or `~/.gemini/AGENTS.md`; or copy the skill folder to `.agents/skills/` or `~/.gemini/config/skills/` |

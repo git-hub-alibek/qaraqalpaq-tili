@@ -3,6 +3,11 @@
   "version": "0.1.0",
   "description": "Qaraqalpaq tili skill: imla, grammatika, latın/kirill, basqa túrkiy tillerdi aralastırmaw",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alibekembergenovv-byte/qaraqalpaq-tili.git"
+  },
+  "author": "alibekembergenovv-byte",
   "license": "MIT",
   "engines": { "node": ">=18" },
   "scripts": {
