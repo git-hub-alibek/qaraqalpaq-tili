@@ -8,13 +8,13 @@ qırǵız sózleri, qosımtaları hám háripleri aralaspawı.
 
 ## Ne isleydi
 
-- **Qaǵıydalar.** 498 qaǵıyda: álipbe hám imla, fonetika, morfologiya, sintaksis, leksika, stil hám punktuaciya,
-  kirill jazıwı (`skills/qaraqalpaq-tili/reference/01…07`).
+- **Qaǵıydalar.** 556 qaǵıyda: álipbe hám imla, fonetika, morfologiya, sintaksis, leksika, stil hám punktuaciya,
+  kirill jazıwı, qosıp, bólek, defis penen jazıw hám bas hárip (`skills/qaraqalpaq-tili/reference/01…08`).
 - **Basqa tillerdiń aralasıwı.** 380 qatarlı keste: qazaq 111, ózbek 108, túrk 88, qırǵız 73
   (`skills/qaraqalpaq-tili/data/interference.tsv`).
 - **Tekseriw skripti.** `check.mjs` tekstti tekseredi, basqa tilden kelgen sózlerdi dúzetedi, sózlikte joq
   sózlerdi kórsetedi hám tekstti latınnan kirillge (yamasa kerisinshe) ótkeredi.
-- **Testler.** 839 mısal menen tekseriledi (`npm run eval`).
+- **Testler.** 1019 mısal menen tekseriledi (`npm run eval`).
 
 ## Ornatıw
 
@@ -103,7 +103,7 @@ Islep shıǵıwshılar ushın:
 ```bash
 npm test                    # barlıq testler
 npm run build               # SKILL.md, AGENTS.md, .github/copilot-instructions.md faylların jańalaw
-npm run eval -- --min 95    # 839 mısal boyınsha procent
+npm run eval -- --min 95    # 1019 mısal boyınsha procent
 ```
 
 ## Eskertiwler
@@ -119,6 +119,9 @@ npm run eval -- --min 95    # 839 mısal boyınsha procent
 
 - «Qaraqalpaq tiliniń túsindirme sózligi», 7 tom, tolıqtırılǵan ekinshi basılımı, Nókis, 2023.
   Bas ilimiy redaktor — Sh. Abdinazimov. Repozitoriyde usı sózlikten alınǵan bas sózler, sóz formaları hám qısqa túsindirmeler bar (`skills/qaraqalpaq-tili/data/*.txt`); sózliktiń tolıq teksti joq.
+- «Qaraqalpaq tili imla qaǵıydalarınıń jıynaǵı», Nókis, «Bilim», 2016 — rásmiy imla qaǵıydaları;
+  elektron nusqası: [qagiyda.com](https://qagiyda.com) (ShaǵalaLab). Qaǵıydalar óz sózimiz benen qısqa jazıldı,
+  hár blokta § kórsetilgen; jıynaqtıń teksti repozitoriyde joq. 2016 qaǵıydası sabaqlıqqa qayshı kelse, 2016 qaǵıydası alınadı.
 - Mektep sabaqlıqları «Ana tili» 5, 6, 7, 10-klass (8, 9-klass «Qaraqalpaq tili» keyin qosıladı). Olardan tek qaǵıydalar alındı hám
   óz sózimiz benen jazıldı. Sabaqlıqlardıń tolıq teksti repozitoriyde joq.
 
@@ -137,10 +140,10 @@ Kod — [MIT](LICENSE).
 **Qaraqalpaq tili** is an AI skill for writing correct Karakalpak (Latin 2016 and Cyrillic). Its main job is to
 stop models from mixing Kazakh, Uzbek, Turkish and Kyrgyz words, suffixes and letters into Karakalpak text.
 
-- 498 rules (orthography, phonetics, morphology, syntax, lexicon, style, Cyrillic) in `skills/qaraqalpaq-tili/reference/`.
+- 556 rules (orthography, phonetics, morphology, syntax, lexicon, style, Cyrillic, compound/hyphen spelling, capitalization) in `skills/qaraqalpaq-tili/reference/`.
 - A 380-row interference table (Kazakh 111, Uzbek 108, Turkish 88, Kyrgyz 73).
 - `check.mjs`: checks and auto-fixes text, flags words missing from the dictionary, converts Latin ⇄ Cyrillic.
-- 839 evaluation cases (`npm run eval`).
+- 1019 evaluation cases (`npm run eval`).
 
 **Install.**
 
@@ -158,4 +161,5 @@ been reviewed by a native-speaker expert. Corrections are welcome — please ope
 **Sources.** Headwords, word forms and short definitions in `skills/qaraqalpaq-tili/data/*.txt` are derived from «Qaraqalpaq tiliniń túsindirme
 sózligi» (7 volumes, 2nd expanded edition, Nukus 2023, chief editor Sh. Abdinazimov); please credit it when you
 reuse them. Rules from the school textbooks «Ana tili» 5, 6, 7, 10-klass (8, 9-klass «Qaraqalpaq tili» keyin qosıladı / grades 5, 6, 7, 10; grades 8, 9 to be added later) are restated in our own
-words; no full texts of the dictionary or the textbooks are included. Code is MIT licensed.
+words, and so are the official orthography rules «Qaraqalpaq tili imla qaǵıydalarınıń jıynaǵı» (Nukus, «Bilim», 2016;
+online at [qagiyda.com](https://qagiyda.com) by ShaǵalaLab), cited by §, which take precedence over the textbooks; no full texts of the dictionary, the textbooks or the rule collection are included. Code is MIT licensed.
