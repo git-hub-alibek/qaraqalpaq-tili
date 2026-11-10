@@ -70,7 +70,7 @@ Derek: Ana tili 5-klass, 2-bólim (2024), 7–8-bet; Imla qaǵıydaları (2016),
 ### Q-01-010 · h hám x — bólek háripler
 Qaǵıyda: h hám x — eki bólek ses hám hárip; birin ekinshisi menen almastırıwǵa bolmaydı, olardı q menen de almastırmaw kerek.
 Durıs: házir, hákke, xızmet, xabar · Qáte: qazir, qızmet
-Qaǵıyda (2016): h tiykarınan sózdiń basında hám ortasında keledi; sóz aqırında tek ah, wah, pah sıyaqlı tańlaqlarda.
+Qaǵıyda (2016): h tiykarınan sózdiń basında hám ortasında keledi; sóz aqırında tiykarınan ah, wah, pah sıyaqlı tańlaqlarda.
 Durıs: házil, hápte, húrmet, báhár, máhál, ah
 Derek: Imla qaǵıydaları (2016), §27, §28 (qagiyda.com); Ana tili 5-klass, 1-bólim (2024), 53-bet; Iyesiniń dúzetiwi, 2026 (texnopos-team/src/lib/kk.ts: «qazir» → «házir», «qızmet» → «xızmet»)
 
@@ -151,14 +151,14 @@ Derek: Imla qaǵıydaları (2016), §53, §83 (qagiyda.com); Ana tili 6-klass (2
 ## Sanlar
 
 ### Q-01-023 · Cifr menen jazılǵan qatarlıq san
-Qaǵıyda: Qatarlıq san cifr menen jazılsa, -ınshı/-inshi qosımtası ornına defis qoyıladı. Bir neshe san dizilse, útir menen ajıratılıp, defis tek sońǵısınan keyin qoyıladı. Rim sanınan keyin defis qoyılmaydı. Aralıqtı bildiriwde sanlar arasına sızıqsha, sońına defis qoyıladı.
+Qaǵıyda: Qatarlıq san cifr menen jazılsa, -ınshı/-inshi qosımtası ornına defis qoyıladı. Birneshe san dizilse, útir menen ajıratılıp, defis tek sońǵısınan keyin qoyıladı. Rim sanınan keyin defis qoyılmaydı. Aralıqtı bildiriwde sanlar arasına sızıqsha, sońına defis qoyıladı.
 Durıs: 6-klass, 2024-jıl, 7, 8, 9-klaslar, XXI ásir, V bólim, 5 – 9-klaslar · Qáte: 6 klass, XXI-ásir
 Derek: Ana tili 6-klass (2022), 148-bet; Imla qaǵıydaları (2016), §74 (qagiyda.com)
 
 ### Q-01-024 · Jup sanlar hám ólshem birlikleri
-Qaǵıyda: Jup sanlar defis penen jazıladı. Qısqarǵan ólshem birligine qosımta qosılsa, qosımta bólek jazıladı (kitapta mısal berilmegen).
+Qaǵıyda: Jup sanlar defis penen jazıladı. Qısqarǵan ólshem birligine qosımta qosılsa, ol defissiz, birge jazıladı: 2016 boyınsha qısqarǵan sózlerdiń barlıq túrine qosımta birge jazıladı (§53, Q-01-022). §70 tek jup sanlıqlar haqqında, ólshem birliklerin ózgeshe qaramaydı.
 Durıs: jeti-segiz, on-on bes, 7-8 kún
-Derek: Ana tili 6-klass (2022), 120, 122-bet; Imla qaǵıydaları (2016), §70 (qagiyda.com)
+Derek: Ana tili 6-klass (2022), 120, 122-bet; Imla qaǵıydaları (2016), §53, §70 (qagiyda.com) — sabaqlıqtaǵı «qosımta bólek jazıladı» 2016 §53 boyınsha almastırıldı
 
 ## Ótkerme (sózdi keyingi qatarǵa bóliw)
 
@@ -213,7 +213,7 @@ Durıs: radio, teatr, poeziya, klient, kakao, reestr, vakuum · saat, qanaat, j�
 Derek: Imla qaǵıydaları (2016), §11 (qagiyda.com)
 
 ### Q-01-034 · Háriplerdiń sózdegi ornı
-Qaǵıyda: ń sóz basında kelmeydi, tek ortasında hám aqırında jazıladı. j sóz aqırında siyrek, kóbinese kirme sózlerde. l, m, n, p, s, t, z, sh sózdiń hámme ornında jazıladı. Kirme sóz aqırındaǵı b, d, g ushın: Q-01-012.
+Qaǵıyda: ń sóz basında kelmeydi, tek ortasında hám aqırında jazıladı. j sóz aqırında siyrek. l, m, n, p, s, t, z, sh sózdiń hámme ornında jazıladı. Kirme sóz aqırındaǵı b, d, g ushın: Q-01-012.
 Durıs: ań, teńge, jańǵaq, keńse, taj, tiraj, mútáj, tınısh
 Derek: Imla qaǵıydaları (2016), §16–§20, §25, §31–§33, §35 (qagiyda.com)
 

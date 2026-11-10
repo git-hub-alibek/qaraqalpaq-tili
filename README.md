@@ -121,7 +121,7 @@ npm run eval -- --min 95    # 1019 mısal boyınsha procent
   Bas ilimiy redaktor — Sh. Abdinazimov. Repozitoriyde usı sózlikten alınǵan bas sózler, sóz formaları hám qısqa túsindirmeler bar (`skills/qaraqalpaq-tili/data/*.txt`); sózliktiń tolıq teksti joq.
 - «Qaraqalpaq tili imla qaǵıydalarınıń jıynaǵı», Nókis, «Bilim», 2016 — rásmiy imla qaǵıydaları;
   elektron nusqası: [qagiyda.com](https://qagiyda.com) (ShaǵalaLab). Qaǵıydalar óz sózimiz benen qısqa jazıldı,
-  hár blokta § kórsetilgen; jıynaqtıń teksti repozitoriyde joq. 2016 qaǵıydası sabaqlıqqa qayshı kelse, 2016 qaǵıydası alınadı.
+  2016-dan alınǵan hár blokta § kórsetilgen; jıynaqtıń teksti repozitoriyde joq. 2016 qaǵıydası sabaqlıqqa qayshı kelse, 2016 qaǵıydası alınadı.
 - Mektep sabaqlıqları «Ana tili» 5, 6, 7, 10-klass (8, 9-klass «Qaraqalpaq tili» keyin qosıladı). Olardan tek qaǵıydalar alındı hám
   óz sózimiz benen jazıldı. Sabaqlıqlardıń tolıq teksti repozitoriyde joq.
 

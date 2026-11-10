@@ -174,7 +174,7 @@ Durıs: sonday-aq, kelseń-á, joǵ-á, qoysań-á · Qáte: sondayaq, sonday aq
 Derek: Imla qaǵıydaları (2016), §73 (qagiyda.com)
 
 ### Q-08-033 · Cifr menen jazılǵan qatarlıq san
-Qaǵıyda: Arab cifrınan keyin -ınshı/-inshi ornına defis qoyıladı; bir neshe cifr dizilse, defis tek sońǵısınan keyin. Rim cifrınan keyin defis qoyılmaydı (Q-01-023).
+Qaǵıyda: Arab cifrınan keyin -ınshı/-inshi ornına defis qoyıladı; birneshe cifr dizilse, defis tek sońǵısınan keyin. Rim cifrınan keyin defis qoyılmaydı (Q-01-023).
 Durıs: 5-mektep, 7-klass, 2016-jıl, 4, 5, 8-mektepler, XX ásir, III bap · Qáte: XX-ásir
 Derek: Imla qaǵıydaları (2016), §74 (qagiyda.com)
 
@@ -208,7 +208,7 @@ Durıs: «Ózbekstan Qaharmanı», «Altın juldız» · Qaraqalpaqstan xalıq s
 Derek: Imla qaǵıydaları (2016), §78 (qagiyda.com)
 
 ### Q-08-039 · Kárxana, kitap, gazeta atları
-Qaǵıyda: Mádeniyat hám sawda kárxanaları, transport qurallarınıń markaları, kitap, gazeta, jurnal atları bas hárip penen baslanadı hám tırnaqshaǵa alınadı (Q-06-013).
+Qaǵıyda: Mádeniyat hám sawda kárxanaları, transport qurallarınıń markaları, kitap, gazeta, jurnal atları bas hárip penen baslanadı; tırnaqshaǵa alınadı (§79 mısallarınan; Q-06-013).
 Durıs: «Erkin Qaraqalpaqstan» (gazeta), «Qırq qız» (dástan), «Ámiwdárya» (jurnal), «Nókis» (miymanxana)
 Derek: Imla qaǵıydaları (2016), §79 (qagiyda.com)
 
@@ -223,7 +223,7 @@ Durıs: Qaraqalpaq mámleketlik universiteti, Densawlıqtı saqlaw ministrligi, 
 Derek: Imla qaǵıydaları (2016), §81 (qagiyda.com)
 
 ### Q-08-042 · Gáp bası, qosıq qatarı, tuwra gáp
-Qaǵıyda: Tekstte hár gáptiń hám qosıq qatarınıń birinshi sózi bas hárip penen jazıladı. Tuwra gáp bas hárip penen baslanadı; avtor gápinen keyin kelgen bólegi kishi hárip penen.
+Qaǵıyda: Tekstte hár gáptiń hám qosıq qatarınıń birinshi sózi bas hárip penen jazıladı. Tuwra gáp qay jerde kelse de bas hárip penen baslanadı; tuwra gápten keyin kelgen avtor sózleri kishi hárip penen (– Kel, – dedi ol.). Tuwra gáp penen avtor sózleri arasına sızıqsha qoyıladı (Q-06-009).
 Durıs: – Kel, – dedi ol. – Otır.
 Derek: Imla qaǵıydaları (2016), §82 (qagiyda.com)
 
