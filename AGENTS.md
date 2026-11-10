@@ -60,11 +60,6 @@ Durıs: biletuǵın, isleytuǵın, jazatuǵın · Qáte: isleydiǵin, ósetin, k
 Qaǵıyda: men: meniń, maǵan, meni, mennen, mende; ol: onıń, oǵan, onı, onnan, onda.
 Qáte: menin, maga, odan
 
-Qaǵıyda: Tártip: baslawısh → ekinshi dárejeli aǵzalar → bayanlawısh (aqırında). Anıqlawısh anıqlanatuǵın sózdiń aldında keledi.
-Durıs: Ol jumısların tez isledi. Ashıq hawa. Hawa ashıq.
-
-Qaǵıyda: Bayanlawısh baslawısh penen bette hám sanda kelisedi: men baraman, sen barasań, olar baradı.
-
 Qaǵıyda: Qazaqsha emes: úshin→ushın, nemese→yamasa, qazir→házir, qate→qáte, kób→kóp, dúken→dúkan, qızmet→xızmet, jaylı→haqqında («qolaylı» mánisi durıs), osı→usı, kezdesiw→ushırasıw, surap→sorap, lekin→biraq; tegin→biypul, taratıw→tarqatıw (eskertiw).
 Hápte: dúyshembi, siyshembi, sárshembi, piyshembi, juma, shembi, ekshembi.
 
@@ -85,9 +80,6 @@ Qaǵıyda: Dawıslıdan keyingi u → w: awıl, juwap, dawıs, sawda, taw (auıl
 Qaǵıyda: Birgelkili aǵzalar arasına útir qoyıladı; hám, jáne, menen, da/de baylanıstırsa, útir qoyılmaydı.
 Durıs: qálem, qaǵaz, kitap · Áwezbay menen Gúlziyra keldi.
 
-Qaǵıyda: Qaratpa hám kiris sóz útir menen ayırıladı: basında — keyin, ortasında — eki jaǵınan, aqırında — aldınan.
-Durıs: Azat, berman kel. Keliń, ullarım, oylasayıq.
-
 Qaǵıyda: Baslawısh hám bayanlawısh ekewi de atlıq bolsa (yamasa baslawısh bul, ol bolsa), arasına sızıqsha (–) qoyıladı; kelbetlik bayanlawıshtan aldın qoyılmaydı.
 Durıs: Densawlıq – tereń baylıq. Bul – student. Taw biyik.
 
@@ -105,3 +97,9 @@ Qaǵıyda: ı-nıń bas háribi Í (I emes): Í ↔ Ы, I ↔ И.
 Durıs: Ídıs – Ыдыс, QALÍŃ – ҚАЛЫҢ
 
 Qaǵıyda: Kirillde jazıw: aldın latında jaz, check.mjs penen tekser, --to-kirill menen ótker; brend atların latınsha qaldır (TexnoPOS, Telegram).
+
+Qaǵıyda: Birge: hárkim, hárbir, heshkim, birneshe, bıyıl, QMUǵa. Bólek: hár kúni, bul jerde, alıp kel, jaza ma, bara ǵoy, men ǵana. Defis: ata-ana, kem-kem, sonday-aq, 5-klass.
+Qáte: hár kim, buyerde, ákel, jazama, QMU-ǵa
+
+Qaǵıyda: Kóp sózli mákeme, oqıw orını, bayram atında tek birinshi sóz bas hárip; mámleket, joqarı shólkem atında hár sóz. ulı, qızı — kishi hárip.
+Durıs: Qaraqalpaq mámleketlik universiteti, Nawrız bayramı, Ózbekstan Respublikası · Qáte: Qaraqalpaq Mámleketlik Universiteti

@@ -17,10 +17,8 @@ Durıs: Ayzada awqattı tayarladı. Kitabım úyde qaldı.
 Derek: Ana tili 5-klass, 2-bólim (2024), 73-bet; Ana tili 7-klass (2022), 142-bet
 
 ### Q-04-003 · Bayanlawısh gáptiń aqırında
-<!-- core -->
 Qaǵıyda: Tártip: baslawısh → ekinshi dárejeli aǵzalar → bayanlawısh (aqırında). Anıqlawısh anıqlanatuǵın sózdiń aldında keledi.
 Durıs: Ol jumısların tez isledi. Ashıq hawa. Hawa ashıq.
-<!-- /core -->
 Qaǵıyda (tolıq): Bayanlawısh baslawıshtıń is-háreketin, halın, kim yamasa ne ekenin bildiredi hám orın tártibi boyınsha baslawıshtan keyin keledi. Kelbetlik atlıqtıń aldında anıqlawısh, keyin kelse bayanlawısh boladı.
 Durıs: Bıyıl báhár erte baslandı. Kún salqın.
 Derek: Ana tili 7-klass (2022), 144-bet; Ana tili 10-klass (2022), 179-bet
@@ -31,9 +29,7 @@ Durıs: Pútkil ómir boyı jerdi diyqanlar úyrenedi.
 Derek: Ana tili 10-klass (2022), 67, 179-bet
 
 ### Q-04-005 · Baslawısh penen bayanlawıshtıń kelisiwi
-<!-- core -->
 Qaǵıyda: Bayanlawısh baslawısh penen bette hám sanda kelisedi: men baraman, sen barasań, olar baradı.
-<!-- /core -->
 Qaǵıyda (tolıq): Betlik almasıǵı baslawısh bolsa, bayanlawısh úsh bette hám sanda betlik qosımtası menen kelisedi; atlıq baslawısh bayanlawısh penen tek III bette baylanısadı. Baylanıs intonaciya hám orın tártibi arqalı da boladı.
 Durıs: Sen ele uyqılamadıń ba? Balalar keshke shekem oynadı.
 Derek: Ana tili 7-klass (2022), 150-bet

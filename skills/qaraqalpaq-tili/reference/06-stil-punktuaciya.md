@@ -31,10 +31,8 @@ Durıs: Men qálem, qaǵaz, kitaplarımdı taza saqlayman. Olar bardı da keldi.
 Derek: Ana tili 5-klass, 2-bólim (2024), 126-bet; Ana tili 10-klass (2022), 197-bet
 
 ### Q-06-005 · Útir: qaratpa hám kiris sózler
-<!-- core -->
 Qaǵıyda: Qaratpa hám kiris sóz útir menen ayırıladı: basında — keyin, ortasında — eki jaǵınan, aqırında — aldınan.
 Durıs: Azat, berman kel. Keliń, ullarım, oylasayıq.
-<!-- /core -->
 Qaǵıyda (tolıq): Aqırında kelgen qaratpadan keyin noqat yamasa úndew belgisi qoyıladı.
 Durıs: Gápimdi tıńla, qızım. Jar salıń, doslar!
 Derek: Ana tili 5-klass, 2-bólim (2024), 128-bet; Ana tili 10-klass (2022), 197-bet
