@@ -208,3 +208,10 @@ Derek: Ana tili 5-klass, 2-bólim (2024), 42-bet
 Qaǵıyda: Kómekshi sóz menen (penen, benen) aldınǵı sózden bólek jazıladı, sózge jabısıp jazılmaydı.
 Durıs: xat penen, qamıs penen, partalasıńız benen, qarız dápteri menen · Qáte: qarız dápterimen
 Derek: Ana tili 5-klass, 1-bólim (2024), 63, 67-bet; Ana tili 6-klass (2022), 104-bet; Iyesiniń dúzetiwi, 2026
+
+## Familiya qosımtaları
+
+### Q-03-032 · Familiya: -ov/-ova hám -ev/-eva
+Qaǵıyda: Atı dawıssızǵa pitse, familiya -ov/-ova menen, dawıslıǵa pitse -ev/-eva menen jasaladı. y-ǵa pitken atqa -ev/-eva qosılǵanda y túsip qaladı. Familiyaǵa jalǵanatuǵın qosımtalar: Q-02-006.
+Durıs: Yusupov, Mámbetov, Bahadırova, Dáwqaraev, Esmırzaeva, Bazarbaev, Qurbanbaeva · Qáte: Bazarbayev, Qurbanbayeva
+Derek: Imla qaǵıydaları (2016), §45 (qagiyda.com)
