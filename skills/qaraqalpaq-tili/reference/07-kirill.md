@@ -14,8 +14,9 @@ Derek: translit.mjs (iyesi tastıyıqlaǵan); Ana tili 5-klass, 1-bólim (2024),
 
 ### Q-07-002 · Kirill → latın: qosımsha háripler
 Qaǵıyda: Kirill tekstte ushırasatuǵın basqa háripler: ё → yo, ю → yu, я → ya, щ → sh, э → e, һ → h; qazaqsha і → i, ұ → u. ъ hám ь túsirip taslanadı. і, ұ, һ qaraqalpaq kirillinde joq: translit olardı ótkeredi, al check.mjs olardı qazaq háribi dep eskertedi.
-Durıs: ёлка – yolka, щётка – shyotka, объект – obekt, ұшын – ushın
-Derek: translit.mjs (iyesi tastıyıqlaǵan)
+Durıs: ёлка – yolka, щётка – shyotka, ұшын – ushın
+Eskertiw: translit объект → obekt beredi, al 2016 imlası boyınsha latın túri obyekt (subyekt, syezd); bunday sózlerdi qolda dúzetiń (Q-01-027).
+Derek: translit.mjs (iyesi tastıyıqlaǵan); Imla qaǵıydaları (2016), §3, ańlatıw (qagiyda.com) — burınǵı «объект – obekt» mısalı 2016 boyınsha dúzetildi
 
 ### Q-07-003 · w = ў
 <!-- core -->
@@ -66,7 +67,7 @@ Derek: translit.mjs hám check.mjs (iyesi tastıyıqlaǵan); Iyesiniń dúzetiwi
 
 ### Q-07-011 · Ótkeriwdiń kemshilikleri
 Qaǵıyda: Kirill → latın → kirill tolıq qaytpaydı: ъ, ь joǵaladı; щ → ш; і → и; ұ → у; һ → ҳ; dizimde joq sózdiń basındaǵı э → е. Latın → kirill → latın tekstte w bolmasa, dawıslıdan keyingi u yamasa sóz basında dawıslı aldındaǵı u (audio, uya) w bolıp qaytadı.
-Durıs: объект → obekt → обект, щётка → shyotka → шётка, Uyaǵa → Уяға → Wyaǵa (qáte)
+Durıs: объект → obekt → обект (2016 imlası: obyekt, Q-01-027), щётка → shyotka → шётка, Uyaǵa → Уяға → Wyaǵa (qáte)
 Derek: translit.mjs (iyesi tastıyıqlaǵan)
 
 ### Q-07-012 · Kirillde jazıw tártibi
