@@ -27,8 +27,9 @@ function caseLike(src, out) {
   return out;
 }
 
-export function toLatin(text) {
-  const modern = text.includes("ў") || text.includes("Ў");
+/** opts.modern: tekst házirgi jazıwda (ў bar) — у bárqulla u; qatarda ў bolmasa da eski-у evristikası qosılmaydı. */
+export function toLatin(text, { modern: forceModern = false } = {}) {
+  const modern = forceModern || text.includes("ў") || text.includes("Ў");
   return text.replace(/[А-ЯЁӘҒҚҢӨҮЎҲҺІҰа-яёәғқңөүўҳһіұ]+/g, (word) => {
     const w = word.toLowerCase();
     let out = "";

@@ -42,3 +42,9 @@ test("digraf hám bas háripler", () => {
   assert.equal(toLatin("ШАҲАР"), "SHAHAR");
   assert.equal(toLatin("ЯЗ"), "YAZ");
 });
+test("toLatin modern: у bárqulla u (ў bolmasa da)", () => {
+  assert.equal(toLatin("уя", { modern: true }), "uya");
+  assert.equal(toLatin("ауыл", { modern: true }), "auıl");
+  assert.equal(toLatin("ауыл"), "awıl"); // ádettegi shaqırıw ózgermeydi
+  assert.equal(toLatin("уя"), "wya");
+});
