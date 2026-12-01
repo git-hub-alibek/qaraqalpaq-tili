@@ -96,7 +96,7 @@ node skills/qaraqalpaq-tili/scripts/check.mjs --to-latin "Қарақалпақ �
 
 Skript nátiyjeni ekranǵa jazadı: dúzetilgen tekst, basqa tilden kelgen sózler hám sózlikte joq sózler.
 Skript tekstti kóbirek qollanılǵan álipbe boyınsha tekseredi; ekinshi álipbedegi sózlerde basqa til sózleri hám háripleri izlenedi, biraq olar ózgertilmeydi.
-`--soz` repozitoriyde tek qısqa túsindirmeni beredi; tolıq sózlik maqalaları repozitoriyde joq.
+`--soz` repozitoriyde tek qısqa túsindirmeni beredi; tolıq sózlik maqalaları repozitoriyde joq (jergilikli `.data/sozlik-latin/` bolsa, onnan da alınadı).
 
 Islep shıǵıwshılar ushın:
 
@@ -104,6 +104,8 @@ Islep shıǵıwshılar ushın:
 npm test                    # barlıq testler
 npm run build               # SKILL.md, AGENTS.md, .github/copilot-instructions.md faylların jańalaw
 npm run eval -- --min 95    # 1019 mısal boyınsha procent
+node tools/build-lexicon.mjs # data/*.txt faylların sózliktiń Word nusqasınan qayta qurıw (.data/sozlik-word/*.docx kerek)
+node tools/measure.mjs       # sabaqlıqlar boyınsha jalǵan signallardı ólshew (.data/books/*.txt kerek)
 ```
 
 ## Eskertiwler
@@ -119,6 +121,7 @@ npm run eval -- --min 95    # 1019 mısal boyınsha procent
 
 - «Qaraqalpaq tiliniń túsindirme sózligi», 7 tom, tolıqtırılǵan ekinshi basılımı, Nókis, 2023.
   Bas ilimiy redaktor — Sh. Abdinazimov. Repozitoriyde usı sózlikten alınǵan bas sózler, sóz formaları hám qısqa túsindirmeler bar (`skills/qaraqalpaq-tili/data/*.txt`); sózliktiń tolıq teksti joq.
+  Bul maǵlıwmat sózliktiń elektron (Word) nusqasınan, avtordıń ruxsatı menen alındı (burınǵı OCR nusqasınıń ornına).
 - «Qaraqalpaq tili imla qaǵıydalarınıń jıynaǵı», Nókis, «Bilim», 2016 — rásmiy imla qaǵıydaları;
   elektron nusqası: [qagiyda.com](https://qagiyda.com) (ShaǵalaLab). Qaǵıydalar óz sózimiz benen qısqa jazıldı,
   2016-dan alınǵan hár blokta § kórsetilgen; jıynaqtıń teksti repozitoriyde joq. 2016 qaǵıydası sabaqlıqqa qayshı kelse, 2016 qaǵıydası alınadı.
@@ -159,7 +162,7 @@ stop models from mixing Kazakh, Uzbek, Turkish and Kyrgyz words, suffixes and le
 been reviewed by a native-speaker expert. Corrections are welcome — please open an issue.
 
 **Sources.** Headwords, word forms and short definitions in `skills/qaraqalpaq-tili/data/*.txt` are derived from «Qaraqalpaq tiliniń túsindirme
-sózligi» (7 volumes, 2nd expanded edition, Nukus 2023, chief editor Sh. Abdinazimov); please credit it when you
-reuse them. Rules from the school textbooks «Ana tili» 5, 6, 7, 10-klass (8, 9-klass «Qaraqalpaq tili» keyin qosıladı / grades 5, 6, 7, 10; grades 8, 9 to be added later) are restated in our own
+sózligi» (7 volumes, 2nd expanded edition, Nukus 2023, chief editor Sh. Abdinazimov), taken from the electronic (Word) edition of the
+dictionary with the author's permission; please credit it when you reuse them. Rules from the school textbooks «Ana tili» 5, 6, 7, 10-klass (8, 9-klass «Qaraqalpaq tili» keyin qosıladı / grades 5, 6, 7, 10; grades 8, 9 to be added later) are restated in our own
 words, and so are the official orthography rules «Qaraqalpaq tili imla qaǵıydalarınıń jıynaǵı» (Nukus, «Bilim», 2016;
 online at [qagiyda.com](https://qagiyda.com) by ShaǵalaLab), cited by §, which take precedence over the textbooks; no full texts of the dictionary, the textbooks or the rule collection are included. Code is MIT licensed.
