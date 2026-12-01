@@ -5,7 +5,12 @@ import { fileURLToPath } from "node:url";
 const SKILL = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const DATA = path.join(SKILL, "data");
 // Tomlardıń tolıq teksti repoda joq; bar bolsa (jergilikli) article() onı da paydalanadı.
-const TOMLAR = process.env.KK_TOMLAR || path.join(SKILL, "..", "..", ".data", "karakalpak-imla", "data", "tomlar");
+// Áwele Word nusqasınan alınǵan latın tomlar (tools/build-lexicon.mjs), bolmasa eski OCR tomlar.
+const ROOT = path.join(SKILL, "..", "..");
+const WORD_TOMLAR = path.join(ROOT, ".data", "sozlik-latin");
+const TOMLAR = process.env.KK_TOMLAR || (fs.existsSync(WORD_TOMLAR) ? WORD_TOMLAR : path.join(ROOT, ".data", "karakalpak-imla", "data", "tomlar"));
+// Maqala bası: ÚLKEN háripli bas sóz (variantlar «, » menen), ixtiyariy rim sanı, keyin qısqartpa/nomer/kishi hárip.
+const ART_START = /^[A-ZÁǴÍŃÓÚ][A-ZÁǴÍŃÓÚ-]+(?:,? [A-ZÁǴÍŃÓÚ][A-ZÁǴÍŃÓÚ-]+)*(?: [IVX]+)? [a-záǵıńóú(\d]/;
 export const WORD_RE = /[A-Za-zÁáǴǵÍıŃńÓóÚúÝýŞşÇçĞğÄäÖöÜüŇňŊŋÑñŪūŽžƏəİ'’‘ʻ-]+/g;
 
 /* ---------------------------------------------------- sózlik */
@@ -31,7 +36,7 @@ export function known(w) {
   w = w.replace(/í/g, "ı"); // JS: "Í".toLowerCase() → "í", qaraqalpaqsha ı kerek
   if (ALLOW.some((a) => w.startsWith(a))) return true;
   const d = load();
-  // Sózlikte «хәм» → «xám» sıyaqlı: h/x ekewin de tekseremiz.
+  // h/x ekewin de tekseremiz: eski OCR maǵlıwmatında «хәм» → «xám» edi; Word nusqasında h durıs jazılǵan, tekseriw burınǵısha qaldı.
   for (const v of w.includes("h") ? [w, w.replace(/h/g, "x")] : [w]) {
     if (d.words.has(v) || d.heads.has(v)) return true;
     for (let i = v.length - 1; i >= 3; i--) if (d.heads.has(v.slice(0, i))) return true;
@@ -88,10 +93,11 @@ export function article(word) {
     let page = "";
     for (let i = 0; i < lines.length; i++) {
       if (lines[i].startsWith("=== ")) page = lines[i].replace(/=/g, "").trim();
-      if (lines[i].startsWith(`${up} `)) {
+      // Bas sózden keyin: variantlar, rim sanı, sońınan qısqartpa/nomer (tom basındaǵı «A – B» sıyaqlı qatarlar emes).
+      if (lines[i].startsWith(up) && /^(?:,? [A-ZÁǴÍŃÓÚ][A-ZÁǴÍŃÓÚ-]*)*(?: [IVX]+)? [a-záǵıńóú(\d]/.test(lines[i].slice(up.length))) {
         const body = [lines[i]];
         for (let j = i + 1; j < lines.length && j < i + 25; j++) {
-          if (/^[A-ZÁǴÍŃÓÚ][A-ZÁǴÍŃÓÚ-]+ [a-zı]{1,6}\./.test(lines[j]) || lines[j].startsWith("=== ")) break;
+          if (ART_START.test(lines[j]) || lines[j].startsWith("=== ")) break;
           body.push(lines[j]);
         }
         full.push(`[${page}]\n${body.join("\n").trim()}`);
