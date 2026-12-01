@@ -2,6 +2,9 @@
 // unknown() hám detect() nátiyjeleri. Sabaqlıqtaǵı hár «unknown» yamasa hit — jalǵan signal.
 //   node tools/measure.mjs [--json out.json]          — ólshew (házirgi data menen)
 //   node tools/measure.mjs --compare before.json after.json — eki ólshewdi salıstırıw
+//   node tools/measure.mjs --no-corpus ...                    — corpus-words.txt'siz (KK_NO_CORPUS=1)
+// Ekinshi bólim — recall proxy: belgili qáte formalar (interference.tsv + reference/*.md «Qáte:», «a→b», «(x emes)»)
+// ishinen check.mjs (detect + unknown) tabatuǵınlarınıń úlesi.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -31,6 +34,7 @@ if (args[0] === "--compare") {
   process.exit(0);
 }
 
+if (args.includes("--no-corpus")) process.env.KK_NO_CORPUS = "1";
 const { unknown, known, WORD_RE } = await import("../skills/qaraqalpaq-tili/scripts/lib/dict.mjs");
 const { detect, loadInterference } = await import("../skills/qaraqalpaq-tili/scripts/lib/interference.mjs");
 const BOOKS = path.join(ROOT, ".data", "books");
@@ -74,6 +78,18 @@ for (const f of fs.readdirSync(BOOKS).filter((x) => x.endsWith(".txt")).sort()) 
 }
 m.unknownTypes = Object.keys(m.unknown).length;
 
+// ---- recall proxy
+const { wrongForms, recall } = await import("./lib/recall.mjs");
+const { checkText } = await import("../skills/qaraqalpaq-tili/scripts/check.mjs");
+const REFDIR = path.join(ROOT, "skills", "qaraqalpaq-tili", "reference");
+const md = fs.readdirSync(REFDIR).filter((f) => f.endsWith(".md")).map((f) => fs.readFileSync(path.join(REFDIR, f), "utf8"));
+const inter = loadInterference();
+const wrong = wrongForms(inter, md);
+const interSet = new Set(inter.map((r) => r.wrong));
+const flagged = (w) => { const r = checkText(w); return r.hits.length > 0 || r.unknown.length > 0; };
+const rAll = recall(wrong, flagged);
+const rRef = recall(wrong.filter((w) => !interSet.has(w)), flagged); // interference'te joqlar: tek unknown() tabadı
+m.recall = { all: { total: rAll.total, flagged: rAll.flagged, rate: rAll.rate }, ref: { total: rRef.total, flagged: rRef.flagged, rate: rRef.rate }, missed: rAll.missed };
 const i = args.indexOf("--json");
 if (i >= 0) fs.writeFileSync(args[i + 1], JSON.stringify(m));
 console.log(`sózlik: heads ${m.heads}, words ${m.dictWords}`);
@@ -83,3 +99,7 @@ console.log(`| JÁMI | ${m.words} | ${m.unknownTokens} | ${per1000(m.unknownToke
 console.log(`unknown bólek sóz: ${m.unknownTypes}`);
 console.log(`eń jiyi 30 unknown: ${top(m.unknown, 30).map(([w, n]) => `${w} ${n}`).join(", ")}`);
 console.log(`eń jiyi 30 hit: ${top(m.hits, 30).map(([w, n]) => `${w} ${n}`).join(", ")}`);
+console.log(`\n## Recall proxy${process.env.KK_NO_CORPUS === "1" ? " (korpussız)" : ""}\n| toplam | tabıldı | jámi | % |\n|---|---:|---:|---:|`);
+console.log(`| hámme qáte formalar | ${rAll.flagged} | ${rAll.total} | ${rAll.rate} |`);
+console.log(`| tek reference (interference'te joq) | ${rRef.flagged} | ${rRef.total} | ${rRef.rate} |`);
+console.log(`tabılmaǵan (${rAll.missed.length}): ${rAll.missed.slice(0, 60).join(", ")}`);

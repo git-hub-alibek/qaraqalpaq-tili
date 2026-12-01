@@ -57,8 +57,8 @@
 ```bash
 cd /d/Programms/qaraqalpaq-tili
 mkdir -p skills/qaraqalpaq-tili/data skills/qaraqalpaq-tili/scripts/lib tests tools .data
-unzip -j -o /d/kitaplar/karakalpak-imla-skill.zip 'karakalpak-imla/data/heads.txt' 'karakalpak-imla/data/words.txt' 'karakalpak-imla/data/lexicon.txt' -d skills/qaraqalpaq-tili/data
-unzip -o /d/kitaplar/karakalpak-imla-skill.zip 'karakalpak-imla/data/tomlar/*' -d .data
+unzip -j -o "<kitaplar papkası>/<karakalpak-imla arxivi>.zip" 'karakalpak-imla/data/heads.txt' 'karakalpak-imla/data/words.txt' 'karakalpak-imla/data/lexicon.txt' -d skills/qaraqalpaq-tili/data
+unzip -o "<kitaplar papkası>/<karakalpak-imla arxivi>.zip" 'karakalpak-imla/data/tomlar/*' -d .data
 printf ".data/\nnode_modules/\n*.pdf\n" > .gitignore
 ```
 
@@ -106,7 +106,7 @@ test("suggest jaqın bas sózdi beredi", () => {
 
 - [ ] **Step 5: `dict.mjs` — bar check.mjs'tiń sózlik bólegin kóshiriw**
 
-`/d/kitaplar/karakalpak-imla-skill.zip` ishindegi `scripts/check.mjs`'ten `load`, `ALLOW`, `known`, `unknown`, `dist`, `suggest`, `article` funkciyaların ózgerissiz kóshir, tek tómendegilerdi ózgert:
+`"<kitaplar papkası>/<karakalpak-imla arxivi>.zip"` ishindegi `scripts/check.mjs`'ten `load`, `ALLOW`, `known`, `unknown`, `dist`, `suggest`, `article` funkciyaların ózgerissiz kóshir, tek tómendegilerdi ózgert:
 
 ```js
 import fs from "node:fs";
@@ -606,7 +606,7 @@ import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 
-const SRC = process.argv[2] || "D:/kitaplar";
+const SRC = process.argv[2] /* <kitaplar papkası> */;
 const OUT = path.join(process.cwd(), ".data", "books");
 fs.mkdirSync(OUT, { recursive: true });
 const BOOKS = [

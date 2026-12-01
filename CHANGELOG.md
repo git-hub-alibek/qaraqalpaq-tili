@@ -3,6 +3,27 @@
 Bul faylda hár versiyadaǵı áhmiyetli ózgerisler jazıladı. Versiya nomeri `.claude-plugin/plugin.json` hám
 `package.json` fayllarında birdey boladı. Jańalaw jolı: README.md, «Jańalaw» bólimi.
 
+## 0.3.0 — 2026-12-02
+
+### Qosıldı
+- Ay atları qaǵıydası (Q-06-020, iyesiniń kestesi): rásmiy atlar yanvar…dekabr tiykarǵı; dástúriy atlar
+  (dáliw, hút, hamal, sáwir, jawza, saratan, áset, súnbile, miyzan, aqırap, qawıs, jeddi) ádebiy hám tariyxıy
+  tekstte. `data/extra-words.txt` — iyesi tastıyıqlaǵan sózler, checker olardı biledi.
+- Qazaqsha ay atları: mawsım → iyun, shilde → iyul (Q-05-381, Q-05-382).
+- Kórkem ádebiyat korpusı: `tools/build-corpus.mjs` → `data/corpus-words.txt` (tek sóz jiyiligi, 38 300 sóz;
+  63 kitap, 1,28 mln sóz; kitaplardıń teksti repozitoriyde joq). Dublikat kitaplar, kitaplardaǵı jazıw qáteleri
+  (jok, kanday, muǵállim), bas sózden 1 hárip ayırılatuǵın sózler (húkemet, áyemgi) hám orısha/ózbekshe úlgiler alınbaydı. `known()` korpus sózlerin de tanıydı.
+  Sabaqlıqlarda jalǵan signal: 1000 sózge 24,9 → 21,9; recall proxy (belgili qáte formalar) korpussız degendey: 85,2%.
+- `tools/measure.mjs`: recall proxy bólimi hám `--no-corpus` (`KK_NO_CORPUS=1`).
+- `npm run llm-eval`: Claude jazıwın skill menen hám skillsiz salıstırıw (20 tapsırma; CI'da joq).
+  llm-eval quralı qosıldı; birinshi iske túsiriw kútilmekte (CLI'ge kiriw kerek).
+- `tools/doc2docx.vbs`: .doc → .docx (bir Word sessiyası, Word bárqulla jabıladı).
+- `tools/lib/docx.mjs`: .docx oqıǵısh bólek modulǵa shıǵarıldı.
+
+### Ózgerdi
+- `tirkelgen` endi tek eskertiledi (warn): qaraqalpaqta da bar; social tarmaqta «aǵza bolǵan», «qosılıp qoyıń»
+  tábiyiy (iyesiniń sheshimi).
+
 ## 0.2.0 — 2026-12-02
 
 ### Qosıldı

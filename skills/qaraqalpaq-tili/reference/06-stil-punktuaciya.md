@@ -116,3 +116,8 @@ Derek: Iyesiniń dúzetiwi, 2026; Ana tili 10-klass (2022), 72-bet
 Qaǵıyda: Kúndelikli tekstte muǵdar cifr menen jazıladı; baha hám summa tekstte jazılmaydı (iyesiniń sheshimi). Qatarlıq san cifr menen: Q-01-023.
 Durıs: 3 qáte, 1 kún, 6-klass
 Derek: Iyesiniń dúzetiwi, 2026; Ana tili 6-klass (2022), 148-bet
+
+### Q-06-020 · Ay atları
+Qaǵıyda: Rásmiy ay atları — tiykarǵı: yanvar, fevral, mart, aprel, may, iyun, iyul, avgust, sentyabr, oktyabr, noyabr, dekabr. Dástúriy atlar ádebiy hám tariyxıy tekstte isletiledi: 1 yanvar — dáliw, 2 fevral — hút, 3 mart — hamal, 4 aprel — sáwir, 5 may — jawza, 6 iyun — saratan, 7 iyul — áset (háset), 8 avgust — súnbile, 9 sentyabr — miyzan, 10 oktyabr — aqırap, 11 noyabr — qawıs, 12 dekabr — jeddi. Sózlik variantları da durıs: súmbile ~ súnbile, axrap ~ aqırap, háset ~ áset. Ay atları kishi hárip penen jazıladı (menshikli at emes; 2016 qaǵıydalarınıń bas hárip bóliminde, §75–§85, ay atları joq); sáne ishinde cifr menen defis arqalı: 5-yanvar (Q-01-023). Qazaqsha ay atları (qańtar, aqpan, mamır, mawsım, shilde, qırkúyek, jeltoqsan) jazılmaydı: Q-05-058…Q-05-063, Q-05-381, Q-05-382. «qazan», «nawrız», «sáwir», «kókek» qaraqalpaqta basqa mánide de bar — olar avtomat dúzetilmeydi.
+Durıs: 5-yanvar, jawza ayında, saratannıń issısı · Qáte: 5-Yanvar, 5 qańtar
+Derek: Iyesiniń kestesi, 2026-12-02; Imla qaǵıydaları (2016), §75–§85 (qagiyda.com) — ay atları bas hárip dizimine kirmeydi

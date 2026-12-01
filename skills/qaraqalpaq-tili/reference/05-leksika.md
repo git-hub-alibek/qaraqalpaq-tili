@@ -279,7 +279,7 @@ Derek: Ana tili 10-klass (2022), 17-bet (durıs forma)
 <!-- core -->
 Qaǵıyda: Qazaqsha emes: oqushı→oqıwshı, muǵalim→muǵallim, arqılı→arqalı, sekildi→sıyaqlı, odan→onnan (eskertiw), árbir→hárbir, búkil→pútkil, ǵasır→ásir, ǵalım→alım, memleket→mámleket, keyde→geyde, sizder→sizler, sondıqtan→sonlıqtan, osılay→usılay.
 Sanlar: jigirma, otız, qırq, eliw, alpıs, jetpis, júz, mıń (jiyırma, elu emes).
-Aylar orısha: yanvar, fevral, may, iyun, sentyabr, dekabr (qańtar, mamır emes).
+Ay atları: yanvar…dekabr; qazaqsha qańtar, aqpan, mamır, mawsım, shilde, jeltoqsan jazılmaydı.
 <!-- /core -->
 Qaǵıyda: Qazaqsha «oqushı» jazılmaydı; qaraqalpaqsha «oqıwshı».
 Durıs: oqıwshı · Qáte: oqushı
@@ -344,6 +344,16 @@ Derek: Ana tili 6-klass (2022), 24-bet (durıs forma)
 Qaǵıyda: Qazaqsha «jeltoqsan» jazılmaydı; qaraqalpaqsha «dekabr».
 Durıs: dekabr · Qáte: jeltoqsan
 Derek: Ana tili 5-klass, 1-bólim (2024), 78-bet (durıs forma)
+
+### Q-05-381 · mawsım → iyun (kaz)
+Qaǵıyda: Qazaqsha «mawsım» (mausım) jazılmaydı; qaraqalpaqsha «iyun». Ay atları: Q-06-020.
+Durıs: iyun · Qáte: mawsım
+Derek: Iyesiniń sheshimi, 2026-12; Iyesiniń kestesi, 2026-12-02 (rásmiy ay atları)
+
+### Q-05-382 · shilde → iyul (kaz)
+Qaǵıyda: Qazaqsha «shilde» jazılmaydı; qaraqalpaqsha «iyul». Ay atları: Q-06-020.
+Durıs: iyul · Qáte: shilde
+Derek: Iyesiniń sheshimi, 2026-12; Iyesiniń kestesi, 2026-12-02 (rásmiy ay atları)
 
 ### Q-05-064 · sizder → sizler (kaz)
 Qaǵıyda: Qazaqsha «sizder» jazılmaydı; qaraqalpaqsha «sizler».
@@ -515,10 +525,10 @@ Qaǵıyda: Qazaqsha «tirkelmegen» jazılmaydı; qaraqalpaqsha «qosılmaǵan»
 Durıs: qosılmaǵan · Qáte: tirkelmegen
 Derek: Iyesiniń dúzetiwi, 2026; Qaraqalpaq tiliniń túsindirme sózligi (data/heads.txt)
 
-### Q-05-098 · tirkelgen → qosılǵan (kaz)
-Qaǵıyda: Qazaqsha «tirkelgen» jazılmaydı; qaraqalpaqsha «qosılǵan».
-Durıs: qosılǵan · Qáte: tirkelgen
-Derek: Iyesiniń dúzetiwi, 2026; Ana tili 5-klass, 1-bólim (2024), 73-bet (durıs forma)
+### Q-05-098 · tirkelgen → aǵza bolǵan / qosılǵan (kaz)
+Qaǵıyda: Qazaqsha sóz, qaraqalpaqta da bar; tek eskertiledi. Social tarmaqta «aǵza bolǵan», «qosılıp qoyıń» tábiyiy (Telegram kanalına aǵza bolıń, gruppaǵa qosılıp qoyıń).
+Durıs: aǵza bolǵan, qosılǵan · Gúmanlı: tirkelgen
+Derek: Iyesiniń sheshimi, 2026-12; Ana tili 5-klass, 1-bólim (2024), 73-bet (durıs forma)
 
 ## Ózbekshe sózler
 

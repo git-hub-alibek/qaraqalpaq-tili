@@ -44,11 +44,11 @@ Kóp adamlar kirill jazıwında isleydi. Skill eki jazıwda da isleydi:
 
 | derek | jaǵdayı | repoǵa ne túsedi |
 |---|---|---|
-| Túsindirme sózligi, 7 tom (2023) | OCR etilgen (`karakalpak-imla-skill.zip`) | tek sóz dizimi: bas sózler, sóz formaları, qısqa túsindirme |
+| Túsindirme sózligi, 7 tom (2023) | OCR etilgen (`<karakalpak-imla arxivi>.zip`) | tek sóz dizimi: bas sózler, sóz formaları, qısqa túsindirme |
 | Ana tili 5-klass (1, 2-bólim), 6, 7, 10-klass | PDF'te tekst bar (~220 mıń sóz) | qaǵıydalar (óz sózimiz benen) + qısqa mısallar + derek (kitap, bet) |
 | Qaraqalpaq tili 8, 9-klass | tek súwret, 448 bet | OCR etilgennen keyin, joqarıdaǵıday |
 
-Kitaplardıń tolıq teksti repoǵa túspeydi (avtorlıq huqıq). Olar `D:\kitaplar` hám `.data/` papkasında
+Kitaplardıń tolıq teksti repoǵa túspeydi (avtorlıq huqıq). Olar `<kitaplar papkası>` hám `.data/` papkasında
 jergilikli qaladı, `.data/` `.gitignore`'da.
 
 ## Repo dúzilisi

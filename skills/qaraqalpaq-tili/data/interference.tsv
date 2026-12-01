@@ -60,7 +60,9 @@ qańtar	kaz	yanvar	fix
 aqpan	kaz	fevral	fix
 mamır	kaz	may	fix
 mausım	kaz	iyun	fix
+mawsım	kaz	iyun	fix
 qırkúyek	kaz	sentyabr	fix
+shilde	kaz	iyul	fix
 jeltoqsan	kaz	dekabr	fix
 sizder	kaz	sizler	fix
 bizder	kaz	bizler	fix
@@ -96,7 +98,7 @@ jayında	kaz	haqqında	warn	sabaqlıqta tirkewish retinde bar; iyesi «haqqında
 eseptew	kaz	esaplaw	fix
 esaptaw	kaz	esaplaw	fix
 tirkelmegen	kaz	qosılmaǵan	fix
-tirkelgen	kaz	qosılǵan	fix
+tirkelgen	kaz	aǵza bolǵan / qosılǵan	warn	qaraqalpaqta da bar; social tarmaqta «aǵza bolǵan», «qosılıp qoyıń» tábiyiy (iyesiniń sheshimi)
 emas	uzb	emes	fix
 nima	uzb	ne	fix
 qachon	uzb	qashan	fix

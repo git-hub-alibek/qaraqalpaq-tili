@@ -15,6 +15,7 @@ export const WORD_RE = /[A-Za-zÁáǴǵÍıŃńÓóÚúÝýŞşÇçĞğÄäÖö�
 
 /* ---------------------------------------------------- sózlik */
 let dict;
+const readLines = (f) => (fs.existsSync(path.join(DATA, f)) ? fs.readFileSync(path.join(DATA, f), "utf8").split(/\r?\n/) : []);
 function load() {
   if (dict) return dict;
   const words = new Map(); // sóz → sózlik tekstindegi jiyiligi
@@ -27,31 +28,44 @@ function load() {
     const stem = h.replace(/(ı|i|u|ú)?w$/, ""); // feyil: «islew» → «isle»
     if (stem !== h && stem.length >= 3) heads.add(stem);
   }
-  dict = { words, heads, list: [...heads] };
+  // Iyesi tastıyıqlaǵan qosımsha sózler (# — kommentariy): bas sóz sıyaqlı, qosımtalı formaları da tanıladı.
+  for (const line of readLines("extra-words.txt")) { const w = line.replace(/#.*/, "").trim(); if (w) heads.add(w); }
+  // Kórkem ádebiyat korpusınıń sóz jiyiligi (tools/build-corpus.mjs): tek tap usı forma tanıladı.
+  const corpus = new Map();
+  // KK_NO_CORPUS=1 — korpussız (tools/measure.mjs --no-corpus: FP/recall salıstırıwı).
+  if (process.env.KK_NO_CORPUS !== "1") for (const line of readLines("corpus-words.txt")) { const [w, n] = line.split("\t"); if (w) corpus.set(w, +n || 0); }
+  dict = { words, heads, corpus, list: [...heads] };
   return dict;
 }
 const ALLOW = ["direct", "komment", "instagram", "telegram", "reel", "video", "sklad", "tovar", "kassa", "nasiya", "perevod", "programma", "qáte", "biznes", "onlayn", "demo"];
 
-export function known(w) {
+/** Sóz sózlikte (words/heads/extra-words) tap usı formada bar ma (túbir arqalı hám korpus emes). */
+export function inDict(w) { const d = load(); return d.words.has(w) || d.heads.has(w); }
+/** Sóz bas sóz (heads.txt / extra-words) me. */
+export function isHead(w) { return load().heads.has(w); }
+
+/** opts.corpus === false — tek sózlik (+ extra-words), korpussız (tools/build-corpus.mjs ushın). */
+export function known(w, { corpus = true } = {}) {
   w = w.replace(/í/g, "ı"); // JS: "Í".toLowerCase() → "í", qaraqalpaqsha ı kerek
   if (ALLOW.some((a) => w.startsWith(a))) return true;
   const d = load();
   // h/x qatlawı (eski OCR «хәм» → «xám» ushın) alıp taslandı: Word nusqasında h durıs jazılǵan.
   if (hxWrong(w)) return false;
-  if (d.words.has(w) || d.heads.has(w)) return true;
+  if (d.words.has(w) || d.heads.has(w) || (corpus && d.corpus.has(w))) return true;
   for (let i = w.length - 1; i >= 3; i--) if (d.heads.has(w.slice(0, i))) return true;
   return false;
 }
 
-/** x-li forma qáte me: bas sóz emes hám h-li forması sózlik tekstinde ≥ 20 ese jiyi («xám» 6 / «hám» 4379).
+/** x-li forma qáte me: bas sóz emes hám h-li forması sózlik + korpus tekstinde ≥ 20 ese jiyi («xám» 6 / «hám» 4379).
  *  Sózlik tekstinde de siyrek terilgen qáteler bar, sonlıqtan tek «words.txt'te bar» jetkiliksiz. */
 export function hxWrong(w) {
   if (!w.includes("x")) return false;
   const d = load();
   if (d.heads.has(w)) return false;
   const hv = w.replace(/x/g, "h");
-  const hc = d.words.get(hv) ?? (d.heads.has(hv) ? 20 : 0);
-  return hc > 0 && hc >= 20 * Math.max(d.words.get(w) ?? 0, 1);
+  const n = (k) => (d.words.get(k) ?? 0) + (d.corpus.get(k) ?? 0);
+  const hc = n(hv) || (d.heads.has(hv) ? 20 : 0);
+  return hc > 0 && hc >= 20 * Math.max(n(w), 1);
 }
 
 export function unknown(text) {

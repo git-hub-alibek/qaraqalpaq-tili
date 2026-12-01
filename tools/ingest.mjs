@@ -3,7 +3,8 @@ import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 
-const SRC = process.argv[2] || "D:/kitaplar";
+const SRC = process.argv[2];
+if (!SRC) { console.error("Qollanıw: node tools/ingest.mjs <kitaplar papkası>"); process.exit(2); }
 const OUT = path.join(process.cwd(), ".data", "books");
 fs.mkdirSync(OUT, { recursive: true });
 const BOOKS = [

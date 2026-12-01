@@ -130,7 +130,7 @@
 {"qate":"Men eseptew dedim.","durıs":"Men esaplaw dedim.","til":"kaz","qaǵıyda":"Q-05-095"}
 {"qate":"Men esaptaw dedim.","durıs":"Men esaplaw dedim.","til":"kaz","qaǵıyda":"Q-05-096"}
 {"qate":"Men tirkelmegen dedim.","durıs":"Men qosılmaǵan dedim.","til":"kaz","qaǵıyda":"Q-05-097"}
-{"qate":"Men tirkelgen dedim.","durıs":"Men qosılǵan dedim.","til":"kaz","qaǵıyda":"Q-05-098"}
+{"qate":"Men tirkelgen dedim.","durıs":"Men tirkelgen dedim.","til":"kaz","qaǵıyda":"Q-05-098","tek_tabıw":true}
 {"qate":"Men emas dedim.","durıs":"Men emes dedim.","til":"uzb","qaǵıyda":"Q-05-099"}
 {"qate":"Men nima dedim.","durıs":"Men ne dedim.","til":"uzb","qaǵıyda":"Q-05-100"}
 {"qate":"Men qachon dedim.","durıs":"Men qashan dedim.","til":"uzb","qaǵıyda":"Q-05-101"}
@@ -535,3 +535,8 @@
 {"qate":"Ǵárezsizlik kúni, Konstituciya kúni, Nawrız bayramı","durıs":"Ǵárezsizlik kúni, Konstituciya kúni, Nawrız bayramı","til":"taza","qaǵıyda":"Q-08-040"}
 {"qate":"Qaraqalpaq mámleketlik universiteti, Qońırat soda zavodı","durıs":"Qaraqalpaq mámleketlik universiteti, Qońırat soda zavodı","til":"taza","qaǵıyda":"Q-08-041"}
 {"qate":"QMU, AQSh, BMSh, ÓzR, ÓzIA","durıs":"QMU, AQSh, BMSh, ÓzR, ÓzIA","til":"taza","qaǵıyda":"Q-08-043"}
+{"qate":"Men mawsım dedim.","durıs":"Men iyun dedim.","til":"kaz","qaǵıyda":"Q-05-381"}
+{"qate":"Men shilde dedim.","durıs":"Men iyul dedim.","til":"kaz","qaǵıyda":"Q-05-382"}
+{"qate":"5-yanvar hám jawza ayı","durıs":"5-yanvar hám jawza ayı","til":"taza","qaǵıyda":"Q-06-020"}
+{"qate":"Dáliw, hút, hamal, sáwir, jawza, saratan, áset, súnbile, miyzan, aqırap, qawıs, jeddi.","durıs":"Dáliw, hút, hamal, sáwir, jawza, saratan, áset, súnbile, miyzan, aqırap, qawıs, jeddi.","til":"taza","qaǵıyda":"Q-06-020"}
+{"qate":"Sabaq 1-sentyabrde baslanadı, imtixan 25-mayda.","durıs":"Sabaq 1-sentyabrde baslanadı, imtixan 25-mayda.","til":"taza","qaǵıyda":"Q-06-020"}

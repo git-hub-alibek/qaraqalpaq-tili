@@ -1,6 +1,6 @@
 {
   "name": "qaraqalpaq-tili",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Qaraqalpaq tili skill: imla, grammatika, latın/kirill, basqa túrkiy tillerdi aralastırmaw",
   "type": "module",
   "repository": {
@@ -13,6 +13,7 @@
   "scripts": {
     "test": "node --test",
     "build": "node tools/build.mjs",
-    "eval": "node tests/run.mjs"
+    "eval": "node tests/run.mjs",
+    "llm-eval": "node tools/llm-eval.mjs"
   }
 }

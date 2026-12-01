@@ -8,13 +8,13 @@ qırǵız sózleri, qosımtaları hám háripleri aralaspawı.
 
 ## Ne isleydi
 
-- **Qaǵıydalar.** 556 qaǵıyda: álipbe hám imla, fonetika, morfologiya, sintaksis, leksika, stil hám punktuaciya,
+- **Qaǵıydalar.** 559 qaǵıyda: álipbe hám imla, fonetika, morfologiya, sintaksis, leksika, stil hám punktuaciya,
   kirill jazıwı, qosıp, bólek, defis penen jazıw hám bas hárip (`skills/qaraqalpaq-tili/reference/01…08`).
-- **Basqa tillerdiń aralasıwı.** 380 qatarlı keste: qazaq 111, ózbek 108, túrk 88, qırǵız 73
+- **Basqa tillerdiń aralasıwı.** 382 qatarlı keste: qazaq 113, ózbek 108, túrk 88, qırǵız 73
   (`skills/qaraqalpaq-tili/data/interference.tsv`).
 - **Tekseriw skripti.** `check.mjs` tekstti tekseredi, basqa tilden kelgen sózlerdi dúzetedi, sózlikte joq
   sózlerdi kórsetedi hám tekstti latınnan kirillge (yamasa kerisinshe) ótkeredi.
-- **Testler.** 1019 mısal menen tekseriledi (`npm run eval`).
+- **Testler.** 1029 mısal menen tekseriledi (`npm run eval`).
 
 ## Ornatıw
 
@@ -121,10 +121,25 @@ Islep shıǵıwshılar ushın:
 ```bash
 npm test                    # barlıq testler
 npm run build               # SKILL.md, AGENTS.md, .github/copilot-instructions.md faylların jańalaw
-npm run eval -- --min 95    # 1019 mısal boyınsha procent
+npm run eval -- --min 95    # 1029 mısal boyınsha procent
 node tools/build-lexicon.mjs # data/*.txt faylların sózliktiń Word nusqasınan qayta qurıw (.data/sozlik-word/*.docx kerek)
-node tools/measure.mjs       # sabaqlıqlar boyınsha jalǵan signallardı ólshew (.data/books/*.txt kerek)
+node tools/measure.mjs       # sabaqlıqlar boyınsha jalǵan signallar + recall proxy (.data/books/*.txt kerek; --no-corpus)
+node tools/build-corpus.mjs [<kitaplar papkası>] # data/corpus-words.txt — kórkem ádebiyat korpusınan sóz jiyiligi (default: .data/corpus/raw)
+npm run llm-eval             # Claude jazıwı skill menen / skillsiz (claude CLI, ~40 shaqırıw; CI'da joq)
 ```
+
+Korpus: kitaplar (.docx, .txt; ishki papkalar da) bir papkaǵa salınadı. Eski .doc fayllar aldın Word arqalı ótkeriledi
+(tek Windows + Microsoft Word; barlıq fayllar bir Word sessiyasında, Word aqırında bárqulla jabıladı):
+
+```bash
+cscript //nologo tools\doc2docx.vbs "<kitaplar papkası>"   # hár <at>.doc → <at>.converted.docx
+node tools/build-corpus.mjs "<kitaplar papkası>"            # tek qaraqalpaqsha kitaplar; dublikatlar bir ret
+```
+
+`npm run llm-eval` hár tapsırmanı (`tests/llm-prompts.json`, 20 dana) `claude -p --model sonnet` arqalı eki ret soraydı:
+skillsiz hám SKILL.md system prompt'qa qosılǵan halda. Juwaplar hám `report.md` — `.data/llm-eval/<sáne>/` ishinde.
+Metrika tek `check.mjs` tabatuǵın qátelerdi (basqa til sózi, álipbede joq hárip, sózlikte joq sóz) 100 sózge sanaydı;
+grammatika hám stil ólshenbeydi. Bul eval Claude limitin/pulın sarıplaydı, sonlıqtan CI'ǵa qosılmaǵan.
 
 ## Eskertiwler
 
@@ -145,6 +160,9 @@ node tools/measure.mjs       # sabaqlıqlar boyınsha jalǵan signallardı ólsh
   2016-dan alınǵan hár blokta § kórsetilgen; jıynaqtıń teksti repozitoriyde joq. 2016 qaǵıydası sabaqlıqqa qayshı kelse, 2016 qaǵıydası alınadı.
 - Mektep sabaqlıqları «Ana tili» 5, 6, 7, 10-klass (8, 9-klass «Qaraqalpaq tili» keyin qosıladı). Olardan tek qaǵıydalar alındı hám
   óz sózimiz benen jazıldı. Sabaqlıqlardıń tolıq teksti repozitoriyde joq.
+- Kórkem ádebiyat korpusı (63 kitap, 1,28 mln sóz): repozitoriyde tek sóz jiyiligi dizimi bar (`data/corpus-words.txt`,
+  keminde 2 kitapta 3 hám onnan kóp ret ushırasqan sózler); kitaplardıń teksti joq.
+- Ay atları (rásmiy hám dástúriy) — repozitoriy iyesiniń kestesi (2026-12-02), `data/extra-words.txt`.
 
 **Sózlik maǵlıwmatı haqqında.** `data/*.txt` faylları joqarıdaǵı sózlikten alınǵan. Olardı paydalanǵanda derekti
 kórsetiń: «Qaraqalpaq tiliniń túsindirme sózligi», 7 tom, Nókis, 2023, bas ilimiy redaktor Sh. Abdinazimov.
@@ -161,10 +179,10 @@ Kod — [MIT](LICENSE).
 **Qaraqalpaq tili** is an AI skill for writing correct Karakalpak (Latin 2016 and Cyrillic). Its main job is to
 stop models from mixing Kazakh, Uzbek, Turkish and Kyrgyz words, suffixes and letters into Karakalpak text.
 
-- 556 rules (orthography, phonetics, morphology, syntax, lexicon, style, Cyrillic, compound/hyphen spelling, capitalization) in `skills/qaraqalpaq-tili/reference/`.
-- A 380-row interference table (Kazakh 111, Uzbek 108, Turkish 88, Kyrgyz 73).
+- 559 rules (orthography, phonetics, morphology, syntax, lexicon, style, Cyrillic, compound/hyphen spelling, capitalization) in `skills/qaraqalpaq-tili/reference/`.
+- A 382-row interference table (Kazakh 113, Uzbek 108, Turkish 88, Kyrgyz 73).
 - `check.mjs`: checks and auto-fixes text, flags words missing from the dictionary, converts Latin ⇄ Cyrillic.
-- 1019 evaluation cases (`npm run eval`).
+- 1029 evaluation cases (`npm run eval`); `npm run llm-eval` compares Claude's Karakalpak with and without the skill (not in CI).
 
 **Install.**
 
