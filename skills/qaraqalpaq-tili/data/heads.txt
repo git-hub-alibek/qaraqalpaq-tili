@@ -1544,6 +1544,7 @@ asqınlaw
 asqızıw
 assalam
 ássalam
+assalawma
 assalawma áleykum
 assam tili
 assambleya
@@ -1646,11 +1647,13 @@ atalınıw
 atalıq
 atalıw
 atalmısh
+atam
 atam zaman
 atama
 ataman
 atamtay
 atan
+atańa
 atańa nálet
 atanaq
 atanaqlaw
@@ -2021,6 +2024,7 @@ ayıplaw
 ayıplı
 ayıpsız
 ayıqtırıw
+ayır
 ayır aǵash
 ayır baqan
 ayırılısıw
@@ -2951,6 +2955,7 @@ bekitiliw
 bekitiw
 bekiw
 bekkem
+bekkemirek
 bekkemleniw
 bekkemlew
 bekkemlik
@@ -4505,6 +4510,7 @@ dárisxana
 dáritamızǵısh
 dárixana
 dariyha
+dariyxa
 darıl-pániy
 darıldaq
 darıldaw
@@ -4728,6 +4734,7 @@ deklaraciya
 dekoraciya
 dekorativlik
 dekorator
+dekorrelyaciya
 dekorrelyaciya qubılısı
 dekret
 delbe
@@ -4839,6 +4846,7 @@ devalvaciya
 devastaciya
 dewan
 dewir
+deydi
 deydilew
 deyin
 dezaffiksaciya
@@ -5553,6 +5561,7 @@ eklektikalıq
 eklektrizm
 ekocid
 ekologiya
+ekologiyalıq
 ekologiyalıq mashqalalar
 ekonom
 ekonomika
@@ -5737,6 +5746,7 @@ eliklew
 eliklewshi
 eliktiriw
 elinler
+elip
 elireniw
 eliriw
 elit
@@ -5760,6 +5770,7 @@ elp
 elpeń
 elpenlew
 elpeńlew
+elpi
 elpi-selpi
 elpildesiw
 elpildetiw
@@ -5838,6 +5849,7 @@ empiriokriticizm
 empirizm
 emshek
 emshekles
+en
 eń
 eń dáski
 eń kókesi
@@ -6247,6 +6259,7 @@ estafetashı
 estakada
 este
 estelik
+esten
 estetika
 estiriw
 estirtiw
@@ -6867,6 +6880,7 @@ gárdiyiwshilik
 ǵárezsiz
 ǵárezsizlik
 ǵárezsizlik bayramı
+ǵarǵa
 ǵarǵa-quzǵın
 ǵarǵanıw
 ǵarǵatıw
@@ -7362,6 +7376,7 @@ gigrometr
 gigroskopik
 gijini
 gijinisiw
+gijiniw
 gil
 gilem
 gilemshe
@@ -7538,6 +7553,7 @@ gomorganikalıq sesler
 gondola
 góne
 góne-kóksi
+gónergen
 gónergen frazeologiyalar
 gónergen sózler
 góneriw
@@ -8011,6 +8027,7 @@ haqlaw
 haqlawshı
 haqlılıq
 haqlıq
+hár
 hár bir
 hár jaqlı
 hár jerde
@@ -8303,6 +8320,7 @@ iligiw
 ilik
 iliksiz
 ilim
+ilimiy
 ilimpaz
 ilimxana
 ilinbew
@@ -9682,6 +9700,7 @@ jegiwli
 jegiwshi
 jegizdiriw
 jegiziw
+jek
 jek kóriw
 jek kóriwshi
 jek kóriwshilik
@@ -10071,6 +10090,7 @@ joldas
 joldaslıq
 jolıǵısıw
 jolıǵıw
+jolım
 jolım úy
 jolıqtırıw
 jolker
@@ -10623,6 +10643,7 @@ kekshil
 kekshillik
 kekshiyiw
 kekshiytiw
+kel
 kelata
 kelbet
 kelbetleniw
@@ -10648,6 +10669,7 @@ keli
 kelidey
 kelin
 kelinshek
+kelip
 kelis
 kelisikli
 kelisiliw
@@ -10940,6 +10962,7 @@ kestelew
 kesteli
 kestiriw
 ket
+kete
 ketek
 ketektey
 keten
@@ -10948,6 +10971,7 @@ ketik
 ketildiriw
 ketiliw
 ketińkirew
+ketire
 ketiriw
 ketirtiw
 ketis
@@ -11501,6 +11525,7 @@ korset
 kórsetiliw
 kórsetiw
 kórsetkish
+kórsetkishi
 kórsetpe
 kort
 kortej
@@ -11656,6 +11681,7 @@ kserokopiya
 kseroks
 ksilografiya
 kub
+kuba
 kubanka
 kubatura
 kubik
@@ -12165,6 +12191,7 @@ lebizleniw
 lebizli
 lebizsiz
 ledokol
+legen
 legenda
 legendalıq
 legion
@@ -12568,6 +12595,7 @@ mánili
 mánilkes
 mánis
 mánisi
+mánisine
 mánisine keltiriw
 mánisli
 mánissiz
@@ -12635,6 +12663,7 @@ maqtalıw
 maqtan
 maqtanǵısh
 maqtanısh
+maqtanıshı
 maqtanıshlı
 maqtanıw
 maqtanshaq
@@ -12916,6 +12945,7 @@ mayqabaqtay
 mayquyrıq
 mayram
 mayramlaw
+maysa
 mayshat
 mayshı
 mayshıl
@@ -12952,6 +12982,7 @@ mazmun
 mazmunlas
 mazmunlı
 mazut
+me
 mebel
 medal
 medet
@@ -12970,6 +13001,7 @@ megzestey
 megzetiw
 megzetiwshi
 megzew
+mehir
 mehman
 mehri
 mehriban
@@ -15172,6 +15204,7 @@ otlaw
 ótlewdey
 otlı
 ótmish
+ótmishi
 oto
 otofon
 otorinolaringolog
@@ -17288,6 +17321,7 @@ qaraqal
 qaraqalpaq
 qaraqalpaq tili
 qaraqalpaqshılıq
+qaraqalpaqstan
 qaraqalpaqstan respublikası
 qaraqaptal
 qaraqay
@@ -17864,6 +17898,7 @@ qazanshı
 qazansız
 qazaq
 qazaqbayshılıq
+qazaqı
 qazaqı jılqı
 qazaqstan
 qazasız
@@ -19684,6 +19719,7 @@ sanaciya
 sanalı
 sánalı
 sanalıw
+sanap
 sanap shıǵıw
 sanaq
 sanaqsız
@@ -19987,6 +20023,7 @@ sáwdik
 sawdıraq
 sawdıraw
 sawdırıw
+sáwer
 sáwer yar
 sawǵa
 sáwgili
@@ -20158,6 +20195,7 @@ sekans
 sekator
 sekciya
 sekek atıw
+sekelek
 sekelek atıw
 sekeleklew
 sekeńlew
@@ -20203,6 +20241,7 @@ selfi
 selfimaniya
 seliriw
 selitra
+selk
 selk etiw
 selk-selk jılaw
 selk-selk kúliw
@@ -20216,6 +20255,7 @@ selli
 selpi
 selqos
 selsiz
+selt
 selt etiw
 selteń
 selteńlew
@@ -20254,6 +20294,7 @@ sensaciya
 seńseń
 seńseńdey
 sensirew
+sensiz
 sensualizm
 sentimental
 sentimentalizm
@@ -20278,6 +20319,7 @@ sepsimew
 sepsis
 sepsitiw
 sepsiw
+ser
 ser salıw
 serb
 sere
@@ -20416,6 +20458,7 @@ shaqqanlasıp
 shaqqanlıq
 shaqqı
 shaqsha
+shat
 shavel
 shay
 shayı
@@ -20672,6 +20715,7 @@ shuqanaq-shalshıq
 shuqır
 shuqlap
 shurka
+shútik
 shútik shıra
 shuwaq
 shuwlasıptı
@@ -20717,6 +20761,7 @@ silteme
 siltew
 siltewshi
 silti
+siltidey
 siltidey tınıw
 siluet
 simbioz
@@ -20866,13 +20911,16 @@ sılıńǵır
 sılınıw
 sılıw
 sılpıldaw
+sılq
 sılq etiw
+sılq-sılq
 sılq-sılq kúliw
 sılqa túsiw
 sılqıldaw
 sılqım
 sılqımlıq
 sılqımshılıq
+sılt
 sılt etiw
 sılt etpew
 sıltaw
@@ -21439,6 +21487,7 @@ sterilizator
 sterjen
 sterling
 stil
+stili
 stilistika
 stilyaga
 stimul
@@ -21911,6 +21960,7 @@ tákabbirlik
 táke
 tákibay
 tákir
+tákirar
 tákirarlanıw
 tákirarlatıw
 tákirarlattırıw
@@ -23229,6 +23279,7 @@ tetralogiya
 tetrapodlar
 tetril
 tetrod
+tewip
 texneciy
 texnik
 texnika
@@ -24076,6 +24127,7 @@ tórelik
 tórelik etiw
 tóreshi
 tóreshilik
+torǵay
 torǵayday
 tórgi
 tórgi bólme
@@ -24701,6 +24753,7 @@ túsli
 túslik
 tússiz
 tússiz gaz
+tústen
 tústen keyin
 tústey
 tut
@@ -24926,6 +24979,7 @@ túymelew
 túymeli
 túymesiz
 tuynaq
+túynek
 túyneklew
 túynekli
 túyneksiz
@@ -26156,6 +26210,7 @@ waqım
 waqıt
 waqıtlı
 waqıtsha
+waqıtsız
 waqıya
 waqtı-sáti
 waqtı-waqtı
@@ -26718,5 +26773,6 @@ zuwıldatıw
 zuwıldaw
 zuwlatıw
 zuwlaw
+zuxra
 zveno
 zvonok

@@ -1,5 +1,10 @@
 // Sózlik maǵlıwmatın avtordıń Word (.docx) nusqasınan qurıw (paketsiz: zip + zlib).
 //   node tools/build-lexicon.mjs [papka]   (default: .data/sozlik-word)
+// Kiris (hámmesi .data/ ishinde, git-ignored):
+//   .data/sozlik-word/qq-tusindirme-sozlik-{1..7}-tom.docx — avtordıń Word nusqası (tiykarǵı derek)
+//   .data/sozlik-ocr/heads.txt — eski OCR bas sózleri (master b255f3c'taǵı data/heads.txt nusqası); Word nusqasında
+//     joq maqalalardı qaytarıw ushın: tek durıs tekstte (.data/books/*.txt) sóz bolıp ushırasatuǵınları alınadı
+//   .data/books/*.txt — durıs tekst (sabaqlıqlar)
 // Shıǵıw: skills/qaraqalpaq-tili/data/{heads,words,lexicon}.txt hám .data/sozlik-latin/tom{N}.txt
 import fs from "node:fs";
 import path from "node:path";
@@ -167,6 +172,20 @@ export function lexiconLine(head, body) {
   return `${head}\t${(pos + words.join(" ")).trim()}`;
 }
 
+/** Eski OCR bas sózlerinen Word nusqasında joqların qaytaradı — tek durıs tekstte ushırasatuǵınların.
+ *  OCR h'tı x dep jazǵan, sonlıqtan «xár» → «hár» variantı da tekseriledi.
+ *  ≥ 4 hárip: tekstte tap usı sóz bar bolsa (qosımtalı formalar alınbaydı: «Baskakov» → «baska» sıyaqlı qoqıs kiredi).
+ *  ≤ 3 hárip (OCR bólekleri kóp: kar, ni, ew): tekstte tap ózi bolıwı hám Word sózlik tekstinde ≥ 20 ret ushırasıwı kerek. */
+export function restoreHeads(oldHeads, corpus, have, dictFreq = new Map()) {
+  const ok = (v) => v.length >= 4 ? corpus.has(v) : corpus.has(v) && (dictFreq.get(v) || 0) >= 20;
+  const out = [];
+  for (const h of oldHeads) {
+    const c = [h, h.replace(/x/g, "h")].find(ok);
+    if (c && !have.has(c) && !out.includes(c)) out.push(c);
+  }
+  return out;
+}
+
 /* ---------------------------------------------------- iske túsiriw */
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
@@ -207,6 +226,20 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     fs.writeFileSync(path.join(OUT, `tom${n}.txt`), lines.join("\n") + "\n");
     console.log(`tom ${n}: ${paras.length} paragraf, ${arts} maqala`);
   }
+  const OCR = path.join(ROOT, ".data", "sozlik-ocr", "heads.txt");
+  if (fs.existsSync(OCR)) {
+    const corpus = new Set();
+    for (const [dir, ext] of [["books", ".txt"]]) { // qagiyda/*.md alınbadı: onda jazıw qáteleri bar («kobinese»)
+      const d = path.join(ROOT, ".data", dir);
+      for (const f of fs.existsSync(d) ? fs.readdirSync(d).filter((x) => x.endsWith(ext)) : []) {
+        for (const [w] of fs.readFileSync(path.join(d, f), "utf8").matchAll(WORD)) corpus.add(low(w));
+      }
+    }
+    const restored = restoreHeads(fs.readFileSync(OCR, "utf8").split(/\r?\n/).filter(Boolean), corpus, heads, freq);
+    for (const h of restored) heads.add(h);
+    fs.writeFileSync(path.join(OUT, "restored-heads.txt"), restored.join("\n") + "\n");
+    console.log(`OCR bas sózlerinen qaytarıldı: ${restored.length} (.data/sozlik-latin/restored-heads.txt)`);
+  } else console.warn("eskertiw: .data/sozlik-ocr/heads.txt joq — OCR bas sózleri qaytarılmadı");
   const sorted = [...heads].sort((a, b) => a.localeCompare(b, "kaa"));
   fs.writeFileSync(path.join(DATA, "heads.txt"), sorted.join("\n") + "\n");
   fs.writeFileSync(path.join(DATA, "lexicon.txt"), [...lex.keys()].sort((a, b) => a.split("\t")[0].localeCompare(b.split("\t")[0], "kaa")).join("\n") + "\n");

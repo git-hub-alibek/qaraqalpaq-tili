@@ -88,3 +88,10 @@ test("splitMerged: bir paragrafqa qosılıp ketken maqalalar bólinedi", async (
   // gáp ortasındaǵı bold úlken sóz (gáp tawsılmaǵan) bólinbeydi
   assert.equal(splitMerged(P(["АТ", 1], [" ат. Үй "], ["ҲАЙЎАНЫ", 1], [" болып."])).length, 1);
 });
+test("restoreHeads: eski OCR bas sózi durıs tekstte ushırasa ǵana qaytadı (x→h da tekseriledi)", async () => {
+  const { restoreHeads } = await import("../tools/build-lexicon.mjs");
+  const corpus = new Set(["hár", "mazmun", "jurnal", "abadan", "kar", "epigraftı"]);
+  const added = restoreHeads(["xár", "mazmun", "jurnal", "aea-ini", "abadan", "kar", "epig"], corpus, new Set(["abadan"]), new Map([["hár", 1397]]));
+  // «kar» (3 hárip) — OCR qoqısı bolıwı múmkin, alınbaydı; «epig» — tek qosımtalı formada
+  assert.deepEqual(added, ["hár", "mazmun", "jurnal"]);
+});
