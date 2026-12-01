@@ -16,6 +16,16 @@
 4. ZIP файлды жүклең ҳәм skill қосылғанын тексериң.
 5. Енди Claude менен қарақалпақша сөйлесиң. Кирилл жазыўында жуўап керек болса, «кириллше жаз» деп жазың.
 
+## Жаңалаў
+
+Жаңа версия шыққанда (не өзгергени [CHANGELOG.md](CHANGELOG.md) файлында):
+
+- **Claude.ai.** Жаңа `skills/qaraqalpaq-tili` папкасын ZIP етип, Customize > Skills бөлиминде ески skill'диң орнына қайта жүклең.
+- **Claude Code.** Терминалда: `claude plugin marketplace update qaraqalpaq-tili`, кейин
+  `claude plugin update qaraqalpaq-tili@qaraqalpaq-tili`, соң Claude Code'ты қайта иске түсириң.
+- **Codex, Antigravity, Copilot.** `AGENTS.md` ямаса `.github/copilot-instructions.md` файлын қайтадан көшириң.
+  Репозиторийди `git clone` пенен алған болсаңыз — `git pull` жеткиликли.
+
 ## Текстти қалай тексериў керек?
 
 Node.js программасы орнатылған болыўы керек. Кейин усы буйрықты жазың:

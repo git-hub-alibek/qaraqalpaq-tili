@@ -72,6 +72,24 @@ Eki jol bar:
 VS Code'taǵı Copilot Chat `.github/copilot-instructions.md` faylın qashan oqıytuǵını bul jerde bólek tekserilmedi
 **(tekseriledi)**.
 
+## Jańalaw
+
+Jańa versiya shıqqanda (ne ózgergeni [CHANGELOG.md](CHANGELOG.md) faylında):
+
+- **Claude Code.** Terminalda (buyrıqlar `claude plugin --help` penen tekserildi):
+
+  ```bash
+  claude plugin marketplace update qaraqalpaq-tili
+  claude plugin update qaraqalpaq-tili@qaraqalpaq-tili
+  ```
+
+  Keyin Claude Code'tı qayta iske túsiriń. Claude Code ishinde: `/plugin marketplace update qaraqalpaq-tili`,
+  sońınan `/plugin` menyusınan plaginniń jańalanıwı **(tekseriledi)**.
+- **Claude.ai hám Claude Desktop.** Jańa `skills/qaraqalpaq-tili` papkasın ZIP etip, Customize > Skills bóliminde
+  eski skill'diń ornına qayta júkleń.
+- **Codex, Antigravity, GitHub Copilot.** `AGENTS.md` / `.github/copilot-instructions.md` hám `skills/qaraqalpaq-tili`
+  papkasın qaytadan kóshiriń. Repozitoriydi `git clone` penen alǵan bolsańız — `git pull` jetkilikli.
+
 ## Tekstti tekseriw
 
 Node.js 18 yamasa onnan jańası kerek. Buyrıqlar repozitoriy túbirinen iske túsiriledi:
@@ -121,7 +139,7 @@ node tools/measure.mjs       # sabaqlıqlar boyınsha jalǵan signallardı ólsh
 
 - «Qaraqalpaq tiliniń túsindirme sózligi», 7 tom, tolıqtırılǵan ekinshi basılımı, Nókis, 2023.
   Bas ilimiy redaktor — Sh. Abdinazimov. Repozitoriyde usı sózlikten alınǵan bas sózler, sóz formaları hám qısqa túsindirmeler bar (`skills/qaraqalpaq-tili/data/*.txt`); sózliktiń tolıq teksti joq.
-  Bul maǵlıwmat sózliktiń elektron (Word) nusqasınan, avtordıń ruxsatı menen alındı (burınǵı OCR nusqasınıń ornına).
+  Bul maǵlıwmat sózliktiń elektron (Word) nusqasınan, avtordıń ruxsatı menen alındı (burınǵı OCR nusqasınıń ornına). Word nusqasında joq ayırım bas sózler eski OCR diziminen alındı (tek sabaqlıqlarda ushırasatuǵınları).
 - «Qaraqalpaq tili imla qaǵıydalarınıń jıynaǵı», Nókis, «Bilim», 2016 — rásmiy imla qaǵıydaları;
   elektron nusqası: [qagiyda.com](https://qagiyda.com) (ShaǵalaLab). Qaǵıydalar óz sózimiz benen qısqa jazıldı,
   2016-dan alınǵan hár blokta § kórsetilgen; jıynaqtıń teksti repozitoriyde joq. 2016 qaǵıydası sabaqlıqqa qayshı kelse, 2016 qaǵıydası alınadı.
@@ -157,6 +175,10 @@ stop models from mixing Kazakh, Uzbek, Turkish and Kyrgyz words, suffixes and le
 | Codex | Copy `AGENTS.md` to your project root or `~/.codex/AGENTS.md`; or copy the skill folder to `.agents/skills/` or `~/.agents/skills/` |
 | Antigravity | Copy `AGENTS.md` to the workspace root or `~/.gemini/AGENTS.md`; or copy the skill folder to `.agents/skills/` or `~/.gemini/config/skills/` |
 | GitHub Copilot | Copy `.github/copilot-instructions.md` into your repo; or copy the skill folder to `.github/skills/` or `~/.copilot/skills/` |
+
+**Updating.** See [CHANGELOG.md](CHANGELOG.md). Claude Code: `claude plugin marketplace update qaraqalpaq-tili`, then
+`claude plugin update qaraqalpaq-tili@qaraqalpaq-tili` and restart. Claude.ai: re-upload the zip. Codex/Antigravity/Copilot:
+re-copy `AGENTS.md` / `.github/copilot-instructions.md` and the skill folder, or `git pull` if you cloned the repo.
 
 **Limits.** The checker reduces errors but does not guarantee error-free text. The interference table has not yet
 been reviewed by a native-speaker expert. Corrections are welcome — please open an issue.
