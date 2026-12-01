@@ -29,3 +29,9 @@ test("úlken Í sózlikte tabıladı (í → ı)", async () => {
 test("unknown: defis bólekleri '-' menen baslanbaydı", () => {
   for (const t of ["Telegram-бот", "--json -klass"]) assert.ok(!unknown(t).some((w) => w.startsWith("-")), t);
 });
+test("h/x: OCR qatlawı joq — «xám» qáte, «hám»/«xalıq» durıs", () => {
+  assert.notDeepEqual(unknown("xám"), []);
+  assert.deepEqual(unknown("Ol xár kúni keldi"), ["xár"]);
+  assert.deepEqual(unknown("hám xalıq xızmeti"), []);
+  assert.deepEqual(unknown("hızmet"), ["hızmet"]);
+});

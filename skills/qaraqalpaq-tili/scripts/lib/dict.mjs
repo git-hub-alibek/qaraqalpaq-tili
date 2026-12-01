@@ -17,9 +17,9 @@ export const WORD_RE = /[A-Za-zÁáǴǵÍıŃńÓóÚúÝýŞşÇçĞğÄäÖö�
 let dict;
 function load() {
   if (dict) return dict;
-  const words = new Set();
+  const words = new Map(); // sóz → sózlik tekstindegi jiyiligi
   const heads = new Set();
-  for (const line of fs.readFileSync(path.join(DATA, "words.txt"), "utf8").split(/\r?\n/)) if (line) words.add(line.split("\t")[0]);
+  for (const line of fs.readFileSync(path.join(DATA, "words.txt"), "utf8").split(/\r?\n/)) if (line) { const [w, n] = line.split("\t"); words.set(w, +n || 0); }
   for (const line of fs.readFileSync(path.join(DATA, "heads.txt"), "utf8").split(/\r?\n/)) {
     const h = line.trim();
     if (!h) continue;
@@ -36,20 +36,31 @@ export function known(w) {
   w = w.replace(/í/g, "ı"); // JS: "Í".toLowerCase() → "í", qaraqalpaqsha ı kerek
   if (ALLOW.some((a) => w.startsWith(a))) return true;
   const d = load();
-  // h/x ekewin de tekseremiz: eski OCR maǵlıwmatında «хәм» → «xám» edi; Word nusqasında h durıs jazılǵan, tekseriw burınǵısha qaldı.
-  for (const v of w.includes("h") ? [w, w.replace(/h/g, "x")] : [w]) {
-    if (d.words.has(v) || d.heads.has(v)) return true;
-    for (let i = v.length - 1; i >= 3; i--) if (d.heads.has(v.slice(0, i))) return true;
-  }
+  // h/x qatlawı (eski OCR «хәм» → «xám» ushın) alıp taslandı: Word nusqasında h durıs jazılǵan.
+  if (hxWrong(w)) return false;
+  if (d.words.has(w) || d.heads.has(w)) return true;
+  for (let i = w.length - 1; i >= 3; i--) if (d.heads.has(w.slice(0, i))) return true;
   return false;
+}
+
+/** x-li forma qáte me: bas sóz emes hám h-li forması sózlik tekstinde ≥ 20 ese jiyi («xám» 6 / «hám» 4379).
+ *  Sózlik tekstinde de siyrek terilgen qáteler bar, sonlıqtan tek «words.txt'te bar» jetkiliksiz. */
+export function hxWrong(w) {
+  if (!w.includes("x")) return false;
+  const d = load();
+  if (d.heads.has(w)) return false;
+  const hv = w.replace(/x/g, "h");
+  const hc = d.words.get(hv) ?? (d.heads.has(hv) ? 20 : 0);
+  return hc > 0 && hc >= 20 * Math.max(d.words.get(w) ?? 0, 1);
 }
 
 export function unknown(text) {
   const out = new Set();
   for (const [raw0] of text.matchAll(WORD_RE)) {
     const raw = raw0.replace(/^-+|-+$/g, ""); // «--json», «Telegram-» → defis bólekleri emes
-    if (raw.length < 4 || /[A-Z].*[A-Z]/.test(raw.slice(1))) continue;
+    if (raw.length < 3 || /[A-Z].*[A-Z]/.test(raw.slice(1))) continue;
     const w = raw.toLowerCase().replace(/í/g, "ı").replace(/[’'‘ʻ]/g, "");
+    if (raw.length < 4) { if (hxWrong(w)) out.add(w); continue; } // qısqa sózlerden tek «xám» túrindegi qáteler
     if (/[ýşçğäöüň]/.test(w) || !known(w)) out.add(w);
   }
   return [...out];
