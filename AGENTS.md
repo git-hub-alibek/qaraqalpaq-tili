@@ -69,7 +69,7 @@ Qaǵıyda: Túrkshe emes: için→ushın, değil→emes, şimdi→házir, bugün
 
 Qaǵıyda: Qırǵızsha emes: üchün/úchún→ushın, bügün/búgún→búgin, jakshı→jaqsı, emne→ne, kanday→qanday, siler→sizler/senler, birok→biraq, menin→meniń, maga→maǵan, choń→úlken, raxmat→raxmet, ooba→awa.
 
-Qaǵıyda: Qazaqsha emes: oqushı→oqıwshı, muǵalim→muǵallim, arqılı→arqalı, sekildi→sıyaqlı, odan→onnan, árbir→hárbir, búkil→pútkil, ǵasır→ásir, ǵalım→alım, memleket→mámleket, keyde→geyde, sizder→sizler, sondıqtan→sonlıqtan, osılay→usılay.
+Qaǵıyda: Qazaqsha emes: oqushı→oqıwshı, muǵalim→muǵallim, arqılı→arqalı, sekildi→sıyaqlı, odan→onnan (eskertiw), árbir→hárbir, búkil→pútkil, ǵasır→ásir, ǵalım→alım, memleket→mámleket, keyde→geyde, sizder→sizler, sondıqtan→sonlıqtan, osılay→usılay.
 Sanlar: jigirma, otız, qırq, eliw, alpıs, jetpis, júz, mıń (jiyırma, elu emes).
 Aylar orısha: yanvar, fevral, may, iyun, sentyabr, dekabr (qańtar, mamır emes).
 

@@ -277,7 +277,7 @@ Derek: Ana tili 10-klass (2022), 17-bet (durıs forma)
 
 ### Q-05-051 · oqushı → oqıwshı (kaz)
 <!-- core -->
-Qaǵıyda: Qazaqsha emes: oqushı→oqıwshı, muǵalim→muǵallim, arqılı→arqalı, sekildi→sıyaqlı, odan→onnan, árbir→hárbir, búkil→pútkil, ǵasır→ásir, ǵalım→alım, memleket→mámleket, keyde→geyde, sizder→sizler, sondıqtan→sonlıqtan, osılay→usılay.
+Qaǵıyda: Qazaqsha emes: oqushı→oqıwshı, muǵalim→muǵallim, arqılı→arqalı, sekildi→sıyaqlı, odan→onnan (eskertiw), árbir→hárbir, búkil→pútkil, ǵasır→ásir, ǵalım→alım, memleket→mámleket, keyde→geyde, sizder→sizler, sondıqtan→sonlıqtan, osılay→usılay.
 Sanlar: jigirma, otız, qırq, eliw, alpıs, jetpis, júz, mıń (jiyırma, elu emes).
 Aylar orısha: yanvar, fevral, may, iyun, sentyabr, dekabr (qańtar, mamır emes).
 <!-- /core -->
@@ -456,7 +456,7 @@ Durıs: doslıq · Qáte: dostıq
 Derek: Ana tili 10-klass (2022), 117-bet (durıs forma)
 
 ### Q-05-086 · odan → onnan (kaz)
-Qaǵıyda: Qazaqsha «odan» jazılmaydı; qaraqalpaqsha «onnan».
+Qaǵıyda: Qazaqsha forma bolıwı múmkin: «odan» ornına «onnan»; tek eskertiledi (túsindirme sózlikte I.Yusupov qosıǵınan mısalda bar; sabaqlıqta tek «onnan»).
 Durıs: onnan · Qáte: odan
 Derek: Ana tili 10-klass (2022), 13-bet (durıs forma)
 
