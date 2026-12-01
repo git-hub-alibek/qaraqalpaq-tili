@@ -413,7 +413,7 @@ aldegidler	at
 áldeńki	kel. áwmelek alańǵasar aqılıy kámil emes
 aldı	r. adam beti qaraǵan tárepi qarsı mańlayı qarama-qarsı tárepi janı tup-tuwrı qarsısı
 aldı-aldına	bólek-bólek jón-jónine ketiw
-aldı-artı	r
+aldı-artı	r. aldı menen artı aynalası mańlayı jan-jaǵı
 aldım-berdim	at. alıs-beris beris-alıs
 aldın	r. birinshi burın áwel dáslep erterek bolıp ótken mánisinde
 aldına	r. ortaǵa kópshilikke hámmege
@@ -496,7 +496,7 @@ alıs-jaqın	alıs penen jaqın bári túwel
 alısıq	at. alıs-beris qarım-qatnas
 alısıraq	r. uzaǵıraq jıraq ádewir jer bir qıylı bar qashıqlaw jaqın emes bılayıraq
 alısıw	f. birge alıw uslasıw kóterisiw
-alıslatıw	f
+alıslatıw	f. uzaqlatıw qashıqlatıw kózden tasalaw shetletiw
 alıslaw	f. uzaqlaw qashıqlaw
 alıslıq	at. uzaqlıq qashıqlıq bir shet burıwlıq
 alıspaq	at. gúres at ústi gúresiw bellesiw oyın ataması
@@ -1234,7 +1234,7 @@ arıs	at. arbanıń eki qaptalınıń uzın aǵashı arbanı atqa
 arıs	at. urıwlıq bir taypanı quraytuǵın atalar tiyre
 arıslan	at. pıshıq tárizliler tuqımlasına kiretuǵın tırnaqları ótkir kúshli iri jırtqısh sút emiziwshi haywan
 arıslanday	kel. arıslan sıyaqlı kúshli júdá kúshli aybatlı qúdiretli
-arıw	kel
+arıw	kel. sulıw sımbatlı ayrıqsha kórkem oǵada jaqsı aq bilek aq dene
 arıwana	q. árwana
 arıwlaw	f. diniy. meyitti aq juwıp aq bóz benen oraw
 arız	q. arza
@@ -1302,11 +1302,11 @@ arqıraw	f. qúdiretli dawıs shıǵarıw qattı baqırıw súren salıw
 árre-tárre	r. áytewir qalay bolsa solay tártipsiz ońataysız erbekey-serbekey
 arsarı	arsarı shıǵıw r
 arsenal	at. kural-jaraq oq-dári isleytuǵın ońlaytuǵın saqlaytuǵın orın
-arsha	at
+arsha	at. kiyim-kenshek dáskeler yamasa ıdıstabaqlar t b
 arshıl	kel. namıslı ar-uyatlı
 arshıl	kel. sóz kótermeytuǵın qamshı súymeytuǵın namıslı kekshil
 arshılıw	f. qabıǵınan tazalanıw qırshılıw
-arshın	at
+arshın	at. metr ólshem sistemasına kirmesten aldınǵı qollanılǵan uzınlıq ólshem birligi metrge teń
 arshınlaw	f. metrlew ólshew mólsherlew
 arshıw	f. qabıǵınan tazalaw qırshıw alıw
 arsıldaw	f. ashıwlanıw baqırıw jónsiz dawıstı kóteriw
@@ -1532,7 +1532,7 @@ asımlıq	at. kazanǵa bir salarlıq bir tamaqlıq bir pisirgendey shamalı bola
 asınıw	f. taǵınıw beline iynine jaraq yamasa mıltıq qıstırıw
 asıp-sasıw	asıǵıp-úsigiw sasqalaqlaw albıraw hawlıǵıw
 asıp-tasıw	dárya suwınıń jiyeginen asıwı
-asıq	at
+asıq	at. qoydıń eshkiniń hám de usı sıyaqlı mayda janlı-janıwarlardıń artqı eki ayaǵında bolatuǵın
 asıq	asıǵıw feyiliniń buyrıq forması
 asıqpaw	f. jay paraxat qıymıldaw bir jumıstı áste islew
 asıqpay-albıramay	r. jay paraxat áste
@@ -1544,7 +1544,7 @@ asırap-saqlaw	f. baǵıp-qaǵıw kútiw
 asıratıw	f. baqtırıw kúttiriw ósirtiw
 asıraw	f. saqlaw tárbiyalaw kútiw baǵıw támiyinlew ámengerlik etiw
 asırawlı	kel. baǵıwlı kútiwli
-asırawshı	at
+asırawshı	at. baǵıp-qaǵatuǵın tamaq tawıp beretuǵın adam
 asırawsız	kel. qarawsız qarawı joq kewil bólinbegen tárbiyasız ádep kórmegen tártip kórmegen
 asırılıw	f. bir nárseden ótiw asırılıp túsiw ısırılıw alǵa ilgerilew
 asırım	jeti asırım at
@@ -3061,7 +3061,7 @@ bejireyisiw	bejireyiw feyiliniń sheriklik dárejesi
 bejireyiw	f. birewdiń betine túrin ózgertip qaraw tiklenip tigilip qaraw kózin adıraytıw
 bejireytiw	bejireyiw feyiliniń ózgelik dárejesi
 bejit	r. gón. s. tez shaqqan jıldam
-bek	at
+bek	at. el biylewshi baylarǵa mayda feodallarǵa hám de olardıń xızmet etiwshi adamlarına beriliwshi
 bek	kel. mıqlı qattı berk
 bekene	at. murın tesiginiń sırtqı eki qaptalı murındı súńgirgende uslap qısatuǵın jeri qanatı
 bekinis	at. jawlardan qorǵanıw ushın salınǵan qorǵan
@@ -3455,7 +3455,7 @@ biydayıqtay	kel. biydayıq sıyaqlı biydayıqqa usaǵan
 biydaylıq	at. biyday ósimligi egilgen atızlıq
 biye	at erjetken tóllegen urǵashı at
 biyesap	kel. esapsız sansız kóp esap-sanı joq
-biyǵam	kel
+biyǵam	kel. xabarsız hesh nárseden xabarı joq
 biyǵamlıq	at. xabarsızlıq ǵamsızlıq xabarı joq
 biygana	kel. basqa bóten
 biyǵárez	kel. ǵárezsiz erkin
@@ -3625,7 +3625,7 @@ bılǵasıq	at. tártipsizlik bılıq olaqılıq
 bılǵasıw	f. aralasıw shatasıw
 bılǵastırıw	f. aralastırıw qarıstırıw awdarıstırıw
 bılǵaw	f. qozǵalıw shayqaw aralastırıw qarıstırıw
-bılǵawısh	at
+bılǵawısh	at. sharıq qulaǵın aylandırıw ushın islengen qálemshe aǵash
 bılıǵıw	f. bılǵasıw shatasıw shatastırıw shubalıw búliniw pataslanıw
 bılıqtırıw	bılıǵıw feyiliniń ózgelik dárejesi
 bıljıraq	kel. bos ılbıraq jumsaq
@@ -4183,7 +4183,7 @@ buwat	at. bólek baylam oram bir qushaq
 buwaz	kel. haywanlardıń júkli hámiledar bolıwı
 buwazaq	at. bólek-bólek tompaq
 buwazaqlı	kel. bólek-bólek tompaq
-buwazlıq	at
+buwazlıq	at. ishinde balası bar bolıwı
 buwdan	at. eki túrli tuqımlas atlardıń shaǵılısıwınan payda bolǵan qospaq tól
 buwdaq	buwdaq-buwdaq kel
 buwdaqlanıw	buwdaqlaw feyiliniń ózlik dárejesi
@@ -5132,7 +5132,7 @@ dińgek	at. júwerini shımshıqtan ǵarǵadan qorıw maqsetinde ústinde saqpan
 dińgirlew	f. bir nárseniń izinen qalmay ayta beriw
 diniy	kel. dinge baylanıslı dindi bayanlaytuǵın
 dińke	at. kúsh ǵayrat hal dárman dimar
-dińkildew	f
+dińkildew	f. ayaǵın shaqqan hám anıq basıp júriw
 dinozavr	at. zool. mezazoy dáwirinde jasaǵan násili qırılıp ketken uzınlıǵı m hám onnan da úlken
 dinshil	kel. dinge ámel qılıwshı qudayǵa dinge iseniwshi
 dinshillik	at. dinge beriliwshilik dinge iseniwshilik
@@ -5140,7 +5140,7 @@ dinsiz	kel. sháriat talap hám qaǵıydalarına ámel qılmay dinge qudayǵa is
 diod	at. fiz. od
 diorama	at. súwret arnawlı sáwlelenetuǵın materialǵa sızılatuǵın kórkem súwretlew óneri usılı
 diplom	at. qanday da bir oqıw ornın pitkergenligi yamasa ilimiy ataq ilimiy dáreje berilgenligine
-diplomant	at
+diplomant	at. orta yamasa joqarı oqıw ornın pitkeriw diplom jumısın jazıp atırǵan talaba
 diplomat	at. siya. shet eller menen rásmiy baylanıs jasaw hám qarım-qatnas alıp barıw ushın arnawlı
 diplomat	at. kishi chemodan formasında islengen qulıplanatuǵın portfel
 diplomatika	at. siya. fr
@@ -6728,7 +6728,7 @@ finagent	at. aqsha finans bólimi boyınsha agent wákil
 final	at. qanday da bir nárseniń aqırı nátiyjesi juwmaǵı sońı ayaǵı
 finalshı	at. sp. finalǵa qatnasıwshı finalda oynawshı
 finans	at. xalıq xojalıǵınıń aqsha aylanısınıń elementi bolıp tabılatuǵın qárejet qarjı
-finanslaw	f
+finanslaw	f. finans penen támiyin etiw
 finanspektor	at. finans inspektorı
 finish	at. tezlik boyınsha ótkeriletuǵın sport jarısınıń sońǵı úlesi
 finler	at. finlandiyanıń tiykarǵı xalqı jasawshı adamları
@@ -6809,7 +6809,7 @@ formasız	kel. kelbetsiz sımbatsız sıqılsız sekilsiz sulıw emes
 format	at. poligr. kitaptıń gazeta-jurnallardıń kartochkalardıń hám hár qıylı qaǵazlardıń kólemi úlken-kishiligi úlgisi razmeri
 formatlı	kel. belgili formaǵa iye bolǵan
 formula	at. nızamnıń qaǵıydalarına ideyaǵa hám usıllar sıyaqlılarǵa qısqa hám anıq sóz benen berilgen
-formulirovka	at
+formulirovka	at. bir pikirdiń qısqa hám anıq túsinigi anıqlaması
 formulyar	at. qurılıs mexanizm pribor h t b
 forpost	at. bólimdi qorǵap turıwshılardıń aldınǵı qatardaǵı otryadı
 fort	at. ásk. qorǵandı qarawıllaw sisteması onsha úlken bolmaǵan bekinis kishkene qorǵan
@@ -8230,7 +8230,7 @@ hálli	kel. kúshli qarıwlı dimarlı dármanlı
 hallı	kel. qurǵınlı bar
 halqa	q. halaqa
 halqa	dial.s. qursaw sheńber saqıyna júzik sırǵa mánilerin bildiredi d nasırov o dospanov
-halqa	at
+halqa	at. tar.s. shınjır
 halqap kóylek	dial.s. hayallardın kiyetuǵın kóyleginiń bir túri onıń aldınǵı beti naǵıslanǵan boladı d nasırov
 halqas	at. suyıq awqatqa qosıp ishiletuǵın jelinetuǵın túyirlik awqat taǵam
 halqas	dial.s. azanda jeytuǵın awqattı usılay ataydı d nasırov o dospanov
@@ -8836,7 +8836,7 @@ iygilik	at. jaqsılıq baxıt
 iygilikli	kel. paydalı jaqsı
 iyik	at. gón. s. qaq jıńǵıldan eki ushlı etip sharıqqa ornatıp jip iyiriw ushın islengen ásbap
 iyiktey	k e l
-iyildiriw	f
+iyildiriw	f. qıysaytıw iymeytiw qayıstırıw mayıstırıw
 iyiliw	f. mayısıw búgiliw qayısıw
 iyin	at. qoldıń kebzeden shıqqan jeri joqarǵı bólimi adam moynınıń eki qaptalındaǵı múshesi
 iyin aǵash	at. shelek hám basqa da zatlardı iyinge salıp kóteriw ushın qolaylastırılıp aǵashtan islengen
@@ -12236,7 +12236,7 @@ kúndegishe	r. kúndegi ádeti boyınsha qádimgishe hár kúndegidey
 kúndelik	at. hár bir adam ózinde bolǵan hádiyseni jazıp baratuǵın yamasa belgili bir mákemeniń
 kúndelik	kel. kún sayınǵı kúndelikli hár kúngi hár kúnlik kúndegi jaǵday kúndegi awhal kúndegi
 kúndelikli	kel. kúnde hár kúndegi hár kúngi kún sayınǵı ádettegi úyrenshikli
-kúndes	at
+kúndes	at. bir adamnıń kóp hayalları bir-birine kúndes boladı kúyewi birew bolǵan kóp hayallar
 kúndeslik	at. qatınlardıń bir-birin kóre almawshılıǵı qızǵanıwshılıq qızǵanshaqlıq
 kúndestey	kel. kúndes sıyaqlı kúndeske usaǵan kúndes yańlı kúndeske megzes
 kúndey	kel. kúnge megzes kúnge uqsas kún tárizli kún sıyaqlı
@@ -12567,7 +12567,7 @@ lappısh	at. ılaqa balıqtıń kishkine túri tkr
 lapshıl	q. lapgóy
 lápsi	q. nápsi
 laq	laq etiw f
-laqap	at
+laqap	at. adamnıń minezine xarakterine baylanıslı qosımsha qoyılǵan atı
 laqat	at. qábirdiń ólik denesi qoyılatuǵın quwısı
 laqataq bolıw	hayran qalıw aqıllı lal bolıw qr mr
 laqaw	at. ılaqa awı
@@ -12632,7 +12632,7 @@ lawazımlı	kel. joqarı ataqlı dárejeli
 lawazımshıl	kel. joqarı ataqqa dárejege háwes qumar
 lawdan	a t
 lawdan	lawdan kóylek kel
-lawent	kel
+lawent	kel. pámsiz pátiwasız mánissiz
 láwent	at. júreksiz pás nas
 láwent	kel. qorqaq qoyan júrek
 láwentlik	at. qorqaqlıq qoyan júreklik
@@ -13200,7 +13200,7 @@ mardıyıw shılıq	at. maq tanıw shılıq qompayıwshılıq
 márem	q. máhrem
 máremdey	q. máhremdey
 máremlik	q. máhremlik
-márg	at
+márg	at. ólim
 margarin	at. mal mayı ósimlik mayı hám basqa da zatlar aralastırılıp tayarlanılǵan qospalı may
 margiya	k. márgiya.
 márgiya	at. adamdı ózine erksiz tartatuǵın qásiyet
@@ -13354,7 +13354,7 @@ mátqapıl	at. pushayman pánt aldawlıq
 mátqayır	kel. kelte boylı iymekbas júweri
 matrac	at. ishine paxta qalıń etip salınǵan sırtın túrli gezleme menen qaplap tek tósenip
 matros	at. áskeriy-teńiz flotında áskeriy xızmetker
-máttal	r
+máttal	r. shaqqan tez jıldam jalma-jan
 mavzoley	at. qábir ústinde ornatılǵan úlken qurılıs arxitekturalıq estelik
 mawasa	r. birlik kelisim awızbirlik
 mawasalıq	r. awızbirshilik birshilik birlilik tatıwlıq kelisimlilik mámilelik
@@ -15330,7 +15330,7 @@ ońlı	kel. jón jaqsı durıs
 onlıq	at. on sannan ibarat bolǵan san
 óńmen	at. qókirek tós
 óńmenlew	f. kókiregi menen tirew iyteriw
-onnan	r
+onnan	r. óytkeni menen óytkennen sóytkennen
 onnansha	r óytkennen sóytkennen olay qılǵannan solay qılǵannan
 onomastika	at. lingv. tildegi barlıq menshikli atlardı olardıń payda bolıw hám ózgeriw tariyxın úyreniwshi til
 onomastikalıq	at. lingv. onomastikaǵa tiyisli onomastikaǵa baylanıslı
@@ -16305,7 +16305,7 @@ párli	kel. pári bar pári kóp párge iye
 párlik	at. oqjay oǵınıń pár tutasqan jeri
 parlı	kel. juplı qosaqlı
 párman	at. buyrıq húkim jarlıq
-pármana	at
+pármana	at. qayırqomlıq etetuǵın ǵamxorlıq isleytuǵın qollaytuǵın
 pármanashılıq	at. ǵamxorshılıq jaqlawshılıq súyewshilik qorǵawshılıq
 pármanlaw	f. kúsh salıw jumsaw
 pármanlılıq	at. qayırqomlılıq ǵamxorlılıq
@@ -16701,7 +16701,7 @@ pes	at. keseldiń atı jaman awırıw jaman kesel maqaw kesel
 pesa	at. teatr saxnasında qoyıwǵa arnalǵan dramalıq shıǵarma
 pesalıq	kel. pesaǵa tán pesaǵa tiyisli
 pesh	at. úst kiyimniń etegi shalǵayı
-peshana	at
+peshana	at. qas penen shash aralıǵı mańlay
 peshe	at. ádet qılıq
 peshek	q. páshek
 peshexana	at. peshshe shıbın hám basqa da jánliklerden saqlanıw ushın hár túrli gezleme materiallarınan
@@ -16720,7 +16720,7 @@ petrografiya	at. geol. geologiya iliminiń taw jınısların izertleytuǵın bó
 petrografiyalıq	at. petrografiya ilimine tán tiyisli baylanıslı qatnaslı
 petrologiya	at. geol. magmalıq hám metamorflıq jınıslardı izertleytuǵın ilim
 petrushka	at. bot. hár túrli taǵamlarǵa paydalanılatuǵın palız ósimligi awqatqa salınatuǵın kók shóp
-petrushka	at
+petrushka	at. rossiyada quwırshaq teatrındaǵı baslı túr úlgi
 peyil	at. minez qásiyet
 peyzaj	at. tábiyattıń sulıw hám kórkem kórinisi
 pianino	at. fortepyanonıń bir túri
@@ -17526,7 +17526,7 @@ qalshıldasıw	qalshıldaw feyiliniń sheriklik dárejesi
 qalshıldaw	f. dirildew zirdeklew tońıw zirildew zińildew
 qalshıyıw	f. bir orınnan qozǵalmaw sileyip turıp qalıw
 qalt-qalt	qalt-qalt etiw f
-qalta	at
+qalta	at. kiyimniń tiyisli jerine tigilgen ishi quwıs bólegi
 qaltakeser	at. qaltaman kisapır
 qaltalanıw	qaltalaw feyiliniń ózlik dárejesi
 qaltalasıw	qaltalaw feyiliniń sheriklik dárejesi
@@ -18080,7 +18080,7 @@ qarǵın suw	at. pátli aǵıslı suw
 qarǵıs	q. ǵarǵıs
 qariya	at. kóp jasaǵan kópti kórgen ǵarrı kisi
 qáriya	q. qarıya
-qarı	at
+qarı	at. ólshew birligi
 qarıǵıw	f. qamasıw shaǵılıw shaǵılısıw kóz qarawıtılıwı shala kóriwi
 qarıj	at. aqsha qárejet qanday da bir zárúrlik ushın jumsalatuǵın pul qarjı
 qarılıw	f. kúyiw jalınǵa jalanıw
@@ -18282,7 +18282,7 @@ qatań	kel. qattı qatal
 qatańlasıw	f. shiyelenisiw qıyınlasıw ótlesiw
 qatańlaw	kel. qattıraq qatallaw
 qatańlıq	at. qatań minez bildiriwshilik qatallıq
-qatar	at
+qatar	at. zamanlas jaslas teńles qurdas qatar-qurbı
 qatar	at. mıltıqtıń pisenleri salınatuǵın bılǵarıdan tigilgen qayısqa usaǵan zat
 qatar-qatar	r. teńbe-teń qos-qabat cap tartıp diziliw qatar dizip qoyıw
 qatar-qurbı	at. zamanlas tep-teń qurbı-qurdas
@@ -18495,7 +18495,7 @@ qayırımsızlıq	at. qayırımı joqlıq reyimsizlik miyrimsizlik
 qayırlanıw	qayırlaw feyiliniń ózlik dárejesi
 qayırlasıw	qayırlaw feyiliniń sheriklik dárejesi
 qayırlasıw	f. sawda islegennen keyin qol alısıw pitisiw kelisiw
-qayırlaw	f
+qayırlaw	f. suwdıń sayız jerinde toqtap qalıw batıp qalıw irkiliw
 qayırlı	kel. sátli qutlı iygilikli
 qayırqom	at. qáwenderlik etiwshi kisi adam
 qayırqomlıq	at. qáwenderlik ǵamxorlıq
@@ -20016,7 +20016,7 @@ rawana	f. rawana boldı jónedi ketti jol aldı
 ráwana	ráwana bolıw f
 ráwish	at. túr-túsi shıray-kelbet kórinis sán-saltanat tártip
 ráwishli	kel. shıraylı sımbatlı kelisikli tártipli qızıǵarlı jaqsı kórinisi kelisken kemisi joq gúlziyba qız
-ráwiyat	at
+ráwiyat	at. áńgime gúrriń tımsal usıl gáp sóz aqıl xabar jol jón-josaq
 ráwshan	kel. anıq belgili ashıq jaqsı jarık ayqın nur jaqtı jaqtıraǵan sham-shıraq
 raxip	at. dushpan bóten basqa jat ózge bılayınsha
 raxit	at. awırıwdıń bir túri
@@ -20120,7 +20120,7 @@ reńsizlik	kel. tússizlik shıraysızlıq
 renta	at. kapitaldan jerden múlkten túsetuǵın ósim kiris
 rentabelli	kel. óz shıǵınların kóteretuǵın hám payda keltiretuǵın ósimi kóp kirisli ónimli mol ónim
 rentgen	at. qısqa elektromagnitlik tolqınıńan ibarat kózge kórinbeytuǵın nurlar
-repertuar	at
+repertuar	at. teatrda qoyılatuǵın yamasa qoyılıp júrgen koncert baǵdarlamaların pesalar atqarılatuǵın qosıq oyınlarınıń jıyındısı
 repeticiya	at. belgili bir pesanı shıǵarmanı saxnaǵa qoyıw ushın aldın ala islep kóriw oyın
 repeticiya	at. qol saatındaǵı mexanizm
 repetitor	at. arnawlı kóbinese úyde oqıtatuǵın muǵallim oqtıwshı
@@ -20182,7 +20182,7 @@ rıchag	at. tayanısh tochkasın aylanıp az kúshtiń járdemi menen kóp kúsh
 rıchaglı	kel. rıchagqa qolaylanǵan rıchagı bolǵan rıchagı bar
 rısqal	at. azıq-awqat kún-kóris
 rızwan	at. beyishtegi segiz baǵdıń biriniń atı
-roddom	at
+roddom	at. xayallardıń tuwıw úyi jas bosanatuǵın ornı jayı
 rol	at. teatr saxnalarında kinofilmlerde artistlik hárekettegi dramalıq obraz
 romal	q. oramal
 roman	at. turmıstı keńnen alıp súwretleytuǵın adam xarakterlerine tereń ashıp beretuǵın epikalıq janrdıń bir
@@ -20212,7 +20212,7 @@ ruqsatlı	k. ruqsat penen qayılshılıq penen mámileshilik penen kelisimli
 ruqsatsız	r. ruqsat almastan ruqsat soramastan juwapsız biyjuwap
 ruslasıw	f. rus xalqınıń onıń úrp-ádetlerin sińiriw rus tili hám úrp-ádetlerin moyınlaw
 ruslastırıw	ruslasıw feyiliniń ózgelik dárejesi
-russha	r
+russha	r. rus tilinde
 russhalanıw	russhalaw feyiliniń ózlik dárejesi russhalatıw russhalaw feyiliniń ózgelik dárejesi
 russhalaw	f. rus tilinde sóylew
 russhalaw	kel. rusqa usaǵan megzes yańlı tárizli
@@ -24347,7 +24347,7 @@ tiretiw	tirew feyiliniń ózgelik dárejesi
 tirew	at. qollaytuǵın súyeytuǵın jaqlaytuǵın ǵamxor
 tirewshi	at. bir nárseni ekinshisi menen kóterip tirep qoyıwshı
 tiri	kel. tirishilik etken ómir súrgen janı bar ólmegen
-tiriley	r
+tiriley	r. tiri túrinde tiri halında
 tiriliwshi	at. jan pitiwshi tirishilikke ótiwshi
 tiriltiw	f. jan pitiw tirishilikke eniw
 tiriltiw	tiriliw feyiliniń ózgelik dárejesi
@@ -25749,7 +25749,7 @@ tutandırıw	tutanıw feyiliniń ózgelik dárejesi
 tutandırıwshı	at. jaǵıwshı alıstırıwshı
 tutanǵısh	kel. jaqsı janatuǵın tutanatuǵın alısqısh
 tutanıw	f. ot alıp jana baslaw alısıw
-tutas	kel
+tutas	kel. tegis túwel tolıq
 tutasıw	f. baylanısıw jalǵasıw birigiw
 tutaslıq	kel. bir-birine jaqın
 tutastırıw	tutasıw feyiliniń ózgelik dárejesi
@@ -26460,7 +26460,7 @@ ushlastırıw	ushlasıw feyiliniń ózgelik dárejesi
 ushlı	kel. ushı bar súyirli
 ushlıǵı	at. deregi tiykarı
 ushlıq	at. oqıwshılardıń sıya menen xat jazatuǵın zatı perosı
-ushpa	at
+ushpa	at. janlı-janıwarlarǵa keletuǵın awırıw illet qırǵın
 ushpalatıw	f. ushpa awırıwı menen awırıw
 ushpaq	at. tar.s. jánnet o dúnya
 ushpaq	at. tar.s. qırqına shıqpay qaytıs bolǵan nársete
@@ -26637,7 +26637,7 @@ uyaday	kel. uyaǵa usaǵan uya sıyaqlı
 uyalas	kel. uyası bir bir uyada birge
 uyalatıw	uyalaw feyiliniń ózgelik dárejesi
 uyalaw	f. qustıń taǵı basqalardıń uya salıwı
-uyalı	kel
+uyalı	kel. uyası bar uyaǵa iye
 uyalıńqıraw	q. uyalıw
 uyalıw	f. qısınıw qızarıw bozarıw
 uyalshaq	kel. tartınshaq ınjıq uyalǵısh
@@ -27323,7 +27323,7 @@ xakas	q. xakaslar
 xakas	kel. xakas xalqına tiyisli
 xakaslar	at. xakas úlkesinde jasaytuǵın túrkiy tiller toparına kiretuǵın xalıq
 xákisinshe	r. kerisinshe terisinshe
-xalat	at
+xalat	at. hár qıylı tovardan tigilgen jalań qabat kiyim
 xalatlı	kel. xalatı bar xalatqa iye
 xalatsız	kel. xalatı joq xalatqa iye emes
 xalıq	at. belgili bir eldi mámleketti mákanlawshı adamlar

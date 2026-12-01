@@ -13,7 +13,8 @@ import { fileURLToPath } from "node:url";
 import { toLatin } from "../skills/qaraqalpaq-tili/scripts/lib/translit.mjs";
 
 /* ---------------------------------------------------- zip */
-/** .docx (zip) ishinen bir fayldı oqıydı: central directory → local header → inflateRaw. */
+/** .docx (zip) ishinen bir fayldı oqıydı: central directory → local header → inflateRaw.
+ *  ZIP64 (4 GB-tan úlken / 65535-ten kóp fayl) qollanbaydı hám CRC-32 tekserilmeydi — sózlik .docx faylları ushın jetkilikli. */
 export function unzipEntry(buf, name) {
   let eocd = -1;
   for (let i = buf.length - 22; i >= Math.max(0, buf.length - 22 - 0xffff); i--) if (buf.readUInt32LE(i) === 0x06054b50) { eocd = i; break; }
@@ -152,7 +153,9 @@ const lat = (s) => toLatin(s, { modern: true });
 const WORD = /[A-Za-zÁáǴǵÍıŃńÓóÚú]+(?:-[A-Za-zÁáǴǵÍıŃńÓóÚú]+)*/g;
 const low = (s) => s.toLowerCase().replace(/í/g, "ı");
 // Túsindirme basındaǵı kishi háripli qısqartpalar: sóz shaqabı (ат., ф., кел., ел.с.) hám tarawı (мед.). «қ.» = qarańız.
-const ABBR = /^[а-яёәғқңөүўҳі]{1,6}\.(?:[а-яёәғқңөүўҳі]{1,6}\.)*(?=\s|$)/;
+// Derekte úlken hárip («Р.») hám noqatı túsip qalǵan qısqartpa («ф 1.» — tek sońınan mánis nomeri kelse) da bar.
+// Úlken háripli túri tek sóz shaqabı qısqartpalarında: «Жарыс.», «Ҳақ.» sıyaqlı bir sózli túsindirmeler qısqartpa emes.
+const ABBR = /^(?:[а-яёәғқңөүўҳі]{1,6}\.(?:[а-яёәғқңөүўҳі]{1,6}\.)*(?=\s|$)|(?:Ат|Кел|Ф|Р|Рәў|Сан|Алм|Ал|Т|К|М|С)\.(?=\s)|[а-яёәғқңөүўҳі]{1,6}(?=\s+\d+[.)]))/;
 
 /** Maqala → lexicon.txt qatarı: «bas sóz<TAB>qısqartpalar + birinshi túsindirme gápiniń sózleri (≤ 12)». */
 export function lexiconLine(head, body) {
@@ -160,7 +163,7 @@ export function lexiconLine(head, body) {
   if (see) return `${head}\tq. ${low(see[1]).trim()}`;
   const abbr = [];
   let rest = body, m;
-  while ((m = rest.match(ABBR))) { abbr.push(lat(m[0].replace(/\s+/g, ""))); rest = rest.slice(m[0].length).trimStart(); }
+  while ((m = rest.match(ABBR))) { abbr.push(low(lat(m[0].replace(/\s+/g, ""))).replace(/([^.])$/, "$1.")); rest = rest.slice(m[0].length).trimStart(); }
   const pos = abbr.length ? abbr.join(" ") + " " : "";
   // Túsindirmeden aldıńǵı «(лат. ...)» etimologiya, «1.» nomer, «тех.» taraw belgileri túsip qaladı.
   for (let prev; prev !== rest; ) {

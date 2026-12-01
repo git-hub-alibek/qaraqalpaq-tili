@@ -95,3 +95,11 @@ test("restoreHeads: eski OCR bas sózi durıs tekstte ushırasa ǵana qaytadı (
   // «kar» (3 hárip) — OCR qoqısı bolıwı múmkin, alınbaydı; «epig» — tek qosımtalı formada
   assert.deepEqual(added, ["hár", "mazmun", "jurnal"]);
 });
+test("lexiconLine: úlken háripli («Р.») hám noqatsız («ф 1.») qısqartpa", () => {
+  assert.equal(lexiconLine("tiriley", "Р. Тири түринде, тири ҳалында."), "tiriley\tr. tiri túrinde tiri halında");
+  assert.equal(lexiconLine("alıslatıw", "ф 1. Узақлатыў, қашықлатыў. 2. Айырыў."), "alıslatıw\tf. uzaqlatıw qashıqlatıw");
+});
+test("lexiconLine: bir sózli úlken háripli túsindirme qısqartpa emes", () => {
+  assert.equal(lexiconLine("turniri", "Жарыс."), "turniri\tjarıs");
+  assert.equal(lexiconLine("axmaq", "сөйл. қ. Ақмақ."), "axmaq\tsóyl. q. aqmaq");
+});

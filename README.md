@@ -185,6 +185,6 @@ been reviewed by a native-speaker expert. Corrections are welcome — please ope
 
 **Sources.** Headwords, word forms and short definitions in `skills/qaraqalpaq-tili/data/*.txt` are derived from «Qaraqalpaq tiliniń túsindirme
 sózligi» (7 volumes, 2nd expanded edition, Nukus 2023, chief editor Sh. Abdinazimov), taken from the electronic (Word) edition of the
-dictionary with the author's permission; please credit it when you reuse them. Rules from the school textbooks «Ana tili» 5, 6, 7, 10-klass (8, 9-klass «Qaraqalpaq tili» keyin qosıladı / grades 5, 6, 7, 10; grades 8, 9 to be added later) are restated in our own
+dictionary with the author's permission; please credit it when you reuse them. Rules from the «Ana tili» school textbooks for grades 5, 6, 7 and 10 (the «Qaraqalpaq tili» textbooks for grades 8 and 9 will be added later) are restated in our own
 words, and so are the official orthography rules «Qaraqalpaq tili imla qaǵıydalarınıń jıynaǵı» (Nukus, «Bilim», 2016;
 online at [qagiyda.com](https://qagiyda.com) by ShaǵalaLab), cited by §, which take precedence over the textbooks; no full texts of the dictionary, the textbooks or the rule collection are included. Code is MIT licensed.
