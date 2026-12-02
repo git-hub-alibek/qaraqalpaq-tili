@@ -5,9 +5,9 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/alibekembergenovv-byte/qaraqalpaq-tili.git"
+    "url": "git+https://github.com/git-hub-alibek/qaraqalpaq-tili.git"
   },
-  "author": "alibekembergenovv-byte",
+  "author": "git-hub-alibek",
   "license": "MIT",
   "engines": { "node": ">=18" },
   "scripts": {

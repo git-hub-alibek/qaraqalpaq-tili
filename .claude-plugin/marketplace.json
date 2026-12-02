@@ -1,7 +1,7 @@
 {
   "name": "qaraqalpaq-tili",
   "description": "Qaraqalpaq tili skill: imla, grammatika, latın/kirill",
-  "owner": { "name": "alibekembergenovv-byte" },
+  "owner": { "name": "git-hub-alibek" },
   "plugins": [
     {
       "name": "qaraqalpaq-tili",

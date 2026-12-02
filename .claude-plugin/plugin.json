@@ -3,9 +3,9 @@
   "displayName": "Qaraqalpaq tili",
   "version": "0.3.0",
   "description": "Qaraqalpaq tili: imla, grammatika, latın/kirill, basqa túrkiy tillerdi aralastırmaw",
-  "author": { "name": "alibekembergenovv-byte" },
-  "homepage": "https://github.com/alibekembergenovv-byte/qaraqalpaq-tili",
-  "repository": "https://github.com/alibekembergenovv-byte/qaraqalpaq-tili",
+  "author": { "name": "git-hub-alibek" },
+  "homepage": "https://github.com/git-hub-alibek/qaraqalpaq-tili",
+  "repository": "https://github.com/git-hub-alibek/qaraqalpaq-tili",
   "license": "MIT",
   "keywords": ["karakalpak", "qaraqalpaq", "language", "orthography", "cyrillic", "latin"]
 }
