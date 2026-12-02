@@ -3,6 +3,13 @@
 Bul faylda hár versiyadaǵı áhmiyetli ózgerisler jazıladı. Versiya nomeri `.claude-plugin/plugin.json` hám
 `package.json` fayllarında birdey boladı. Jańalaw jolı: README.md, «Jańalaw» bólimi.
 
+## 0.3.1 — 2026-12-03
+
+### Ózgerdi
+- Repozitoriy jańa GitHub akkauntına kóshirildi: `git-hub-alibek/qaraqalpaq-tili`. Plugin marketplace,
+  `package.json` hám README degi adresler jańalandı: `/plugin marketplace add git-hub-alibek/qaraqalpaq-tili`.
+  Eski adres redirect arqalı isleydi.
+
 ## 0.3.0 — 2026-12-02
 
 ### Qosıldı
