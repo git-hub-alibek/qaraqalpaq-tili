@@ -70,7 +70,7 @@ Qaǵıyda: Qırǵızsha emes: üchün/úchún→ushın, bügün/búgún→búgin
 
 Qaǵıyda: Qazaqsha emes: oqushı→oqıwshı, muǵalim→muǵallim, arqılı→arqalı, sekildi→sıyaqlı, odan→onnan (eskertiw), árbir→hárbir, búkil→pútkil, ǵasır→ásir, ǵalım→alım, memleket→mámleket, keyde→geyde, sizder→sizler, sondıqtan→sonlıqtan, osılay→usılay.
 Sanlar: jigirma, otız, qırq, eliw, alpıs, jetpis, júz, mıń (jiyırma, elu emes).
-Ay atları: yanvar…dekabr; qazaqsha qańtar, aqpan, mamır, mawsım, shilde, jeltoqsan jazılmaydı.
+Ay atları: yanvar…dekabr; qazaqsha qańtar, aqpan, mamır, mawsım, shilde, jeltoqsan — rásmiy tekstte rásmiy at qollanıladı; eskertiw beriledi.
 
 Qaǵıyda: Qosımta: -dar/-tar→-lar/-ler (kitaplar); -u→-ıw (oqıw); -mın→-man, -sıń→-sań (baraman); -tin, -diǵin→-tuǵın (isleytuǵın); kómekshi jatır, -yapti, -moqda, -iyor→-ıp atır (islep atır), tolıq feyil jatır durıs; -ish, -mak→-ıw (jazıw); -up→-ıp, -nin→-niń (bolıp, meniń).
 

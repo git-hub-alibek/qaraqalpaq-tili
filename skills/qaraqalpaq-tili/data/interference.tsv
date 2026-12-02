@@ -18,7 +18,7 @@ sársenbi	kaz	sárshembi	fix
 beysenbi	kaz	piyshembi	fix
 jeksenbi	kaz	ekshembi	fix
 senbi	kaz	shembi	fix
-russha	kaz	orısha	warn	sabaqlıqta bar; iyesi tekseredi
+russha	kaz	orıssha	fix	iyesiniń sheshimi: orıssha
 lekin	kaz	biraq	warn	sózlikte bar, biraq iyesi «biraq» dı qáleydi
 ertalab	uzb	azanda	fix
 ertalap	uzb	azanda	fix
@@ -56,14 +56,14 @@ raqmet	kaz	raxmet	fix
 suıq	kaz	suwıq	warn	sózlikte bar; iyesi tekseredi
 apta	kaz	hápte	fix
 kóktem	kaz	báhár	fix
-qańtar	kaz	yanvar	fix
-aqpan	kaz	fevral	fix
-mamır	kaz	may	fix
-mausım	kaz	iyun	fix
-mawsım	kaz	iyun	fix
-qırkúyek	kaz	sentyabr	fix
-shilde	kaz	iyul	fix
-jeltoqsan	kaz	dekabr	fix
+qańtar	kaz	yanvar	warn	iyesiniń sheshimi: tek eskertiw
+aqpan	kaz	fevral	warn	iyesiniń sheshimi: tek eskertiw
+mamır	kaz	may	warn	iyesiniń sheshimi: tek eskertiw
+mausım	kaz	iyun	warn	iyesiniń sheshimi: tek eskertiw
+mawsım	kaz	iyun	warn	iyesiniń sheshimi: tek eskertiw
+qırkúyek	kaz	sentyabr	warn	iyesiniń sheshimi: tek eskertiw
+shilde	kaz	iyul	warn	iyesiniń sheshimi: tek eskertiw
+jeltoqsan	kaz	dekabr	warn	iyesiniń sheshimi: tek eskertiw
 sizder	kaz	sizler	fix
 bizder	kaz	bizler	fix
 jiyırma	kaz	jigirma	fix
@@ -97,7 +97,7 @@ osınıń	kaz	usınıń	fix
 jayında	kaz	haqqında	warn	sabaqlıqta tirkewish retinde bar; iyesi «haqqında» nı qáleydi
 eseptew	kaz	esaplaw	fix
 esaptaw	kaz	esaplaw	fix
-tirkelmegen	kaz	qosılmaǵan	fix
+tirkelmegen	kaz	aǵza bolmaǵan / qosılmaǵan	warn
 tirkelgen	kaz	aǵza bolǵan / qosılǵan	warn	qaraqalpaqta da bar; social tarmaqta «aǵza bolǵan», «qosılıp qoyıń» tábiyiy (iyesiniń sheshimi)
 emas	uzb	emes	fix
 nima	uzb	ne	fix
@@ -217,7 +217,7 @@ bilgi	tur	maǵlıwmat	fix
 haber	tur	xabar	fix
 önemli	tur	áhmiyetli	fix
 hızlı	tur	tez	fix
-yavaş	tur	aqırın	fix
+yavaş	tur	ásten	fix
 sıcak	tur	ıssı	fix
 soğuk	tur	suwıq	fix
 beyaz	tur	aq	fix
@@ -251,7 +251,7 @@ kichine	kir	kishkene	fix
 jańı	kir	jańa	fix
 kechee	kir	keshe	fix
 abdan	kir	júdá	fix
-ótó	kir	júdá	fix
+ótó	kir	óte / dım	warn
 raxmat	kir	raxmet	fix
 ıraxmat	kir	raxmet	fix
 ooba	kir	awa	fix
@@ -348,7 +348,7 @@ okuyor	tur	oqıp atır	fix
 yazıyor	tur	jazıp atır	fix
 biliyor	tur	biledi	fix
 biliyorum	tur	bilemen	fix
-geliyorum	tur	kelip atırman	fix
+geliyorum	tur	kiyatırman	warn
 gelmek	tur	keliw	fix
 gitmek	tur	barıw	fix
 yapmak	tur	islew	fix

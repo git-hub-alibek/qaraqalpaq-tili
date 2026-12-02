@@ -10,6 +10,7 @@ Bul faylda hár versiyadaǵı áhmiyetli ózgerisler jazıladı. Versiya nomeri 
   (dáliw, hút, hamal, sáwir, jawza, saratan, áset, súnbile, miyzan, aqırap, qawıs, jeddi) ádebiy hám tariyxıy
   tekstte. `data/extra-words.txt` — iyesi tastıyıqlaǵan sózler, checker olardı biledi.
 - Qazaqsha ay atları: mawsım → iyun, shilde → iyul (Q-05-381, Q-05-382).
+- Iyesi 380 qatardı tekserdi: 370 durıs; 10 qatar dúzetildi (orıssha, ásten, kiyatırman, óte/dım; qazaqsha ay atları hám tirkelmegen — eskertiw).
 - Kórkem ádebiyat korpusı: `tools/build-corpus.mjs` → `data/corpus-words.txt` (tek sóz jiyiligi, 38 300 sóz;
   63 kitap, 1,28 mln sóz; kitaplardıń teksti repozitoriyde joq). Dublikat kitaplar, kitaplardaǵı jazıw qáteleri
   (jok, kanday, muǵállim), bas sózden 1 hárip ayırılatuǵın sózler (húkemet, áyemgi) hám orısha/ózbekshe úlgiler alınbaydı. `known()` korpus sózlerin de tanıydı.

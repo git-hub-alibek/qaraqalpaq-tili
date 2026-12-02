@@ -17,7 +17,7 @@
 {"qate":"Men beysenbi dedim.","durıs":"Men piyshembi dedim.","til":"kaz","qaǵıyda":"Q-05-017"}
 {"qate":"Men jeksenbi dedim.","durıs":"Men ekshembi dedim.","til":"kaz","qaǵıyda":"Q-05-018"}
 {"qate":"Men senbi dedim.","durıs":"Men shembi dedim.","til":"kaz","qaǵıyda":"Q-05-019"}
-{"qate":"Men russha dedim.","durıs":"Men russha dedim.","til":"kaz","qaǵıyda":"Q-05-020","tek_tabıw":true}
+{"qate":"Men russha dedim.","durıs":"Men orıssha dedim.","til":"kaz","qaǵıyda":"Q-05-020"}
 {"qate":"Men lekin dedim.","durıs":"Men lekin dedim.","til":"kaz","qaǵıyda":"Q-05-021","tek_tabıw":true}
 {"qate":"Men ertalab dedim.","durıs":"Men azanda dedim.","til":"uzb","qaǵıyda":"Q-05-022"}
 {"qate":"Men ertalap dedim.","durıs":"Men azanda dedim.","til":"uzb","qaǵıyda":"Q-05-023"}
@@ -90,12 +90,12 @@
 {"qate":"Men suıq dedim.","durıs":"Men suıq dedim.","til":"kaz","qaǵıyda":"Q-05-055","tek_tabıw":true}
 {"qate":"Men apta dedim.","durıs":"Men hápte dedim.","til":"kaz","qaǵıyda":"Q-05-056"}
 {"qate":"Men kóktem dedim.","durıs":"Men báhár dedim.","til":"kaz","qaǵıyda":"Q-05-057"}
-{"qate":"Men qańtar dedim.","durıs":"Men yanvar dedim.","til":"kaz","qaǵıyda":"Q-05-058"}
-{"qate":"Men aqpan dedim.","durıs":"Men fevral dedim.","til":"kaz","qaǵıyda":"Q-05-059"}
-{"qate":"Men mamır dedim.","durıs":"Men may dedim.","til":"kaz","qaǵıyda":"Q-05-060"}
-{"qate":"Men mausım dedim.","durıs":"Men iyun dedim.","til":"kaz","qaǵıyda":"Q-05-061","jazıw":["latin"],"eskertiw":"kirill: translit dawıslıdan keyingi у ni ў ge ótkeredi (маусым → маўсым), sonlıqtan kirillde tabılmaydı"}
-{"qate":"Men qırkúyek dedim.","durıs":"Men sentyabr dedim.","til":"kaz","qaǵıyda":"Q-05-062"}
-{"qate":"Men jeltoqsan dedim.","durıs":"Men dekabr dedim.","til":"kaz","qaǵıyda":"Q-05-063"}
+{"qate":"Men qańtar dedim.","durıs":"Men qańtar dedim.","til":"kaz","qaǵıyda":"Q-05-058","tek_tabıw":true}
+{"qate":"Men aqpan dedim.","durıs":"Men aqpan dedim.","til":"kaz","qaǵıyda":"Q-05-059","tek_tabıw":true}
+{"qate":"Men mamır dedim.","durıs":"Men mamır dedim.","til":"kaz","qaǵıyda":"Q-05-060","tek_tabıw":true}
+{"qate":"Men mausım dedim.","durıs":"Men mausım dedim.","til":"kaz","qaǵıyda":"Q-05-061","jazıw":["latin"],"eskertiw":"kirill: translit dawıslıdan keyingi у ni ў ge ótkeredi (маусым → маўсым), sonlıqtan kirillde tabılmaydı","tek_tabıw":true}
+{"qate":"Men qırkúyek dedim.","durıs":"Men qırkúyek dedim.","til":"kaz","qaǵıyda":"Q-05-062","tek_tabıw":true}
+{"qate":"Men jeltoqsan dedim.","durıs":"Men jeltoqsan dedim.","til":"kaz","qaǵıyda":"Q-05-063","tek_tabıw":true}
 {"qate":"Men sizder dedim.","durıs":"Men sizler dedim.","til":"kaz","qaǵıyda":"Q-05-064"}
 {"qate":"Men bizder dedim.","durıs":"Men bizler dedim.","til":"kaz","qaǵıyda":"Q-05-065"}
 {"qate":"Men jiyırma dedim.","durıs":"Men jigirma dedim.","til":"kaz","qaǵıyda":"Q-05-066"}
@@ -129,7 +129,7 @@
 {"qate":"Men jayında dedim.","durıs":"Men jayında dedim.","til":"kaz","qaǵıyda":"Q-05-094","tek_tabıw":true}
 {"qate":"Men eseptew dedim.","durıs":"Men esaplaw dedim.","til":"kaz","qaǵıyda":"Q-05-095"}
 {"qate":"Men esaptaw dedim.","durıs":"Men esaplaw dedim.","til":"kaz","qaǵıyda":"Q-05-096"}
-{"qate":"Men tirkelmegen dedim.","durıs":"Men qosılmaǵan dedim.","til":"kaz","qaǵıyda":"Q-05-097"}
+{"qate":"Men tirkelmegen dedim.","durıs":"Men tirkelmegen dedim.","til":"kaz","qaǵıyda":"Q-05-097","tek_tabıw":true}
 {"qate":"Men tirkelgen dedim.","durıs":"Men tirkelgen dedim.","til":"kaz","qaǵıyda":"Q-05-098","tek_tabıw":true}
 {"qate":"Men emas dedim.","durıs":"Men emes dedim.","til":"uzb","qaǵıyda":"Q-05-099"}
 {"qate":"Men nima dedim.","durıs":"Men ne dedim.","til":"uzb","qaǵıyda":"Q-05-100"}
@@ -249,7 +249,7 @@
 {"qate":"Men haber dedim.","durıs":"Men xabar dedim.","til":"tur","qaǵıyda":"Q-05-214"}
 {"qate":"Men önemli dedim.","durıs":"Men áhmiyetli dedim.","til":"tur","qaǵıyda":"Q-05-215","jazıw":["latin"]}
 {"qate":"Men hızlı dedim.","durıs":"Men tez dedim.","til":"tur","qaǵıyda":"Q-05-216"}
-{"qate":"Men yavaş dedim.","durıs":"Men aqırın dedim.","til":"tur","qaǵıyda":"Q-05-217","jazıw":["latin"]}
+{"qate":"Men yavaş dedim.","durıs":"Men ásten dedim.","til":"tur","qaǵıyda":"Q-05-217","jazıw":["latin"]}
 {"qate":"Men sıcak dedim.","durıs":"Men ıssı dedim.","til":"tur","qaǵıyda":"Q-05-218"}
 {"qate":"Men soğuk dedim.","durıs":"Men suwıq dedim.","til":"tur","qaǵıyda":"Q-05-219","jazıw":["latin"]}
 {"qate":"Men beyaz dedim.","durıs":"Men aq dedim.","til":"tur","qaǵıyda":"Q-05-220"}
@@ -283,7 +283,7 @@
 {"qate":"Men jańı dedim.","durıs":"Men jańa dedim.","til":"kir","qaǵıyda":"Q-05-248"}
 {"qate":"Men kechee dedim.","durıs":"Men keshe dedim.","til":"kir","qaǵıyda":"Q-05-249"}
 {"qate":"Men abdan dedim.","durıs":"Men júdá dedim.","til":"kir","qaǵıyda":"Q-05-250"}
-{"qate":"Men ótó dedim.","durıs":"Men júdá dedim.","til":"kir","qaǵıyda":"Q-05-251"}
+{"qate":"Men ótó dedim.","durıs":"Men ótó dedim.","til":"kir","qaǵıyda":"Q-05-251","tek_tabıw":true}
 {"qate":"Men raxmat dedim.","durıs":"Men raxmet dedim.","til":"kir","qaǵıyda":"Q-05-252"}
 {"qate":"Men ıraxmat dedim.","durıs":"Men raxmet dedim.","til":"kir","qaǵıyda":"Q-05-253"}
 {"qate":"Men ooba dedim.","durıs":"Men awa dedim.","til":"kir","qaǵıyda":"Q-05-254"}
@@ -380,7 +380,7 @@
 {"qate":"Men yazıyor dedim.","durıs":"Men jazıp atır dedim.","til":"tur","qaǵıyda":"Q-05-345"}
 {"qate":"Men biliyor dedim.","durıs":"Men biledi dedim.","til":"tur","qaǵıyda":"Q-05-346"}
 {"qate":"Men biliyorum dedim.","durıs":"Men bilemen dedim.","til":"tur","qaǵıyda":"Q-05-347"}
-{"qate":"Men geliyorum dedim.","durıs":"Men kelip atırman dedim.","til":"tur","qaǵıyda":"Q-05-348"}
+{"qate":"Men geliyorum dedim.","durıs":"Men geliyorum dedim.","til":"tur","qaǵıyda":"Q-05-348","tek_tabıw":true}
 {"qate":"Men gelmek dedim.","durıs":"Men keliw dedim.","til":"tur","qaǵıyda":"Q-05-349"}
 {"qate":"Men gitmek dedim.","durıs":"Men barıw dedim.","til":"tur","qaǵıyda":"Q-05-350"}
 {"qate":"Men yapmak dedim.","durıs":"Men islew dedim.","til":"tur","qaǵıyda":"Q-05-351"}
@@ -535,8 +535,8 @@
 {"qate":"Ǵárezsizlik kúni, Konstituciya kúni, Nawrız bayramı","durıs":"Ǵárezsizlik kúni, Konstituciya kúni, Nawrız bayramı","til":"taza","qaǵıyda":"Q-08-040"}
 {"qate":"Qaraqalpaq mámleketlik universiteti, Qońırat soda zavodı","durıs":"Qaraqalpaq mámleketlik universiteti, Qońırat soda zavodı","til":"taza","qaǵıyda":"Q-08-041"}
 {"qate":"QMU, AQSh, BMSh, ÓzR, ÓzIA","durıs":"QMU, AQSh, BMSh, ÓzR, ÓzIA","til":"taza","qaǵıyda":"Q-08-043"}
-{"qate":"Men mawsım dedim.","durıs":"Men iyun dedim.","til":"kaz","qaǵıyda":"Q-05-381"}
-{"qate":"Men shilde dedim.","durıs":"Men iyul dedim.","til":"kaz","qaǵıyda":"Q-05-382"}
+{"qate":"Men mawsım dedim.","durıs":"Men mawsım dedim.","til":"kaz","qaǵıyda":"Q-05-381","tek_tabıw":true}
+{"qate":"Men shilde dedim.","durıs":"Men shilde dedim.","til":"kaz","qaǵıyda":"Q-05-382","tek_tabıw":true}
 {"qate":"5-yanvar hám jawza ayı","durıs":"5-yanvar hám jawza ayı","til":"taza","qaǵıyda":"Q-06-020"}
 {"qate":"Dáliw, hút, hamal, sáwir, jawza, saratan, áset, súnbile, miyzan, aqırap, qawıs, jeddi.","durıs":"Dáliw, hút, hamal, sáwir, jawza, saratan, áset, súnbile, miyzan, aqırap, qawıs, jeddi.","til":"taza","qaǵıyda":"Q-06-020"}
 {"qate":"Sabaq 1-sentyabrde baslanadı, imtixan 25-mayda.","durıs":"Sabaq 1-sentyabrde baslanadı, imtixan 25-mayda.","til":"taza","qaǵıyda":"Q-06-020"}

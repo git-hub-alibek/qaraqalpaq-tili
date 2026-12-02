@@ -109,10 +109,10 @@ Qaǵıyda: Qazaqsha «senbi» jazılmaydı; qaraqalpaqsha «shembi».
 Durıs: shembi · Qáte: senbi
 Derek: Iyesiniń dúzetiwi, 2026; Ana tili 5-klass, 2-bólim (2024), 28-bet (durıs forma)
 
-### Q-05-020 · russha → orısha (kaz)
-Qaǵıyda: Qazaqsha forma bolıwı múmkin: «russha» ornına «orısha»; tek eskertiledi (sabaqlıqta bar; iyesi tekseredi).
-Durıs: orısha · Qáte: russha
-Derek: Iyesiniń dúzetiwi, 2026; Qaraqalpaq tiliniń túsindirme sózligi (data/heads.txt)
+### Q-05-020 · russha → orıssha (kaz)
+Qaǵıyda: Qazaqsha «russha» jazılmaydı; qaraqalpaqsha «orıssha» (sózlikte orıssha bar).
+Durıs: orıssha · Qáte: russha
+Derek: Iyesiniń sheshimi, 2026-12-02; Qaraqalpaq tiliniń túsindirme sózligi (data/heads.txt)
 
 ### Q-05-021 · lekin → biraq (kaz)
 Qaǵıyda: Qazaqsha forma bolıwı múmkin: «lekin» ornına «biraq»; tek eskertiledi (sózlikte bar, biraq iyesi «biraq» dı qáleydi).
@@ -279,7 +279,7 @@ Derek: Ana tili 10-klass (2022), 17-bet (durıs forma)
 <!-- core -->
 Qaǵıyda: Qazaqsha emes: oqushı→oqıwshı, muǵalim→muǵallim, arqılı→arqalı, sekildi→sıyaqlı, odan→onnan (eskertiw), árbir→hárbir, búkil→pútkil, ǵasır→ásir, ǵalım→alım, memleket→mámleket, keyde→geyde, sizder→sizler, sondıqtan→sonlıqtan, osılay→usılay.
 Sanlar: jigirma, otız, qırq, eliw, alpıs, jetpis, júz, mıń (jiyırma, elu emes).
-Ay atları: yanvar…dekabr; qazaqsha qańtar, aqpan, mamır, mawsım, shilde, jeltoqsan jazılmaydı.
+Ay atları: yanvar…dekabr; qazaqsha qańtar, aqpan, mamır, mawsım, shilde, jeltoqsan — rásmiy tekstte rásmiy at qollanıladı; eskertiw beriledi.
 <!-- /core -->
 Qaǵıyda: Qazaqsha «oqushı» jazılmaydı; qaraqalpaqsha «oqıwshı».
 Durıs: oqıwshı · Qáte: oqushı
@@ -316,44 +316,44 @@ Durıs: báhár · Qáte: kóktem
 Derek: Ana tili 10-klass (2022), 49-bet (durıs forma)
 
 ### Q-05-058 · qańtar → yanvar (kaz)
-Qaǵıyda: Qazaqsha «qańtar» jazılmaydı; qaraqalpaqsha «yanvar».
-Durıs: yanvar · Qáte: qańtar
-Derek: Ana tili 10-klass (2022), 23-bet (durıs forma)
+Qaǵıyda: Qazaqsha «qańtar»; rásmiy tekstte rásmiy at qollanıladı; eskertiw beriledi. Qaraqalpaqsha rásmiy «yanvar». Ay atları: Q-06-020.
+Durıs: yanvar · Gúmanlı: qańtar
+Derek: Ana tili 10-klass (2022), 23-bet; Iyesiniń sheshimi, 2026-12-02 (tek eskertiw)
 
 ### Q-05-059 · aqpan → fevral (kaz)
-Qaǵıyda: Qazaqsha «aqpan» jazılmaydı; qaraqalpaqsha «fevral».
-Durıs: fevral · Qáte: aqpan
-Derek: Ana tili 10-klass (2022), 23-bet (durıs forma)
+Qaǵıyda: Qazaqsha «aqpan»; rásmiy tekstte rásmiy at qollanıladı; eskertiw beriledi. Qaraqalpaqsha rásmiy «fevral». Ay atları: Q-06-020.
+Durıs: fevral · Gúmanlı: aqpan
+Derek: Ana tili 10-klass (2022), 23-bet; Iyesiniń sheshimi, 2026-12-02 (tek eskertiw)
 
 ### Q-05-060 · mamır → may (kaz)
-Qaǵıyda: Qazaqsha «mamır» jazılmaydı; qaraqalpaqsha «may».
-Durıs: may · Qáte: mamır
-Derek: Ana tili 10-klass (2022), 83-bet (durıs forma)
+Qaǵıyda: Qazaqsha «mamır»; rásmiy tekstte rásmiy at qollanıladı; eskertiw beriledi. Qaraqalpaqsha rásmiy «may». Ay atları: Q-06-020.
+Durıs: may · Gúmanlı: mamır
+Derek: Ana tili 10-klass (2022), 83-bet; Iyesiniń sheshimi, 2026-12-02 (tek eskertiw)
 
 ### Q-05-061 · mausım → iyun (kaz)
-Qaǵıyda: Qazaqsha «mausım» jazılmaydı; qaraqalpaqsha «iyun».
-Durıs: iyun · Qáte: mausım
-Derek: Ana tili 7-klass (2022), 75-bet (durıs forma)
+Qaǵıyda: Qazaqsha «mausım»; rásmiy tekstte rásmiy at qollanıladı; eskertiw beriledi. Qaraqalpaqsha rásmiy «iyun». Ay atları: Q-06-020.
+Durıs: iyun · Gúmanlı: mausım
+Derek: Ana tili 7-klass (2022), 75-bet; Iyesiniń sheshimi, 2026-12-02 (tek eskertiw)
 
 ### Q-05-062 · qırkúyek → sentyabr (kaz)
-Qaǵıyda: Qazaqsha «qırkúyek» jazılmaydı; qaraqalpaqsha «sentyabr».
-Durıs: sentyabr · Qáte: qırkúyek
-Derek: Ana tili 6-klass (2022), 24-bet (durıs forma)
+Qaǵıyda: Qazaqsha «qırkúyek»; rásmiy tekstte rásmiy at qollanıladı; eskertiw beriledi. Qaraqalpaqsha rásmiy «sentyabr». Ay atları: Q-06-020.
+Durıs: sentyabr · Gúmanlı: qırkúyek
+Derek: Ana tili 6-klass (2022), 24-bet; Iyesiniń sheshimi, 2026-12-02 (tek eskertiw)
 
 ### Q-05-063 · jeltoqsan → dekabr (kaz)
-Qaǵıyda: Qazaqsha «jeltoqsan» jazılmaydı; qaraqalpaqsha «dekabr».
-Durıs: dekabr · Qáte: jeltoqsan
-Derek: Ana tili 5-klass, 1-bólim (2024), 78-bet (durıs forma)
+Qaǵıyda: Qazaqsha «jeltoqsan»; rásmiy tekstte rásmiy at qollanıladı; eskertiw beriledi. Qaraqalpaqsha rásmiy «dekabr». Ay atları: Q-06-020.
+Durıs: dekabr · Gúmanlı: jeltoqsan
+Derek: Ana tili 5-klass, 1-bólim (2024), 78-bet; Iyesiniń sheshimi, 2026-12-02 (tek eskertiw)
 
 ### Q-05-381 · mawsım → iyun (kaz)
-Qaǵıyda: Qazaqsha «mawsım» (mausım) jazılmaydı; qaraqalpaqsha «iyun». Ay atları: Q-06-020.
-Durıs: iyun · Qáte: mawsım
-Derek: Iyesiniń sheshimi, 2026-12; Iyesiniń kestesi, 2026-12-02 (rásmiy ay atları)
+Qaǵıyda: Qazaqsha «mawsım»; rásmiy tekstte rásmiy at qollanıladı; eskertiw beriledi. Qaraqalpaqsha rásmiy «iyun». Ay atları: Q-06-020.
+Durıs: iyun · Gúmanlı: mawsım
+Derek: Iyesiniń kestesi, 2026-12-02 (rásmiy ay atları); Iyesiniń sheshimi, 2026-12-02 (tek eskertiw)
 
 ### Q-05-382 · shilde → iyul (kaz)
-Qaǵıyda: Qazaqsha «shilde» jazılmaydı; qaraqalpaqsha «iyul». Ay atları: Q-06-020.
-Durıs: iyul · Qáte: shilde
-Derek: Iyesiniń sheshimi, 2026-12; Iyesiniń kestesi, 2026-12-02 (rásmiy ay atları)
+Qaǵıyda: Qazaqsha «shilde»; rásmiy tekstte rásmiy at qollanıladı; eskertiw beriledi. Qaraqalpaqsha rásmiy «iyul». Ay atları: Q-06-020.
+Durıs: iyul · Gúmanlı: shilde
+Derek: Iyesiniń kestesi, 2026-12-02 (rásmiy ay atları); Iyesiniń sheshimi, 2026-12-02 (tek eskertiw)
 
 ### Q-05-064 · sizder → sizler (kaz)
 Qaǵıyda: Qazaqsha «sizder» jazılmaydı; qaraqalpaqsha «sizler».
@@ -520,10 +520,10 @@ Qaǵıyda: Qazaqsha «esaptaw» jazılmaydı; qaraqalpaqsha «esaplaw».
 Durıs: esaplaw · Qáte: esaptaw
 Derek: Iyesiniń dúzetiwi, 2026; Ana tili 10-klass (2022), 154-bet (durıs forma)
 
-### Q-05-097 · tirkelmegen → qosılmaǵan (kaz)
-Qaǵıyda: Qazaqsha «tirkelmegen» jazılmaydı; qaraqalpaqsha «qosılmaǵan».
-Durıs: qosılmaǵan · Qáte: tirkelmegen
-Derek: Iyesiniń dúzetiwi, 2026; Qaraqalpaq tiliniń túsindirme sózligi (data/heads.txt)
+### Q-05-097 · tirkelmegen → aǵza bolmaǵan / qosılmaǵan (kaz)
+Qaǵıyda: Qazaqsha sóz; tek eskertiledi. Qaraqalpaqsha «aǵza bolmaǵan», «qosılmaǵan» (tirkelgen sıyaqlı).
+Durıs: aǵza bolmaǵan, qosılmaǵan · Gúmanlı: tirkelmegen
+Derek: Iyesiniń sheshimi, 2026-12-02; Qaraqalpaq tiliniń túsindirme sózligi (data/heads.txt)
 
 ### Q-05-098 · tirkelgen → aǵza bolǵan / qosılǵan (kaz)
 Qaǵıyda: Qazaqsha sóz, qaraqalpaqta da bar; tek eskertiledi. Social tarmaqta «aǵza bolǵan», «qosılıp qoyıń» tábiyiy (Telegram kanalına aǵza bolıń, gruppaǵa qosılıp qoyıń).
@@ -1124,10 +1124,10 @@ Qaǵıyda: Túrkshe «hızlı» jazılmaydı; qaraqalpaqsha «tez».
 Durıs: tez · Qáte: hızlı
 Derek: Ana tili 10-klass (2022), 40-bet (durıs forma)
 
-### Q-05-217 · yavaş → aqırın (tur)
-Qaǵıyda: Túrkshe «yavaş» jazılmaydı; qaraqalpaqsha «aqırın».
-Durıs: aqırın · Qáte: yavaş
-Derek: Ana tili 10-klass (2022), 183-bet (durıs forma)
+### Q-05-217 · yavaş → ásten (tur)
+Qaǵıyda: Túrkshe «yavaş» jazılmaydı; qaraqalpaqsha «ásten».
+Durıs: ásten · Qáte: yavaş
+Derek: Ana tili 10-klass (2022), 183-bet (durıs forma); Iyesiniń sheshimi, 2026-12-02
 
 ### Q-05-218 · sıcak → ıssı (tur)
 Qaǵıyda: Túrkshe «sıcak» jazılmaydı; qaraqalpaqsha «ıssı».
@@ -1296,10 +1296,10 @@ Qaǵıyda: Qırǵızsha «abdan» jazılmaydı; qaraqalpaqsha «júdá».
 Durıs: júdá · Qáte: abdan
 Derek: Ana tili 10-klass (2022), 26-bet (durıs forma)
 
-### Q-05-251 · ótó → júdá (kir)
-Qaǵıyda: Qırǵızsha «ótó» jazılmaydı; qaraqalpaqsha «júdá».
-Durıs: júdá · Qáte: ótó
-Derek: Ana tili 10-klass (2022), 26-bet (durıs forma)
+### Q-05-251 · ótó → óte / dım (kir)
+Qaǵıyda: Qırǵızsha forma bolıwı múmkin; tek eskertiledi. Qaraqalpaqsha «óte», «dım».
+Durıs: óte, dım · Gúmanlı: ótó
+Derek: Ana tili 10-klass (2022), 26-bet; Iyesiniń sheshimi, 2026-12-02
 
 ### Q-05-252 · raxmat → raxmet (kir)
 Qaǵıyda: Qırǵızsha «raxmat» jazılmaydı; qaraqalpaqsha «raxmet».
@@ -1788,10 +1788,10 @@ Qaǵıyda: Túrkshe «biliyorum» jazılmaydı; qaraqalpaqsha «bilemen». Qaǵ�
 Durıs: bilemen · Qáte: biliyorum
 Derek: Ana tili 10-klass (2022), 148-bet (durıs forma)
 
-### Q-05-348 · geliyorum → kelip atırman (tur)
-Qaǵıyda: Túrkshe «geliyorum» jazılmaydı; qaraqalpaqsha «kelip atırman». Qaǵıyda: 03-morfologiya.md.
-Durıs: kelip atırman · Qáte: geliyorum
-Derek: Ana tili 10-klass (2022), 7-bet (durıs forma)
+### Q-05-348 · geliyorum → kiyatırman (tur)
+Qaǵıyda: Túrkshe forma bolıwı múmkin; tek eskertiledi. Qaraqalpaqsha «kiyatırman». Qaǵıyda: 03-morfologiya.md.
+Durıs: kiyatırman · Gúmanlı: geliyorum
+Derek: Ana tili 10-klass (2022), 7-bet; Iyesiniń sheshimi, 2026-12-02
 
 ### Q-05-349 · gelmek → keliw (tur)
 Qaǵıyda: Túrkshe «gelmek» jazılmaydı; qaraqalpaqsha «keliw». Qaǵıyda: 03-morfologiya.md.
